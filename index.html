@@ -79,6 +79,58 @@ img.prev{max-width:100%;border-radius:10px;margin:10px 0;border:1px solid #e3d9c
 .flash .w{font-size:30px;font-weight:700}
 .flash .z{font-size:15px;color:#cfd6de;margin-top:8px;white-space:pre-wrap}
 .passage{background:#fff;border:1px solid #e3d9c4;border-radius:10px;padding:14px;font-size:14.5px;line-height:1.8;white-space:pre-wrap;margin:10px 0}
+
+/* 结构化批改报告 */
+.gr-hero{background:#fdfaf2;border:1px solid #e3d9c4;border-radius:14px;padding:16px;margin:12px 0}
+.gr-hero-top{display:flex;gap:16px;align-items:center}
+.gr-ring{position:relative;flex:0 0 112px;width:112px;height:112px}
+.gr-ring-arc{transition:stroke-dashoffset 1s ease}
+.gr-ring-num{position:absolute;left:0;right:0;top:34px;text-align:center}
+.gr-ring-num b{font-size:34px;color:#c0392b;line-height:1}
+.gr-ring-num span{display:block;font-size:12px;color:#8a7a5c;margin-top:3px}
+.gr-hero-info{flex:1;min-width:0}
+.gr-band{display:inline-block;background:#c0392b;color:#fff;border-radius:8px;padding:3px 12px;font-size:14px;font-weight:700}
+.gr-band-reason{font-size:14px;color:#3c4a5a;margin:8px 0 4px;line-height:1.6}
+.gr-dims{margin-top:14px;border-top:1px dashed #e3d9c4;padding-top:12px}
+.gr-dim{margin-bottom:10px}
+.gr-dim-head{display:flex;justify-content:space-between;font-size:13.5px;font-weight:600}
+.gr-bar-wrap{height:10px;margin:5px 0 3px}
+.gr-bar{height:10px;transition:width .9s ease;background:linear-gradient(90deg,#d99a3d,#c0392b)}
+.gr-actions{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.gr-actions .btn{flex:1 1 40%;margin:0;padding:11px 6px;font-size:14px}
+.gr-card h3{margin-bottom:10px}
+.gr-chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:9px}
+.gr-good{background:#e8f3e8;color:#3f6b45;border:1px solid #bcd6be;border-radius:16px;padding:4px 11px;font-size:12.5px}
+.gr-hl{background:#fff8e8;border:1px solid #ecd9a8;border-left:4px solid #e8b04b;border-radius:10px;padding:11px 12px;margin-bottom:10px}
+.gr-hl .en{font-size:15px;font-weight:600}
+.gr-mini{background:#fdfaf2;border:1px solid #d8cbaa;color:#1d2a3a;border-radius:16px;padding:5px 12px;font-size:12.5px;cursor:pointer;margin:6px 6px 0 0;min-height:30px}
+.gr-mini:disabled{opacity:.6}
+.gr-sent{background:#fff;border:1px solid #e3d9c4;border-radius:11px;padding:12px;margin-bottom:11px}
+.gr-sent-head{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.gr-type{background:#1d2a3a;color:#f7f2e7;border-radius:14px;padding:2px 11px;font-size:12px;font-weight:700}
+.gr-orig{font-size:14.5px;color:#922b21;margin:9px 0 5px;line-height:1.65;word-break:break-word}
+.gr-fixed{font-size:14.5px;color:#2f5233;background:#eef6ee;border-radius:8px;padding:8px 10px;line-height:1.65;word-break:break-word}
+.gr-del{color:#c0392b;text-decoration:line-through;text-decoration-thickness:2px;background:#fdf0ee;border-radius:3px;padding:0 1px}
+.gr-ins{color:#2f7a3d;text-decoration:none;font-weight:700;background:#dff0df;border-radius:3px;padding:0 1px}
+.gr-explain{margin-top:9px;padding:9px 12px}
+.gr-explain summary{font-size:13.5px;color:#a05a2c}
+.gr-vocab{display:block}
+.gr-vrow{display:flex;align-items:center;gap:8px;padding:9px 0;border-bottom:1px dashed #e3d9c4}
+.gr-vfrom{flex:0 1 28%;color:#922b21;text-decoration:line-through;word-break:break-word}
+.gr-varrow{color:#c0392b;font-weight:700}
+.gr-vto{flex:1;min-width:0;word-break:break-word}
+.gr-vrow .gr-mini{margin:0;flex:0 0 auto}
+.gr-cmp{border-bottom:1px dashed #e3d9c4;padding:10px 0}
+.gr-cmp p{white-space:pre-wrap;word-break:break-word}
+.gr-cmp-model{background:#eef6ee;border-radius:8px;padding:8px 10px}
+.gr-task{align-items:flex-start}
+.gr-task input{flex:0 0 19px;margin-top:2px}
+.gr-gen-bar{background:#efe6d0;border-radius:8px;height:12px;overflow:hidden;margin:8px 0}
+.gr-gen-bar i{display:block;height:12px;background:#c0392b;border-radius:8px;transition:width .5s ease}
+.gr-hist-row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:11px 4px;border-bottom:1px dashed #e3d9c4;cursor:pointer;font-size:13.5px}
+.gr-score-chip{background:#c0392b;color:#fff;border-radius:14px;padding:2px 11px;font-weight:700;font-size:13px;white-space:nowrap}
+.gr-toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%) translateY(16px);background:#1d2a3a;color:#f7f2e7;border-radius:22px;padding:10px 20px;font-size:13.5px;opacity:0;pointer-events:none;transition:all .25s ease;z-index:60;max-width:88vw;text-align:center}
+.gr-toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
 </style>
 </head>
 <body>
@@ -7283,7 +7335,7 @@ function aiErrHint(status,msg){
   if(status>=500)return '豆包服务端暂时异常，稍后再试。';
   if(/abort|network|fetch|Failed|timeout|无响应/i.test(msg))return '网络中断或长时间无响应。换个网络重试；若一直失败，截图发给六花排查。';
   return ''}
-function aiCall(messages,outId,btn){
+function aiCall(messages,outId,btn,opts){opts=opts||{};
   var s=settings();
   if(!s.key||!s.ep){$(outId).innerHTML='<div class="err">还没填 API Key / 接入点 ID。去「工具箱」底部「豆包 AI 设置」填写。</div>';return Promise.reject(new Error('no-key'))}
   if(aiBusy){$(outId).innerHTML='<div class="err">已有 AI 请求正在进行，等它完成或先取消，再发下一个。</div>';return Promise.reject(new Error('busy'))}
@@ -7319,7 +7371,7 @@ function aiCall(messages,outId,btn){
   function once(vi){
     state.attempt++;
     var v=variants[vi];
-    var body={model:s.ep,messages:messages,temperature:0.4,max_tokens:4096,stream:v.stream};
+    var body={model:s.ep,messages:messages,temperature:0.4,max_tokens:opts.maxTokens||4096,stream:v.stream};
     if(v.thinking)body.thinking={type:'disabled'};
     state.ctrl=('AbortController' in window)?new AbortController():null;
     state.timedOut=false;
@@ -7355,7 +7407,9 @@ function aiCall(messages,outId,btn){
               try{var j=JSON.parse(data);
                 var d=j.choices&&j.choices[0]&&j.choices[0].delta;
                 if(d&&d.content){acc+=d.content;
-                  var el=$(outId+'-stream');if(el)el.textContent=acc;}
+                  var el=$(outId+'-stream');
+                  if(opts.onStream)opts.onStream(acc,el);
+                  else if(el)el.textContent=acc;}
               }catch(e){}
             }
             return pump();
@@ -7388,17 +7442,8 @@ function aiCall(messages,outId,btn){
 }
 function showOut(id,text){$(id).innerHTML='<div class="result">'+esc(text)+'</div>'}
 
-function grade(){var text=$('essay-text').value.trim(),topic=$('essay-topic').value.trim(),type=$('essay-type').value;
-  if(photoPending){$('grade-out').innerHTML='<div class="err">图片还没识别确认。先点「识别图片文字」，检查修改文本后再批改；或点「移除图片」改用粘贴文本。</div>';return}
-  if(!text){$('grade-out').innerHTML='<div class="err">先粘贴作文，或拍照识别后再批改。</div>';return}
-  var rule=type==='cont'
-    ?'按高考英语读后续写25分五档评分（21-25/16-20/11-15/6-10/1-5），考虑与原文融洽度、情节完整性、语言准确与丰富度、衔接连贯；少于120词或只写一段要指出扣分。'
-    :'按高考英语应用文15分六档评分（13-15/10-12/7-9/4-6/1-3/0），考虑要点覆盖、格式、语言准确、衔接。';
-  var prompt='你是中国高考英语阅卷老师。'+rule+'\n请输出：1)分数与档次及理由；2)逐句改错（原句→改后→错因）；3)三个最该补的短板；4)升格范文（保留学生思路，语言升一档）。中文讲解，英文例句。'+(topic?'\n题目/原文要点：\n'+topic:'')+'\n学生作文：\n'+text;
-  aiCall([{role:'user',content:prompt}],'grade-out',$('grade-btn')).then(function(c){
-    showOut('grade-out',c);
-    var h=LS.get('grades',[]);h.unshift({date:new Date().toLocaleString(),type:type==='cont'?'读后续写':'应用文',out:c});LS.set('grades',h.slice(0,30));renderHist();
-  }).catch(function(){})}
+function grade(){if(window.gradeStructured)return gradeStructured();
+  $('grade-out').innerHTML='<div class="err">批改模块加载失败，刷新页面再试。</div>'}
 
 /* ---------- 拍照识别：压缩 + EXIF 扶正 + 可旋转 ---------- */
 var photoData='',photoPending=false,photoImg=null,photoExif=1,photoRot=0;
@@ -7512,6 +7557,369 @@ function testAI(){aiCall([{role:'user',content:'只回复两个字：正常'}],'
   var d=LS.get('draft',null);if(d){$('essay-text').value=d.t||'';$('essay-topic').value=d.topic||'';$('essay-type').value=d.type||'cont'}
   $('hero-sub').textContent='句型 '+SENT.length+' 句 · 词典 '+WORDS.length+' 词 · 短语 '+PHRASES.length+' 个 · 范文 '+((window.DATA_APP_ESSAYS||[]).length+(window.DATA_CONT_ESSAYS||[]).length)+' 篇，本地秒开；批改出题走豆包 AI。';
   renderChecks();renderFav();renderSent();renderTopic();renderWords();renderPhrases();renderWrong();renderHist();renderDictation();renderPlanInfo();renderStats();renderGuide();countWords()})();
+
+/* ---------- 结构化批改报告（多层次模块） ---------- */
+var curGrade=null, curSentFilter='全部';
+function toast(msg){var t=$('gr-toast');if(!t){t=document.createElement('div');t.id='gr-toast';document.body.appendChild(t)}
+  t.textContent=msg;t.className='gr-toast on';clearTimeout(t._h);t._h=setTimeout(function(){t.className='gr-toast'},2200)}
+function copyText(txt,okMsg){
+  function fallback(){var ta=document.createElement('textarea');ta.value=txt;ta.style.position='fixed';ta.style.opacity='0';
+    document.body.appendChild(ta);ta.select();try{document.execCommand('copy');toast(okMsg||'已复制')}catch(e){toast('复制失败，长按手动复制')}document.body.removeChild(ta)}
+  if(navigator.clipboard&&navigator.clipboard.writeText)navigator.clipboard.writeText(txt).then(function(){toast(okMsg||'已复制')},fallback);
+  else fallback()}
+function num(v,d){var n=parseFloat(v);return isNaN(n)?(d||0):n}
+function arr(v){return Object.prototype.toString.call(v)==='[object Array]'?v:[]}
+function str(v){return v==null?'':String(v)}
+
+/* 容错解析豆包返回的 JSON */
+function parseGradeJSON(raw){
+  if(!raw)return null;
+  var t=String(raw).replace(/```json/gi,'').replace(/```/g,'').trim();
+  var a=t.indexOf('{'),b=t.lastIndexOf('}');
+  if(a<0||b<=a)return null;
+  t=t.slice(a,b+1);
+  var tries=[t,
+    t.replace(/,\s*([}\]])/g,'$1'),
+    t.replace(/[\u0000-\u001f]+/g,' ').replace(/,\s*([}\]])/g,'$1')];
+  for(var i=0;i<tries.length;i++){
+    try{var j=JSON.parse(tries[i]);if(j&&(j.score!=null||j.sentences||j.summary))return normalizeGrade(j)}catch(e){}
+  }
+  return null;
+}
+function normalizeGrade(j){
+  return {
+    score:num(j.score), full:num(j.full,25), band:str(j.band), bandReason:str(j.band_reason||j.bandReason),
+    wordCount:num(j.word_count||j.wordCount),
+    dims:arr(j.dims).map(function(d){return{name:str(d.name),score:num(d.score),full:num(d.full,10),comment:str(d.comment)}}),
+    summary:str(j.summary),
+    strengths:arr(j.strengths).map(str),
+    highlights:arr(j.highlights).map(function(h){return typeof h==='string'?{en:h,zh:'',why:''}:{en:str(h.en),zh:str(h.zh),why:str(h.why)}}),
+    sentences:arr(j.sentences).map(function(s){return{orig:str(s.orig),fixed:str(s.fixed),type:str(s.type)||'其他',explain:str(s.explain)}}),
+    vocab:arr(j.vocab).map(function(v){return{from:str(v.from),to:str(v.to),zh:str(v.zh),eg:str(v.eg)}}),
+    model:str(j.model), modelNotes:arr(j.model_notes||j.modelNotes).map(str),
+    next:arr(j.next).map(function(n){return typeof n==='string'?{task:n,why:''}:{task:str(n.task),why:str(n.why)}})
+  };
+}
+
+function gradeStructured(){
+  var text=$('essay-text').value.trim(),topic=$('essay-topic').value.trim(),type=$('essay-type').value;
+  if(photoPending){$('grade-out').innerHTML='<div class="err">图片还没识别确认。先点「识别图片文字」，检查修改文本后再批改；或点「移除图片」改用粘贴文本。</div>';return}
+  if(!text){$('grade-out').innerHTML='<div class="err">先粘贴作文，或拍照识别后再批改。</div>';return}
+  var isCont=type==='cont', full=isCont?25:15;
+  var rule=isCont
+    ?'按高考英语读后续写25分五档评分（21-25/16-20/11-15/6-10/1-5），考虑与原文融洽度、情节完整性、语言准确与丰富度、衔接连贯；少于120词或只写一段要在总评指出扣分。维度固定四项：内容融洽、情节结构、语言准确、语言丰富（每项满分10）。'
+    :'按高考英语应用文15分六档评分（13-15/10-12/7-9/4-6/1-3/0），考虑要点覆盖、格式、语言准确、衔接。维度固定四项：要点覆盖、格式结构、语言准确、衔接表达（每项满分10）。';
+  var schema='{"score":数字,"full":'+full+',"band":"第X档","band_reason":"定档理由一句话","word_count":学生作文词数,'
+    +'"dims":[{"name":"维度名","score":数字,"full":10,"comment":"一句点评"}],'
+    +'"summary":"总评2-3句","strengths":["优点1","优点2"],'
+    +'"highlights":[{"en":"学生写得好的原句","zh":"中文","why":"好在哪"}],'
+    +'"sentences":[{"orig":"有问题的原句","fixed":"改好的句子","type":"时态/冠词/搭配/句式/拼写/衔接/用词/主谓一致/非谓语/其他","explain":"中文讲解错因和改法"}],'
+    +'"vocab":[{"from":"学生用的普通词","to":"更高级替换","zh":"中文","eg":"替换后例句"}],'
+    +'"model":"升格范文全文（保留学生思路，语言升一档，分段用\\n\\n）","model_notes":["范文升格点1","升格点2"],'
+    +'"next":[{"task":"具体训练任务","why":"针对哪个短板"}]}';
+  var prompt='你是中国高考英语阅卷老师，学生英语约110分。'+rule+'\n'
+    +'只输出一个 JSON 对象，不要 Markdown 代码块，不要任何解释文字。JSON 结构严格如下：\n'+schema+'\n'
+    +'要求：sentences 只列真正有问题的句子（最多12句），orig 必须逐字摘自学生作文；highlights 1-3句；vocab 3-6个；next 3条具体可执行；所有中文讲解简洁。'
+    +(topic?'\n题目/原文要点：\n'+topic:'')+'\n学生作文：\n'+text;
+  var got=0;
+  aiCall([{role:'user',content:prompt}],'grade-out',$('grade-btn'),{
+    maxTokens:6144,
+    onStream:function(acc,el){got=acc.length;
+      if(el)el.innerHTML='<div class="gr-gen"><div class="gr-gen-bar"><i style="width:'+Math.min(92,8+got/45)+'%"></i></div>'
+        +'<p class="small">正在生成批改报告…已接收 '+got+' 字，生成完自动排版成模块</p></div>'}
+  }).then(function(c){
+    var data=parseGradeJSON(c);
+    var rec={id:'g'+Date.now(),date:new Date().toLocaleString(),type:isCont?'读后续写':'应用文',
+      score:data?data.score:null,full:full,data:data,out:c,essay:text,topic:topic};
+    var h=LS.get('grades',[]);h.unshift(rec);LS.set('grades',h.slice(0,30));
+    curGrade=rec;curSentFilter='全部';
+    renderGradeReport(rec);renderHist();
+    $('grade-out').scrollIntoView({behavior:'smooth',block:'start'});
+  }).catch(function(){});
+}
+
+/* 词级 diff：原句改动词标红删除线，改句新词标绿 */
+function wordDiff(a,b){
+  var A=a.split(/(\s+)/),B=b.split(/(\s+)/);
+  var n=A.length,m=B.length,dp=[];
+  for(var i=0;i<=n;i++){dp.push([]);for(var j=0;j<=m;j++)dp[i][j]=0}
+  for(i=n-1;i>=0;i--)for(j=m-1;j>=0;j--)dp[i][j]=A[i]===B[j]?dp[i+1][j+1]+1:Math.max(dp[i+1][j],dp[i][j+1]);
+  var aOut='',bOut='';i=0;j=0;
+  while(i<n&&j<m){
+    if(A[i]===B[j]){aOut+=esc(A[i]);bOut+=esc(B[j]);i++;j++}
+    else if(dp[i+1][j]>=dp[i][j+1]){aOut+='<del class="gr-del">'+esc(A[i])+'</del>';i++}
+    else{bOut+='<ins class="gr-ins">'+esc(B[j])+'</ins>';j++}
+  }
+  while(i<n){aOut+='<del class="gr-del">'+esc(A[i])+'</del>';i++}
+  while(j<m){bOut+='<ins class="gr-ins">'+esc(B[j])+'</ins>';j++}
+  return{orig:aOut,fixed:bOut};
+}
+
+function scoreRing(score,full){
+  var pct=full>0?Math.max(0,Math.min(1,score/full)):0,C=2*Math.PI*44;
+  return '<div class="gr-ring"><svg width="112" height="112" viewBox="0 0 112 112">'
+    +'<circle cx="56" cy="56" r="44" fill="none" stroke="#efe6d0" stroke-width="10"/>'
+    +'<circle class="gr-ring-arc" cx="56" cy="56" r="44" fill="none" stroke="#c0392b" stroke-width="10" stroke-linecap="round"'
+    +' stroke-dasharray="'+C.toFixed(1)+'" stroke-dashoffset="'+C.toFixed(1)+'" data-off="'+(C*(1-pct)).toFixed(1)+'" transform="rotate(-90 56 56)"/></svg>'
+    +'<div class="gr-ring-num"><b>'+esc(score)+'</b><span>/ '+esc(full)+' 分</span></div></div>';
+}
+
+function renderGradeReport(rec){
+  curGrade=rec;
+  var box=$('grade-out');
+  if(!rec.data){ /* JSON 解析失败：纯文本分段回退，绝不白屏 */
+    box.innerHTML='<div class="card"><h3>📋 批改结果</h3><p class="small">本次返回未能结构化排版，先按原文分段呈现。</p>'
+      +String(rec.out||'').split(/\n{2,}/).map(function(p){return '<p style="white-space:pre-wrap;margin:8px 0">'+esc(p)+'</p>'}).join('')
+      +'<div class="gr-actions"><button class="btn ghost" onclick="copyText(curGrade.out,\'批改原文已复制\')">复制原文</button>'
+      +'<button class="btn ghost" onclick="grade()">重新批改</button></div></div>';
+    return;
+  }
+  var d=rec.data,h='';
+  /* 1 成绩卡 */
+  h+='<div class="gr-hero"><div class="gr-hero-top">'+scoreRing(d.score,d.full)
+    +'<div class="gr-hero-info"><span class="gr-band">'+esc(d.band||rec.type)+'</span>'
+    +'<p class="gr-band-reason">'+esc(d.bandReason)+'</p>'
+    +'<p class="small">'+esc(rec.type)+(d.wordCount?' · 约 '+d.wordCount+' 词':'')+' · '+esc(rec.date)+'</p></div></div>';
+  if(d.dims.length){
+    h+='<div class="gr-dims">'+d.dims.map(function(x){
+      var p=x.full>0?Math.round(Math.max(0,Math.min(1,x.score/x.full))*100):0;
+      return '<div class="gr-dim"><div class="gr-dim-head"><span>'+esc(x.name)+'</span><b>'+esc(x.score)+'/'+esc(x.full)+'</b></div>'
+        +'<div class="bar-wrap gr-bar-wrap"><div class="bar gr-bar" data-w="'+p+'" style="width:0%"></div></div>'
+        +(x.comment?'<p class="small">'+esc(x.comment)+'</p>':'')+'</div>'}).join('')+'</div>';
+  }
+  h+='</div>';
+  /* 操作条 */
+  h+='<div class="gr-actions">'
+    +'<button class="btn ghost" onclick="copyReportMD()">📋 复制报告</button>'
+    +'<button class="btn ghost" onclick="exportReportImage()">🖼 导出长图</button>'
+    +'<button class="btn ghost" onclick="shareReport()">↗ 分享</button>'
+    +'<button class="btn ghost" onclick="grade()">↻ 重新批改</button></div>';
+  /* 2 总评 + 优点 */
+  if(d.summary||d.strengths.length){
+    h+='<div class="card gr-card"><h3>🧭 总评</h3>'
+      +(d.summary?'<p>'+esc(d.summary)+'</p>':'')
+      +(d.strengths.length?'<div class="gr-chips">'+d.strengths.map(function(s){return '<span class="gr-good">✓ '+esc(s)+'</span>'}).join('')+'</div>':'')
+      +'</div>';
+  }
+  /* 3 亮点句 */
+  if(d.highlights.length){
+    h+='<div class="card gr-card"><h3>🌟 亮点句</h3>'+d.highlights.map(function(x,i){
+      return '<div class="gr-hl"><p class="en">'+esc(x.en)+'</p>'
+        +(x.zh?'<p class="zh">'+esc(x.zh)+'</p>':'')+(x.why?'<p class="use">'+esc(x.why)+'</p>':'')
+        +'<button class="gr-mini" onclick="favHighlight('+i+',this)">★ 收藏好句</button></div>'}).join('')+'</div>';
+  }
+  /* 4 逐句批改 */
+  if(d.sentences.length){
+    var types=['全部'];d.sentences.forEach(function(s){if(types.indexOf(s.type)<0)types.push(s.type)});
+    h+='<div class="card gr-card"><h3>🔍 逐句批改 <span class="small">共 '+d.sentences.length+' 处</span></h3>'
+      +'<div class="chips" id="gr-sent-chips">'+types.map(function(t){
+          var c=t==='全部'?d.sentences.length:d.sentences.filter(function(s){return s.type===t}).length;
+          return '<span class="chip'+(t===curSentFilter?' on':'')+'" onclick="setSentFilter(\''+esc(t)+'\')">'+esc(t)+' '+c+'</span>'}).join('')+'</div>'
+      +'<div id="gr-sent-list">'+sentListHTML(d)+'</div>'
+      +'<button class="btn ghost" onclick="addAllWrong()">把全部错句加入错题本</button></div>';
+  }else{
+    h+='<div class="card gr-card"><h3>🔍 逐句批改</h3><p>没有发现明显错误句，语言准确度不错，继续冲语言丰富度。</p></div>';
+  }
+  /* 5 词汇升级 */
+  if(d.vocab.length){
+    h+='<div class="card gr-card"><h3>⬆️ 词汇升级</h3><div class="gr-vocab">'
+      +d.vocab.map(function(v,i){
+        return '<div class="gr-vrow"><div class="gr-vfrom">'+esc(v.from)+'</div><div class="gr-varrow">→</div>'
+          +'<div class="gr-vto"><b>'+esc(v.to)+'</b>'+(v.zh?' <span class="zh">'+esc(v.zh)+'</span>':'')
+          +(v.eg?'<div class="small">'+esc(v.eg)+'</div>':'')+'</div>'
+          +'<button class="gr-mini" onclick="collectVocab('+i+',this)">＋生词本</button></div>'}).join('')
+      +'</div></div>';
+  }
+  /* 6 升格范文 */
+  if(d.model){
+    h+='<div class="card gr-card"><h3>🏆 升格范文</h3>'
+      +(d.modelNotes.length?'<div class="gr-chips">'+d.modelNotes.map(function(n){return '<span class="tag">'+esc(n)+'</span>'}).join('')+'</div>':'')
+      +'<details open><summary>范文全文</summary><div class="body">'+esc(d.model)+'</div></details>'
+      +'<details><summary>与原文逐段对照</summary><div id="gr-compare">'+compareHTML(rec.essay||'',d.model)+'</div></details>'
+      +'<div class="gr-actions"><button class="btn ghost" onclick="copyText(curGrade.data.model,\'范文已复制\')">复制范文</button>'
+      +'<button class="btn ghost" onclick="speakModel()">🔊 朗读范文</button></div></div>';
+  }
+  /* 7 下一步训练 */
+  if(d.next.length){
+    var done=LS.get('grade_tasks',{})[rec.id]||[];
+    h+='<div class="card gr-card"><h3>🎯 下一步训练</h3>'
+      +d.next.map(function(n,i){
+        return '<label class="check gr-task"><input type="checkbox" '+(done[i]?'checked':'')
+          +' onchange="toggleGradeTask('+i+',this.checked)"><span>'+esc(n.task)
+          +(n.why?'<span class="small">（'+esc(n.why)+'）</span>':'')+'</span></label>'}).join('')
+      +'</div>';
+  }
+  box.innerHTML=h;
+  /* 动画：分数环 + 维度条 */
+  setTimeout(function(){
+    var arc=box.querySelector('.gr-ring-arc');if(arc)arc.style.strokeDashoffset=arc.getAttribute('data-off');
+    var bars=box.querySelectorAll('.gr-bar');
+    for(var i=0;i<bars.length;i++)bars[i].style.width=bars[i].getAttribute('data-w')+'%';
+  },60);
+}
+function sentListHTML(d){
+  var list=d.sentences.map(function(s,i){return{s:s,i:i}})
+    .filter(function(x){return curSentFilter==='全部'||x.s.type===curSentFilter});
+  if(!list.length)return '<p class="small">该类型暂无错句。</p>';
+  return list.map(function(x){
+    var diff=wordDiff(x.s.orig,x.s.fixed);
+    return '<div class="gr-sent"><div class="gr-sent-head"><span class="gr-type">'+esc(x.s.type)+'</span>'
+      +'<span><button class="gr-mini" onclick="addSentWrong('+x.i+',this)">＋错题本</button>'
+      +'<button class="gr-mini" onclick="favFixed('+x.i+',this)">★收藏改句</button></span></div>'
+      +'<p class="gr-orig">'+diff.orig+'</p><p class="gr-fixed">'+diff.fixed+'</p>'
+      +(x.s.explain?'<details class="gr-explain"><summary>为什么这样改</summary><div class="body">'+esc(x.s.explain)+'</div></details>':'')
+      +'</div>'}).join('');
+}
+function setSentFilter(t){curSentFilter=t;
+  var cs=$('gr-sent-chips').children;
+  for(var i=0;i<cs.length;i++)cs[i].className='chip'+(cs[i].textContent.indexOf(t)===0?' on':'');
+  $('gr-sent-list').innerHTML=sentListHTML(curGrade.data)}
+function compareHTML(essay,model){
+  var A=String(essay).split(/\n+/).filter(function(p){return p.trim()}),
+      B=String(model).split(/\n+/).filter(function(p){return p.trim()});
+  var n=Math.max(A.length,B.length),h='';
+  for(var i=0;i<n;i++){
+    h+='<div class="gr-cmp"><p class="small">第 '+(i+1)+' 段 · 原文</p><p>'+esc(A[i]||'（无）')+'</p>'
+      +'<p class="small" style="margin-top:6px">升格后</p><p class="gr-cmp-model">'+esc(B[i]||'（无）')+'</p></div>';
+  }
+  return h;
+}
+
+/* ---------- 报告功能 ---------- */
+function favHighlight(i,btn){var x=curGrade.data.highlights[i];addFavSentence(x.en,x.zh);btn.textContent='★ 已收藏';btn.disabled=true}
+function favFixed(i,btn){var s=curGrade.data.sentences[i];addFavSentence(s.fixed,'');btn.textContent='★ 已收藏';btn.disabled=true}
+function addFavSentence(en,zh){if(!en)return;var fav=LS.get('fav',[]);
+  if(!fav.some(function(f){return f.en===en})){fav.unshift({en:en,zh:zh||''});LS.set('fav',fav);renderFav()}
+  toast('已收藏到首页好句')}
+function collectVocab(i,btn){var v=curGrade.data.vocab[i];
+  var wf=LS.get('wordfav',[]);
+  if(wf.indexOf(v.to)<0){wf.unshift(v.to);LS.set('wordfav',wf)}
+  var vb=LS.get('vocab_book',[]);
+  if(!vb.some(function(x){return x.to===v.to})){vb.unshift(v);LS.set('vocab_book',vb)}
+  renderFav();btn.textContent='✓ 已加入';btn.disabled=true;toast('已加入生词本：'+v.to)}
+function addSentWrong(i,btn){var s=curGrade.data.sentences[i];
+  pushWrong('【'+s.type+'】'+s.orig+' → '+s.fixed+(s.explain?'（'+s.explain+'）':''));
+  btn.textContent='✓ 已加入';btn.disabled=true}
+function addAllWrong(){var d=curGrade.data;if(!d||!d.sentences.length)return;
+  d.sentences.forEach(function(s){pushWrong('【'+s.type+'】'+s.orig+' → '+s.fixed+(s.explain?'（'+s.explain+'）':''),true)});
+  renderWrong();toast('已加入错题本 '+d.sentences.length+' 条')}
+function pushWrong(txt,silent){var w=LS.get('wrong',[]);
+  if(w.indexOf(txt)<0){w.unshift(txt);LS.set('wrong',w)}
+  if(!silent){renderWrong();toast('已加入错题本')}}
+function toggleGradeTask(i,v){var all=LS.get('grade_tasks',{});var a=all[curGrade.id]||[];a[i]=v;all[curGrade.id]=a;LS.set('grade_tasks',all)}
+function speakModel(){if(curGrade&&curGrade.data&&curGrade.data.model)speak(curGrade.data.model)}
+
+function reportMD(rec){
+  var d=rec.data;if(!d)return rec.out||'';
+  var L=['# 英语作文批改报告（'+rec.type+'）','',
+    '**得分：'+d.score+' / '+d.full+'**'+(d.band?'（'+d.band+'）':'')+(d.bandReason?' — '+d.bandReason:''),''];
+  if(d.dims.length){L.push('## 维度');d.dims.forEach(function(x){L.push('- '+x.name+'：'+x.score+'/'+x.full+(x.comment?'，'+x.comment:''))});L.push('')}
+  if(d.summary)L.push('## 总评','',d.summary,'');
+  if(d.highlights.length){L.push('## 亮点句');d.highlights.forEach(function(x){L.push('- '+x.en+(x.why?'（'+x.why+'）':''))});L.push('')}
+  if(d.sentences.length){L.push('## 逐句批改');d.sentences.forEach(function(s,i){
+    L.push((i+1)+'. 【'+s.type+'】~~'+s.orig+'~~ → **'+s.fixed+'**');if(s.explain)L.push('   '+s.explain)});L.push('')}
+  if(d.vocab.length){L.push('## 词汇升级');d.vocab.forEach(function(v){L.push('- '+v.from+' → **'+v.to+'**'+(v.zh?'（'+v.zh+'）':''))});L.push('')}
+  if(d.model)L.push('## 升格范文','',d.model,'');
+  if(d.next.length){L.push('## 下一步训练');d.next.forEach(function(n){L.push('- [ ] '+n.task+(n.why?'（'+n.why+'）':''))})}
+  return L.join('\n');
+}
+function copyReportMD(){if(curGrade)copyText(reportMD(curGrade),'批改报告已复制（Markdown）')}
+function shareReport(){if(!curGrade)return;
+  var d=curGrade.data;
+  var txt=d?('我的'+curGrade.type+'批改：'+d.score+'/'+d.full+'分'+(d.band?'（'+d.band+'）':'')+'。'+(d.summary||'')):'英语作文批改报告';
+  if(navigator.share)navigator.share({title:'英语批改报告',text:txt,url:location.href}).catch(function(){});
+  else copyText(txt+'\n'+location.href,'分享文本已复制')}
+
+/* 导出长图：canvas 纯前端绘制 */
+function exportReportImage(){
+  if(!curGrade||!curGrade.data){toast('先完成一次批改');return}
+  var d=curGrade.data,W=750,pad=44,inner=W-pad*2;
+  var cv=document.createElement('canvas');var ctx=cv.getContext('2d');
+  function wrap(text,font,maxW){
+    ctx.font=font;var lines=[];
+    String(text||'').split('\n').forEach(function(para){
+      if(!para){lines.push('');return}
+      var line='';
+      para.split(/(\s+)/).forEach(function(w){
+        if(ctx.measureText(line+w).width>maxW&&line){lines.push(line);line=w.replace(/^\s+/,'')}
+        else line+=w;
+        while(ctx.measureText(line).width>maxW&&line.length>1){ /* 长中文串硬折 */
+          var k=line.length-1;while(k>1&&ctx.measureText(line.slice(0,k)).width>maxW)k--;
+          lines.push(line.slice(0,k));line=line.slice(k);}
+      });
+      if(line)lines.push(line);
+    });
+    return lines;
+  }
+  /* 先排版算高度 */
+  var blocks=[];
+  function add(text,font,color,lh,gap){blocks.push({lines:wrap(text,font,inner),font:font,color:color,lh:lh,gap:gap||0})}
+  add('高中英语方法库 · 批改报告','bold 30px sans-serif','#1d2a3a',40,6);
+  add(curGrade.type+'  '+curGrade.date,'22px sans-serif','#8a7a5c',30,18);
+  add('得分 '+d.score+' / '+d.full+(d.band?'   '+d.band:''),'bold 44px sans-serif','#c0392b',56,4);
+  if(d.bandReason)add(d.bandReason,'24px sans-serif','#3c4a5a',34,14);
+  d.dims.forEach(function(x){add(x.name+'  '+x.score+'/'+x.full+(x.comment?'  '+x.comment:''),'23px sans-serif','#1d2a3a',32,2)});
+  if(d.summary){add('','20px sans-serif','#000',14,0);add('总评','bold 27px sans-serif','#1d2a3a',36,4);add(d.summary,'24px sans-serif','#3c4a5a',36,12)}
+  if(d.sentences.length){add('逐句批改','bold 27px sans-serif','#1d2a3a',36,4);
+    d.sentences.forEach(function(s,i){
+      add((i+1)+'. 【'+s.type+'】'+s.orig,'23px sans-serif','#922b21',32,0);
+      add('→ '+s.fixed,'23px sans-serif','#3f6b45',32,2);
+      if(s.explain)add(s.explain,'22px sans-serif','#8a7a5c',30,10);
+    })}
+  if(d.vocab.length){add('词汇升级','bold 27px sans-serif','#1d2a3a',36,4);
+    d.vocab.forEach(function(v){add(v.from+' → '+v.to+(v.zh?'（'+v.zh+'）':''),'23px sans-serif','#1d2a3a',32,2)})}
+  if(d.model){add('','20px sans-serif','#000',14,0);add('升格范文','bold 27px sans-serif','#1d2a3a',36,4);
+    add(d.model,'24px sans-serif','#1d2a3a',36,12)}
+  if(d.next.length){add('下一步训练','bold 27px sans-serif','#1d2a3a',36,4);
+    d.next.forEach(function(n){add('□ '+n.task,'23px sans-serif','#3c4a5a',32,2)})}
+  var H=pad*2;blocks.forEach(function(b){H+=b.lines.length*b.lh+b.gap});
+  cv.width=W;cv.height=H;
+  ctx.fillStyle='#fdfaf2';ctx.fillRect(0,0,W,H);
+  ctx.fillStyle='#c0392b';ctx.fillRect(0,0,W,10);
+  var y=pad;
+  blocks.forEach(function(b){ctx.font=b.font;ctx.fillStyle=b.color;
+    b.lines.forEach(function(l){y+=b.lh;ctx.fillText(l,pad,y-b.lh*0.22)});y+=b.gap});
+  var a=document.createElement('a');
+  a.download='批改报告-'+curGrade.type+'-'+d.score+'分.png';
+  a.href=cv.toDataURL('image/png');
+  document.body.appendChild(a);a.click();document.body.removeChild(a);
+  toast('长图已生成，看下载/相册');
+}
+
+/* ---------- 历史回看 + 分数趋势 ---------- */
+function renderHist(){
+  var h=LS.get('grades',[]),box=$('grade-hist');if(!box)return;
+  if(!h.length){box.innerHTML='<p class="small">暂无记录</p>';return}
+  var scored=h.filter(function(x){return x.score!=null&&x.full}).slice(0,12).reverse();
+  var trend='';
+  if(scored.length>=2){
+    var W=320,H=90,pl=8,pr=8,pt=14,pb=20;
+    var pts=scored.map(function(x,i){
+      var px=pl+(W-pl-pr)*(scored.length===1?0.5:i/(scored.length-1));
+      var py=pt+(H-pt-pb)*(1-x.score/x.full);
+      return{x:px,y:py,s:x.score};
+    });
+    trend='<p class="small">分数趋势（最近 '+scored.length+' 篇，按得分率）</p>'
+      +'<svg viewBox="0 0 '+W+' '+H+'" style="width:100%;height:auto;display:block">'
+      +'<polyline fill="none" stroke="#c0392b" stroke-width="2.5" points="'+pts.map(function(p){return p.x.toFixed(1)+','+p.y.toFixed(1)}).join(' ')+'"/>'
+      +pts.map(function(p){return '<circle cx="'+p.x.toFixed(1)+'" cy="'+p.y.toFixed(1)+'" r="4" fill="#c0392b"/>'
+        +'<text x="'+p.x.toFixed(1)+'" y="'+(p.y-8).toFixed(1)+'" font-size="11" fill="#1d2a3a" text-anchor="middle">'+p.s+'</text>'}).join('')
+      +'</svg>';
+  }
+  box.innerHTML=trend+h.slice(0,15).map(function(x,i){
+    var chip=x.score!=null?'<span class="gr-score-chip">'+esc(x.score)+'/'+esc(x.full)+'</span>':'';
+    return '<div class="gr-hist-row" onclick="viewHist('+i+')"><span>'+esc(x.date)+' · '+esc(x.type)+'</span>'+chip+'</div>';
+  }).join('')+'<p class="small">点一条回看完整报告。</p>';
+}
+function viewHist(i){
+  var h=LS.get('grades',[]),rec=h[i];if(!rec)return;
+  if(!rec.id)rec.id='old'+i;
+  if(rec.data===undefined)rec.data=parseGradeJSON(rec.out);
+  curSentFilter='全部';
+  renderGradeReport(rec);
+  $('grade-out').scrollIntoView({behavior:'smooth',block:'start'});
+}
+renderHist();
 
 </script>
 </body>
