@@ -266,12 +266,25 @@ body.no-anim *:not(.spin){transition:none!important;animation:none!important}
 .style-prev .pv-dot{position:absolute;right:8px;bottom:8px;width:16px;height:16px;border-radius:50%}
 .style-card b{font-size:14px;display:block}
 .style-card span{font-size:11.5px;color:var(--ink3);line-height:1.45;display:block;margin-top:2px}
-/* 六花装饰（默认隐藏，二次元/杂志·六花显示） */
-#rikka-deco{display:none;position:absolute;right:2px;bottom:0;width:118px;z-index:1;pointer-events:none}
-#rikka-deco svg{width:100%;height:auto;display:block}
-body[data-style="anime"] #rikka-deco,body[data-style="magrikka"] #rikka-deco{display:block}
-body[data-style="anime"] .hero p,body[data-style="magrikka"] .hero p{max-width:66%}
-body[data-style="anime"] .hero h2,body[data-style="magrikka"] .hero h2{max-width:72%}
+/* 六花落款（默认隐藏，二次元/杂志·六花显示）：文档流内排版，绝不绝对定位压内容 */
+#rikka-deco{display:none;align-items:center;justify-content:flex-end;gap:10px;margin-top:16px;padding-top:13px;position:relative;z-index:1}
+body[data-style="anime"] #rikka-deco,body[data-style="magrikka"] #rikka-deco{display:flex}
+.rikka-seal{flex:0 0 auto;width:36px;height:36px;display:flex;align-items:center;justify-content:center;background:#c8402a;color:#fff;font-family:"Songti SC","STSong","Noto Serif SC",serif;font-size:19px;font-weight:700;line-height:1;border-radius:5px;transform:rotate(-3deg);box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.55)}
+.rikka-sign{display:flex;flex-direction:column;gap:2px;text-align:left}
+.rikka-sign b{font-size:13px;letter-spacing:3px;line-height:1.2}
+.rikka-sign i{font-style:normal;font-size:9.5px;letter-spacing:2px;opacity:.65;line-height:1.2}
+body[data-style="magrikka"] #rikka-deco{border-top:1px solid #e7e7e7;color:#111}
+body[data-style="anime"] #rikka-deco{border-top:1px solid rgba(255,255,255,.4);color:#fff}
+body[data-style="anime"] .rikka-seal{background:linear-gradient(135deg,#ff8fc0,#ff5c9e);border-radius:50%;font-family:inherit;font-size:17px}
+/* Hero 通用防重叠：水印只作背景且不压数据区，内容层级在上 */
+.hero::after{pointer-events:none;z-index:0}
+.hero .k{position:relative;z-index:1}
+.hero-stats{min-width:0}
+.hero-stat{min-width:0}
+.hero-stat b,.hero-stat span{white-space:nowrap}
+.hero-bar-lab span{white-space:nowrap}
+/* ENGLISH 水印在手机宽度必然压到标题/数据区，全风格去掉，Hero 靠渐变与排版撑场 */
+.hero::after{display:none}
 
 /* ---------- 2 深色科技 ---------- */
 body[data-style="tech"]{--paper:#070b1a;--paper2:#111936;--paper3:#1a2450;--ink:#eef4ff;--ink2:#aebadd;--ink3:#6f7ca8;--line:#26336b;--line2:#1c2852;--seal:#00e5ff;--violet:#7c5cff;--indigo:#00b3ff;--coral:#ff5c8a;--teal:#00e5c7;--amber:#ffc24d;--pink:#ff4dd8;--grad:linear-gradient(120deg,#00e5ff,#7c5cff 55%,#ff4dd8);--grad-soft:linear-gradient(120deg,rgba(0,229,255,.14),rgba(124,92,255,.16),rgba(255,77,216,.12));--ok:#2ee6a8;--okbg:#0c2e2a;--bad:#ff8fa8;--badbg:#36182a;--shadow:0 2px 8px rgba(0,0,0,.5),0 16px 38px rgba(0,0,0,.45);--shadow-lg:0 18px 46px rgba(0,180,255,.25);--r:18px;
@@ -311,7 +324,7 @@ body[data-style^="mag"] h2.pt{font-size:32px;letter-spacing:-1.2px;text-transfor
 body[data-style^="mag"] h2.pt::after{width:64px;height:7px;border-radius:0;background:#e10600}
 body[data-style^="mag"] .hero{background:#fff;color:#111;border-radius:0;box-shadow:none;border-top:8px solid #111;border-bottom:1.5px solid #111;padding:22px 4px 20px;overflow:visible;animation:none}
 body[data-style^="mag"] .hero::before{display:none}
-body[data-style^="mag"] .hero::after{color:rgba(0,0,0,.05);bottom:2px}
+body[data-style^="mag"] .hero::after{display:none}
 body[data-style^="mag"] .hero .k{background:#e10600;color:#fff;border-radius:0;letter-spacing:2.5px}
 body[data-style^="mag"] .hero h2{font-size:38px;letter-spacing:-1.5px;line-height:1.12}
 body[data-style^="mag"] .hero p{color:#3d3d3d}
@@ -401,7 +414,9 @@ body[data-style="magrikka"] .hero-bar i{background:#c8402a}
 body[data-style="magrikka"] .tag{background:#c8402a}
 body[data-style="magrikka"] .gr-band{background:#c8402a}
 body[data-style="magrikka"] .mod .ic{border-color:#c8402a;color:#c8402a}
-body[data-style="magrikka"] #rikka-deco{width:104px;bottom:6px}
+body[data-style="magrikka"] .hero{border-top-color:#c8402a}
+body[data-style="magrikka"] .hero-stat b{color:#111}
+body[data-style="magrikka"] .hero-stat:first-child b{color:#c8402a}
 
 /* ---------- 7 杂志·科技 ---------- */
 body[data-style="magtech"]{--seal:#0066ff;--violet:#0066ff;--indigo:#0066ff;--coral:#0066ff;--grad:linear-gradient(90deg,#0066ff,#00c2ff);--grad-soft:#e6f1ff}
@@ -430,7 +445,7 @@ body[data-style="paperink"] h2.pt,body[data-style="paperink"] .card h3,body[data
 body[data-style="paperink"] h2.pt::after{background:var(--seal);width:40px;height:4px;border-radius:0}
 body[data-style="paperink"] .hero{background:var(--paper2);color:var(--ink);border:1px solid var(--line);border-radius:10px;box-shadow:var(--shadow);animation:none}
 body[data-style="paperink"] .hero::before{display:none}
-body[data-style="paperink"] .hero::after{color:rgba(43,38,32,.06)}
+body[data-style="paperink"] .hero::after{display:none}
 body[data-style="paperink"] .hero .k{background:var(--seal);color:#fff;border-radius:2px}
 body[data-style="paperink"] .hero h2{font-family:var(--serif);letter-spacing:1px}
 body[data-style="paperink"] .hero p{color:var(--ink2)}
@@ -457,7 +472,26 @@ body[data-style="paperink"] .gr-type{background:var(--seal);border-radius:2px}
 body[data-style="paperink"] .seg button.on{background:var(--seal);box-shadow:none}
 body[data-style="paperink"] .gear{border:1px solid var(--line);color:var(--seal)}
 body[data-style="paperink"] details{border-radius:10px;border:1px solid var(--line2)}
-@media (max-width:380px){.style-grid{grid-template-columns:1fr 1fr}body[data-style^="mag"] .hero h2{font-size:32px}#rikka-deco{width:96px}}
+/* 杂志系方框软化：保留编辑秩序，边框变细、圆角微开，不再硬邦邦 */
+body[data-style^="mag"] .quick button,body[data-style^="mag"] .mod{border:1px solid #111;border-radius:10px}
+body[data-style^="mag"] .quick .qi,body[data-style^="mag"] .mod .ic{border-width:1px}
+body[data-style^="mag"] input[type=text],body[data-style^="mag"] input[type=password],body[data-style^="mag"] textarea,body[data-style^="mag"] select{border-width:1px;border-radius:10px}
+body[data-style^="mag"] .gear{border-width:1px;border-radius:10px}
+body[data-style^="mag"] .chip{border-width:1px;border-radius:99px}
+body[data-style^="mag"] .btn{border-radius:99px}
+body[data-style^="mag"] .opt{border-width:1px;border-radius:10px}
+body[data-style^="mag"] .stat .in{border-width:1px;border-radius:10px}
+body[data-style^="mag"] .hero{padding-left:2px;padding-right:2px}
+body[data-style^="mag"] .hero-stats{gap:0}
+body[data-style^="mag"] .hero-stat{padding:2px 8px 2px 0}
+body[data-style^="mag"] .hero-stat+.hero-stat{padding-left:10px}
+@media (max-width:400px){
+body[data-style^="mag"] .hero h2{font-size:34px}
+body[data-style^="mag"] .hero-stat b{font-size:26px}
+body[data-style^="mag"] .hero-stat span{font-size:10.5px;letter-spacing:0}
+.hero-stat b{font-size:22px}
+}
+@media (max-width:380px){.style-grid{grid-template-columns:1fr 1fr}body[data-style^="mag"] .hero h2{font-size:31px}body[data-style^="mag"] .top h1{font-size:22px}.rikka-sign i{display:none}}
 
 </style>
 </head>
@@ -8539,22 +8573,9 @@ function renderStyleGrid(){
   var seg=document.getElementById('seg-theme');
   if(seg)seg.style.opacity=(cur==='modern')?'1':'.4';
 }
-var RIKKA_SVG='<svg viewBox="0 0 140 170" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">'+
-'<path d="M96 30 q34 6 30 52 q-2 30 -18 44 l-8 -6 q12 -40 -6 -82 z" fill="#3a3568"/>'+
-'<circle cx="66" cy="62" r="40" fill="#ffe3d3"/>'+
-'<path d="M26 62 q-4 -46 40 -48 q44 2 40 48 q-2 -26 -16 -34 q4 10 2 16 q-10 -14 -26 -14 q-24 0 -32 20 q-6 -8 -8 12z" fill="#45407c"/>'+
-'<path d="M94 18 l16 -10 q6 12 -2 20 l14 2 q-4 14 -18 12 l-12 -8z" fill="#ffd166"/>'+
-'<circle cx="88" cy="66" r="13" fill="#ffffff" stroke="#d9d4f5" stroke-width="2"/>'+
-'<path d="M40 30 L96 58" stroke="#8f8ac9" stroke-width="3" stroke-linecap="round"/>'+
-'<circle cx="48" cy="68" r="4.5" fill="#2c2a55"/><circle cx="49.5" cy="66.5" r="1.5" fill="#fff"/>'+
-'<ellipse cx="40" cy="82" rx="7" ry="4" fill="#ffb3c8" opacity=".8"/><ellipse cx="92" cy="84" rx="6" ry="3.5" fill="#ffb3c8" opacity=".6"/>'+
-'<path d="M58 86 q6 5 12 0" stroke="#c96a7a" stroke-width="2.5" fill="none" stroke-linecap="round"/>'+
-'<path d="M38 168 q2 -44 28 -48 q26 4 28 48z" fill="#ffffff"/>'+
-'<path d="M48 122 l18 14 l18 -14 l-4 22 l-14 8 l-14 -8z" fill="#3a3568"/>'+
-'<path d="M66 136 l-12 -8 q-8 8 0 14 l12 -2 l12 2 q8 -6 0 -14z" fill="#e1063c"/>'+
-'<path d="M20 34 l2.5 6 6 2.5 -6 2.5 -2.5 6 -2.5 -6 -6 -2.5 6 -2.5z" fill="#ffd166"/>'+
-'<path d="M118 96 l2 5 5 2 -5 2 -2 5 -2 -5 -5 -2 5 -2z" fill="#ff8fc0"/>'+
-'<circle cx="14" cy="86" r="3" fill="#8fd0ff"/><circle cx="126" cy="44" r="3.5" fill="#ffd166"/></svg>';
+/* 六花元素：克制的编辑式落款——朱砂印章「眼」+ 细线 + 字标，不用手绘头像 */
+var RIKKA_SVG='<span class="rikka-seal" aria-hidden="true">眼</span>'+
+'<span class="rikka-sign"><b>邪王真眼</b><i>RIKKA · 陪你冲 120+</i></span>';
 function injectRikka(){
   var hero=document.querySelector('.hero');
   if(!hero||document.getElementById('rikka-deco'))return;
