@@ -252,6 +252,212 @@ input[type=range]{width:150px;accent-color:var(--violet)}
 body.fs-s{zoom:.92}body.fs-l{zoom:1.1}
 body.no-anim *:not(.spin){transition:none!important;animation:none!important}
 @media (max-width:380px){.hero h2{font-size:26px}.gr-ring{flex-basis:96px;width:96px;height:96px}.page{padding:12px 14px 26px}.top{padding:15px 16px 10px}.hero-stat b{font-size:20px}}
+/* ===== 多风格主题层：body[data-style] 覆盖，现代活力为默认基础 ===== */
+/* 风格选择器 */
+.style-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:4px 0 6px}
+.style-card{border:2px solid var(--line);border-radius:16px;padding:10px;cursor:pointer;background:var(--paper2);text-align:left;font-family:inherit;color:var(--ink);transition:border-color .18s,transform .15s;position:relative}
+.style-card:active{transform:scale(.97)}
+.style-card.on{border-color:var(--violet);box-shadow:0 8px 20px rgba(80,60,220,.18)}
+.style-card.on::after{content:"✓";position:absolute;right:8px;top:8px;width:20px;height:20px;border-radius:50%;background:var(--violet);color:#fff;font-size:12px;font-weight:800;display:flex;align-items:center;justify-content:center}
+.style-prev{height:56px;border-radius:10px;margin-bottom:8px;position:relative;overflow:hidden;padding:8px}
+.style-prev i{display:block;height:7px;border-radius:99px;margin-bottom:5px}
+.style-prev .pv-t{width:58%;height:10px}
+.style-prev .pv-a{width:82%}.style-prev .pv-b{width:44%}
+.style-prev .pv-dot{position:absolute;right:8px;bottom:8px;width:16px;height:16px;border-radius:50%}
+.style-card b{font-size:14px;display:block}
+.style-card span{font-size:11.5px;color:var(--ink3);line-height:1.45;display:block;margin-top:2px}
+/* 六花装饰（默认隐藏，二次元/杂志·六花显示） */
+#rikka-deco{display:none;position:absolute;right:2px;bottom:0;width:118px;z-index:1;pointer-events:none}
+#rikka-deco svg{width:100%;height:auto;display:block}
+body[data-style="anime"] #rikka-deco,body[data-style="magrikka"] #rikka-deco{display:block}
+body[data-style="anime"] .hero p,body[data-style="magrikka"] .hero p{max-width:66%}
+body[data-style="anime"] .hero h2,body[data-style="magrikka"] .hero h2{max-width:72%}
+
+/* ---------- 2 深色科技 ---------- */
+body[data-style="tech"]{--paper:#070b1a;--paper2:#111936;--paper3:#1a2450;--ink:#eef4ff;--ink2:#aebadd;--ink3:#6f7ca8;--line:#26336b;--line2:#1c2852;--seal:#00e5ff;--violet:#7c5cff;--indigo:#00b3ff;--coral:#ff5c8a;--teal:#00e5c7;--amber:#ffc24d;--pink:#ff4dd8;--grad:linear-gradient(120deg,#00e5ff,#7c5cff 55%,#ff4dd8);--grad-soft:linear-gradient(120deg,rgba(0,229,255,.14),rgba(124,92,255,.16),rgba(255,77,216,.12));--ok:#2ee6a8;--okbg:#0c2e2a;--bad:#ff8fa8;--badbg:#36182a;--shadow:0 2px 8px rgba(0,0,0,.5),0 16px 38px rgba(0,0,0,.45);--shadow-lg:0 18px 46px rgba(0,180,255,.25);--r:18px;
+background-image:radial-gradient(620px 340px at 90% -80px,rgba(0,229,255,.16),transparent 65%),radial-gradient(560px 320px at -10% 10%,rgba(124,92,255,.18),transparent 65%),radial-gradient(480px 300px at 110% 55%,rgba(255,77,216,.1),transparent 65%)}
+body[data-style="tech"] .top{background:rgba(7,11,26,.82)}
+body[data-style="tech"] .top h1{background:linear-gradient(90deg,#00e5ff,#7c5cff,#ff4dd8);-webkit-background-clip:text;background-clip:text}
+body[data-style="tech"] .hero{background:linear-gradient(130deg,#0a1a3d,#1a1160 55%,#3d0a4d);border:1px solid rgba(0,229,255,.4);box-shadow:0 0 0 1px rgba(124,92,255,.25),0 22px 50px rgba(0,140,255,.28)}
+body[data-style="tech"] .hero-stat{background:rgba(10,20,50,.55);border-color:rgba(0,229,255,.35)}
+body[data-style="tech"] .hero-stat b{color:#7df3ff;font-family:var(--mono)}
+body[data-style="tech"] .card,body[data-style="tech"] .mod,body[data-style="tech"] details,body[data-style="tech"] .gr-hero,body[data-style="tech"] .gr-sent{border:1px solid var(--line)}
+body[data-style="tech"] .nav{background:rgba(13,20,48,.88);border:1px solid rgba(0,229,255,.28);box-shadow:0 16px 42px rgba(0,0,0,.55)}
+body[data-style="tech"] .flash{background:linear-gradient(130deg,#0a2a5e,#3d1a8f 60%,#7a0a6d);border:1px solid rgba(0,229,255,.4)}
+body[data-style="tech"] .stat .num{font-family:var(--mono);color:#7df3ff}
+body[data-style="tech"] .gr-toast{background:#16235c;border:1px solid rgba(0,229,255,.4)}
+
+/* ---------- 3 二次元 ---------- */
+body[data-style="anime"]{--paper:#eaf6ff;--paper2:#ffffff;--paper3:#ffeef7;--ink:#2c2a55;--ink2:#5d5a8a;--ink3:#9a97c4;--line:#ffd9ec;--line2:#ffe7f3;--seal:#ff6fae;--violet:#8a6cff;--indigo:#4db2ff;--coral:#ff6fae;--teal:#2fd4c4;--amber:#ffb84d;--pink:#ff6fae;--grad:linear-gradient(120deg,#4db2ff,#8a6cff 52%,#ff6fae);--grad-soft:linear-gradient(120deg,rgba(77,178,255,.13),rgba(255,111,174,.13));--ok:#12b886;--okbg:#e0faf2;--bad:#ff5c7a;--badbg:#ffe9ef;--shadow:0 3px 8px rgba(120,90,200,.07),0 16px 34px rgba(255,120,180,.14);--shadow-lg:0 18px 42px rgba(255,111,174,.35);--r:24px;
+background-image:radial-gradient(560px 300px at 90% -60px,rgba(255,150,200,.35),transparent 65%),radial-gradient(620px 340px at -12% 4%,rgba(110,200,255,.35),transparent 65%),radial-gradient(460px 280px at 108% 48%,rgba(255,214,130,.3),transparent 65%)}
+body[data-style="anime"] .top h1{background:linear-gradient(90deg,#2f9bff,#8a6cff,#ff5c9e);-webkit-background-clip:text;background-clip:text}
+body[data-style="anime"] .hero{background:linear-gradient(125deg,#57b8ff,#8a7cff 48%,#ff8fc0 105%);border-radius:30px}
+body[data-style="anime"] .hero .k{background:rgba(255,255,255,.35)}
+body[data-style="anime"] .mod,body[data-style="anime"] details{border-radius:26px}
+body[data-style="anime"] .mod .ic{border-radius:50%}
+body[data-style="anime"] .quick .qi{border-radius:50%}
+body[data-style="anime"] .nav{border:2px solid #ffd9ec}
+body[data-style="anime"] .chip{border-color:#ffc7e2}
+body[data-style="anime"] .flash{background:linear-gradient(130deg,#57b8ff,#a07cff 55%,#ff8fc0)}
+body[data-style="anime"] .gear{border-radius:50%;color:#ff5c9e}
+
+/* ---------- 杂志系共享（4/5/6/7） ---------- */
+body[data-style^="mag"]{--paper:#ffffff;--paper2:#ffffff;--paper3:#f4f4f4;--ink:#111111;--ink2:#3d3d3d;--ink3:#8a8a8a;--line:#111111;--line2:#e7e7e7;--seal:#e10600;--violet:#e10600;--indigo:#111111;--coral:#e10600;--teal:#111111;--amber:#e10600;--pink:#e10600;--grad:linear-gradient(90deg,#e10600,#e10600);--grad-soft:#fdecea;--ok:#0a7a4b;--okbg:#e6f4ec;--bad:#d90429;--badbg:#fdecea;--shadow:none;--shadow-lg:none;--r:4px;background-image:none}
+body[data-style^="mag"] .top{background:#fff;border-bottom:3px solid #111;padding-bottom:10px}
+body[data-style^="mag"] .top h1{background:none;color:#111;font-size:25px;letter-spacing:-1px;text-transform:uppercase}
+body[data-style^="mag"] .top .sub{color:#e10600;letter-spacing:3.5px}
+body[data-style^="mag"] .gear{box-shadow:none;border:1.5px solid #111;border-radius:2px;color:#111}
+body[data-style^="mag"] h2.pt{font-size:32px;letter-spacing:-1.2px;text-transform:uppercase}
+body[data-style^="mag"] h2.pt::after{width:64px;height:7px;border-radius:0;background:#e10600}
+body[data-style^="mag"] .hero{background:#fff;color:#111;border-radius:0;box-shadow:none;border-top:8px solid #111;border-bottom:1.5px solid #111;padding:22px 4px 20px;overflow:visible;animation:none}
+body[data-style^="mag"] .hero::before{display:none}
+body[data-style^="mag"] .hero::after{color:rgba(0,0,0,.05);bottom:2px}
+body[data-style^="mag"] .hero .k{background:#e10600;color:#fff;border-radius:0;letter-spacing:2.5px}
+body[data-style^="mag"] .hero h2{font-size:38px;letter-spacing:-1.5px;line-height:1.12}
+body[data-style^="mag"] .hero p{color:#3d3d3d}
+body[data-style^="mag"] .hero-stats{border-top:1.5px solid #111;padding-top:14px}
+body[data-style^="mag"] .hero-stat{background:none;border:none;border-right:1px solid #e7e7e7;border-radius:0;backdrop-filter:none;text-align:left;padding:2px 10px 2px 0}
+body[data-style^="mag"] .hero-stat:last-child{border-right:none}
+body[data-style^="mag"] .hero-stat b{font-size:30px;letter-spacing:-1px}
+body[data-style^="mag"] .hero-stat span{color:#8a8a8a;font-weight:700}
+body[data-style^="mag"] .hero-bar{background:#eee;border-radius:0;height:6px}
+body[data-style^="mag"] .hero-bar i{background:#e10600;border-radius:0}
+body[data-style^="mag"] .hero-bar-lab{color:#8a8a8a;font-weight:700}
+body[data-style^="mag"] .card,body[data-style^="mag"] details,body[data-style^="mag"] .passage,body[data-style^="mag"] .result,body[data-style^="mag"] .gr-hero,body[data-style^="mag"] .gr-sent{border-radius:0;box-shadow:none;border-top:2.5px solid #111;padding-left:2px;padding-right:2px}
+body[data-style^="mag"] .card h3,body[data-style^="mag"] summary{letter-spacing:-.4px}
+body[data-style^="mag"] .mod{border:1.5px solid #111;border-radius:0;box-shadow:none}
+body[data-style^="mag"] .mod .ic{background:#fff!important;color:#111;border:1.5px solid #111;border-radius:50%}
+body[data-style^="mag"] .quick button{border:1.5px solid #111;border-radius:0;box-shadow:none}
+body[data-style^="mag"] .quick .qi{background:#fff!important;color:#111;box-shadow:none;border:1.5px solid #111;border-radius:50%}
+body[data-style^="mag"] .btn{background:#111;border-radius:2px;box-shadow:none;letter-spacing:2px}
+body[data-style^="mag"] .btn.blue{background:#fff;color:#111;border:1.5px solid #111;box-shadow:none}
+body[data-style^="mag"] .btn.ghost{background:#f4f4f4;color:#111}
+body[data-style^="mag"] .chip{border:1.5px solid #111;border-radius:2px;color:#111}
+body[data-style^="mag"] .chip.on{background:#111;color:#fff;box-shadow:none}
+body[data-style^="mag"] input[type=text],body[data-style^="mag"] input[type=password],body[data-style^="mag"] textarea,body[data-style^="mag"] select{border:1.5px solid #111;border-radius:2px}
+body[data-style^="mag"] input:focus,body[data-style^="mag"] textarea:focus,body[data-style^="mag"] select:focus{border-color:#e10600;box-shadow:none}
+body[data-style^="mag"] .tag{background:#e10600;color:#fff;border-radius:0;letter-spacing:1px}
+body[data-style^="mag"] .nav{left:0;right:0;bottom:0;border-radius:0;background:#fff;border-top:2.5px solid #111;box-shadow:none;backdrop-filter:none;max-width:none;padding:6px 4px calc(6px + env(safe-area-inset-bottom))}
+body[data-style^="mag"] .nav a{border-radius:0;color:#8a8a8a}
+body[data-style^="mag"] .nav a.on{background:#111;color:#fff;box-shadow:none;transform:none}
+body[data-style^="mag"] .flash{background:#111;border-radius:0;box-shadow:none}
+body[data-style^="mag"] .stat .in{border:1.5px solid #111;border-radius:0;box-shadow:none}
+body[data-style^="mag"] .stat .in::before{background:#e10600}
+body[data-style^="mag"] .stat .num{font-size:30px;letter-spacing:-1px}
+body[data-style^="mag"] .gr-hero::before{background:#e10600;height:8px}
+body[data-style^="mag"] .gr-band{background:#e10600;border-radius:0;box-shadow:none}
+body[data-style^="mag"] .gr-ring-num b{background:none;color:#111}
+body[data-style^="mag"] .gr-type{background:#111;border-radius:0}
+body[data-style^="mag"] .gr-good{border-radius:0}
+body[data-style^="mag"] .gr-score-chip{background:#111;border-radius:0}
+body[data-style^="mag"] .seg{border-radius:2px;border:1.5px solid #111;background:#fff}
+body[data-style^="mag"] .seg button{border-radius:0}
+body[data-style^="mag"] .seg button.on{background:#111;box-shadow:none}
+body[data-style^="mag"] .switch{border-radius:2px;border:1.5px solid #111;background:#fff}
+body[data-style^="mag"] .switch i{border-radius:0;background:#111;box-shadow:none;top:2px}
+body[data-style^="mag"] .switch.on{background:#e10600}
+body[data-style^="mag"] .switch.on i{background:#fff}
+body[data-style^="mag"] .guide{border-radius:0;border-left:5px solid #e10600}
+body[data-style^="mag"] .err{border-radius:0}
+body[data-style^="mag"] .opt{border:1.5px solid #111;border-radius:2px}
+body[data-style^="mag"] .lv{border-radius:0}
+body[data-style^="mag"] .bar-wrap,body[data-style^="mag"] .bar{border-radius:0}
+body[data-style^="mag"] .style-card{border-radius:2px}
+body[data-style^="mag"] .style-card.on{border-color:#e10600;box-shadow:none}
+body[data-style^="mag"] .style-card.on::after{background:#e10600;border-radius:0}
+
+/* ---------- 5 杂志·波普色彩 ---------- */
+body[data-style="magpop"]{--violet:#2244ff;--seal:#ff2e2e;--grad:linear-gradient(90deg,#ff2e2e,#ff2e2e);--grad-soft:#fff3d6}
+body[data-style="magpop"] .hero{border-top:none;position:relative}
+body[data-style="magpop"] .hero::before{display:block;content:"";position:absolute;left:0;right:0;top:0;height:10px;background:repeating-linear-gradient(90deg,#ff2e2e 0 56px,#ffd400 56px 112px,#2244ff 112px 168px,#00b894 168px 224px)}
+body[data-style="magpop"] .hero .k{background:#ffd400;color:#111}
+body[data-style="magpop"] .hero-stat:nth-child(1) b{color:#ff2e2e}
+body[data-style="magpop"] .hero-stat:nth-child(2) b{color:#2244ff}
+body[data-style="magpop"] .hero-stat:nth-child(3) b{color:#00a37a}
+body[data-style="magpop"] .hero-stat:nth-child(4) b{color:#ff8a00}
+body[data-style="magpop"] h2.pt::after{background:repeating-linear-gradient(90deg,#ff2e2e 0 22px,#ffd400 22px 44px,#2244ff 44px 66px);width:88px}
+body[data-style="magpop"] .grid .cell:nth-child(4n+1) .mod .ic{background:#ff2e2e!important;color:#fff;border-color:#ff2e2e}
+body[data-style="magpop"] .grid .cell:nth-child(4n+2) .mod .ic{background:#ffd400!important;color:#111;border-color:#ffd400}
+body[data-style="magpop"] .grid .cell:nth-child(4n+3) .mod .ic{background:#2244ff!important;color:#fff;border-color:#2244ff}
+body[data-style="magpop"] .grid .cell:nth-child(4n+4) .mod .ic{background:#00b894!important;color:#fff;border-color:#00b894}
+body[data-style="magpop"] .btn{background:#ff2e2e}
+body[data-style="magpop"] .btn.blue{background:#2244ff;color:#fff;border-color:#2244ff}
+body[data-style="magpop"] .chip.on{background:#2244ff}
+body[data-style="magpop"] .tag{background:#ffd400;color:#111}
+body[data-style="magpop"] .nav a.on{background:#ff2e2e}
+body[data-style="magpop"] .top .sub{color:#2244ff}
+body[data-style="magpop"] .flash{background:#2244ff}
+body[data-style="magpop"] .quick .q1{background:#ff2e2e!important;color:#fff}
+body[data-style="magpop"] .quick .q2{background:#2244ff!important;color:#fff}
+body[data-style="magpop"] .quick .q3{background:#00b894!important;color:#fff}
+body[data-style="magpop"] .quick .q4{background:#ffd400!important;color:#111}
+
+/* ---------- 6 杂志·六花 ---------- */
+body[data-style="magrikka"]{--seal:#c8402a;--violet:#c8402a;--coral:#c8402a;--grad:linear-gradient(90deg,#c8402a,#c8402a);--grad-soft:#fbeae5}
+body[data-style="magrikka"] .top .sub{color:#c8402a}
+body[data-style="magrikka"] h2.pt::after{background:#c8402a}
+body[data-style="magrikka"] .hero .k{background:#c8402a}
+body[data-style="magrikka"] .hero-bar i{background:#c8402a}
+body[data-style="magrikka"] .tag{background:#c8402a}
+body[data-style="magrikka"] .gr-band{background:#c8402a}
+body[data-style="magrikka"] .mod .ic{border-color:#c8402a;color:#c8402a}
+body[data-style="magrikka"] #rikka-deco{width:104px;bottom:6px}
+
+/* ---------- 7 杂志·科技 ---------- */
+body[data-style="magtech"]{--seal:#0066ff;--violet:#0066ff;--indigo:#0066ff;--coral:#0066ff;--grad:linear-gradient(90deg,#0066ff,#00c2ff);--grad-soft:#e6f1ff}
+body[data-style="magtech"] .top .sub{color:#0066ff;font-family:var(--mono)}
+body[data-style="magtech"] h2.pt::after{background:linear-gradient(90deg,#0066ff,#00c2ff)}
+body[data-style="magtech"] .hero{background-image:linear-gradient(rgba(0,102,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(0,102,255,.07) 1px,transparent 1px);background-size:26px 26px;border-top-color:#0066ff}
+body[data-style="magtech"] .hero .k{background:#0066ff;font-family:var(--mono)}
+body[data-style="magtech"] .hero-stat b,body[data-style="magtech"] .stat .num,body[data-style="magtech"] .gr-ring-num b{font-family:var(--mono);color:#0066ff}
+body[data-style="magtech"] .hero-bar i{background:linear-gradient(90deg,#0066ff,#00c2ff)}
+body[data-style="magtech"] .tag{background:#0066ff}
+body[data-style="magtech"] .btn{background:#0066ff}
+body[data-style="magtech"] .chip.on{background:#0066ff}
+body[data-style="magtech"] .nav a.on{background:#0066ff}
+body[data-style="magtech"] .mod .ic{border-color:#0066ff;color:#0066ff;border-radius:8px}
+body[data-style="magtech"] .card,body[data-style="magtech"] details{border-top-color:#0066ff}
+body[data-style="magtech"] .flash{background:#062a5e}
+body[data-style="magtech"] .gr-band{background:#0066ff}
+
+/* ---------- 8 纸与墨 ---------- */
+body[data-style="paperink"]{--paper:#f6f0e2;--paper2:#fffdf6;--paper3:#efe6d2;--ink:#2b2620;--ink2:#5c5344;--ink3:#9a8d74;--line:#ddd0b4;--line2:#eae0c8;--seal:#b83a26;--violet:#b83a26;--indigo:#3d4a5c;--coral:#b83a26;--teal:#4a6b5d;--amber:#b8862e;--pink:#b83a26;--grad:linear-gradient(90deg,#b83a26,#a02f1d);--grad-soft:#f7e8e0;--ok:#3f7a52;--okbg:#e8f0e2;--bad:#b83a26;--badbg:#f7e3da;--shadow:0 1px 3px rgba(90,70,40,.07),0 10px 26px rgba(90,70,40,.08);--shadow-lg:0 14px 34px rgba(120,60,30,.2);--r:8px;
+--serif:"Songti SC","STSong","Noto Serif SC",serif;background-image:radial-gradient(560px 300px at 90% -60px,rgba(184,58,38,.07),transparent 65%),radial-gradient(620px 340px at -12% 4%,rgba(160,130,80,.12),transparent 65%)}
+body[data-style="paperink"] .top{background:rgba(246,240,226,.88);border-bottom:1px solid var(--line)}
+body[data-style="paperink"] .top h1{background:none;color:var(--ink);font-family:var(--serif);letter-spacing:2px}
+body[data-style="paperink"] .top .sub{color:var(--seal)}
+body[data-style="paperink"] h2.pt,body[data-style="paperink"] .card h3,body[data-style="paperink"] summary,body[data-style="paperink"] .mod h3{font-family:var(--serif);letter-spacing:1px}
+body[data-style="paperink"] h2.pt::after{background:var(--seal);width:40px;height:4px;border-radius:0}
+body[data-style="paperink"] .hero{background:var(--paper2);color:var(--ink);border:1px solid var(--line);border-radius:10px;box-shadow:var(--shadow);animation:none}
+body[data-style="paperink"] .hero::before{display:none}
+body[data-style="paperink"] .hero::after{color:rgba(43,38,32,.06)}
+body[data-style="paperink"] .hero .k{background:var(--seal);color:#fff;border-radius:2px}
+body[data-style="paperink"] .hero h2{font-family:var(--serif);letter-spacing:1px}
+body[data-style="paperink"] .hero p{color:var(--ink2)}
+body[data-style="paperink"] .hero-stat{background:var(--paper);border:1px solid var(--line2);border-radius:8px;backdrop-filter:none}
+body[data-style="paperink"] .hero-stat b{font-family:var(--serif);color:var(--ink)}
+body[data-style="paperink"] .hero-stat span{color:var(--ink3)}
+body[data-style="paperink"] .hero-bar{background:var(--paper3)}
+body[data-style="paperink"] .hero-bar i{background:var(--seal)}
+body[data-style="paperink"] .hero-bar-lab{color:var(--ink3)}
+body[data-style="paperink"] .mod{border-radius:10px;border:1px solid var(--line2)}
+body[data-style="paperink"] .mod .ic{background:transparent!important;color:var(--seal);border:1.5px solid var(--seal);border-radius:50%}
+body[data-style="paperink"] .quick button{border-radius:10px;border:1px solid var(--line2)}
+body[data-style="paperink"] .quick .qi{background:transparent!important;color:var(--seal);box-shadow:none;border:1.5px solid var(--seal);border-radius:50%}
+body[data-style="paperink"] .btn{border-radius:8px;box-shadow:0 10px 22px rgba(184,58,38,.28)}
+body[data-style="paperink"] .btn.blue{background:var(--ink);box-shadow:none}
+body[data-style="paperink"] .chip{border-color:var(--line);border-radius:99px}
+body[data-style="paperink"] .chip.on{background:var(--seal);box-shadow:none}
+body[data-style="paperink"] .tag{background:transparent;border:1px solid var(--seal);color:var(--seal);border-radius:2px}
+body[data-style="paperink"] .nav{background:rgba(255,253,246,.94);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow)}
+body[data-style="paperink"] .nav a.on{background:var(--seal);box-shadow:none}
+body[data-style="paperink"] .flash{background:linear-gradient(130deg,#3d3428,#2b2620)}
+body[data-style="paperink"] .gr-band{border-radius:2px;box-shadow:none}
+body[data-style="paperink"] .gr-type{background:var(--seal);border-radius:2px}
+body[data-style="paperink"] .seg button.on{background:var(--seal);box-shadow:none}
+body[data-style="paperink"] .gear{border:1px solid var(--line);color:var(--seal)}
+body[data-style="paperink"] details{border-radius:10px;border:1px solid var(--line2)}
+@media (max-width:380px){.style-grid{grid-template-columns:1fr 1fr}body[data-style^="mag"] .hero h2{font-size:32px}#rikka-deco{width:96px}}
 
 </style>
 </head>
@@ -384,7 +590,10 @@ body.no-anim *:not(.spin){transition:none!important;animation:none!important}
   </div>
 
   <div class="card"><h3>🎨 外观</h3>
-    <div class="set-row"><div><div class="lab">主题</div><div class="desc">全站生效，含批改报告</div></div>
+    <div class="lab" style="font-size:14.5px;font-weight:700;margin:4px 0 2px">界面风格</div>
+    <p class="small" style="margin-bottom:10px">点一张立即全站切换，含首页、批改报告和底栏。</p>
+    <div class="style-grid" id="style-grid"></div>
+    <div class="set-row"><div><div class="lab">明暗</div><div class="desc" id="theme-note">现代活力下可切暖纸面/清爽白/夜间</div></div>
       <div class="seg" id="seg-theme">
         <button data-v="paper" onclick="setPref('theme','paper')">暖纸面</button><button data-v="white" onclick="setPref('theme','white')">清爽白</button><button data-v="dark" onclick="setPref('theme','dark')">夜间</button>
       </div></div>
@@ -8121,12 +8330,13 @@ renderHist();
 
 /* ---------- 设置页 ---------- */
 var APP_VERSION='v2026.12.28';
-var PREF_DEF={theme:'paper',fontsize:'m',anim:true,temp:0.4,maxTokens:4096,noThink:true,stream:true,wordGoal:20,dailyCount:7,dictMode:'中译英',checkTip:true};
+var PREF_DEF={style:'modern',theme:'paper',fontsize:'m',anim:true,temp:0.4,maxTokens:4096,noThink:true,stream:true,wordGoal:20,dailyCount:7,dictMode:'中译英',checkTip:true};
 function prefs(){var p=LS.get('prefs',{}),o={};for(var k in PREF_DEF)o[k]=(k in p)?p[k]:PREF_DEF[k];return o}
 function setPref(k,v){var p=prefs();p[k]=v;LS.set('prefs',p);applyPrefs();syncSettingsUI()}
 function togglePref(k){setPref(k,!prefs()[k])}
 function applyPrefs(){var p=prefs(),b=document.body;
-  b.className=((p.theme==='white')?'th-white':(p.theme==='dark')?'th-dark':'')+
+  b.setAttribute('data-style',p.style||'modern');
+  b.className=(((p.style||'modern')==='modern')?((p.theme==='white')?'th-white':(p.theme==='dark')?'th-dark':''):'')+
     (p.fontsize==='s'?' fs-s':p.fontsize==='l'?' fs-l':'')+(p.anim?'':' no-anim');
   var btn=$('plan-new-btn');if(btn)btn.textContent='学新词（'+p.wordGoal+'个）';
   renderCheckTip()}
@@ -8298,6 +8508,64 @@ function boot(){injectQuick();fillHero();
   document.addEventListener('click',function(){setTimeout(fillHero,60)});
 }
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot();
+})();
+
+/* ===== 多风格切换：选择器 + 六花装饰 ===== */
+var STYLES=[
+ ['modern','现代活力','明亮渐变 · 彩色模块','linear-gradient(120deg,#3b5bff,#6d4aff 55%,#ff5c7a)','#fff','#ffffff'],
+ ['tech','深色科技','深藏青 · 霓虹青紫','#0a1230','#7df3ff','#ff4dd8'],
+ ['anime','二次元','天空蓝粉 · 糖果卡片','linear-gradient(120deg,#57b8ff,#ff8fc0)','#fff','#ffd166'],
+ ['mag','杂志编辑','白底大黑字 · 红标签','#ffffff','#111111','#e10600'],
+ ['magpop','杂志·波普','杂志排版 · 红黄蓝','#ffffff','#111111','#ffd400'],
+ ['magrikka','杂志·六花','杂志排版 · 朱砂六花','#ffffff','#111111','#c8402a'],
+ ['magtech','杂志·科技','杂志排版 · 电光蓝数据','#f4f9ff','#062a5e','#0066ff'],
+ ['paperink','纸与墨','米纸 · 衬线 · 朱砂印','#f6f0e2','#2b2620','#b83a26']
+];
+function renderStyleGrid(){
+  var g=document.getElementById('style-grid');if(!g)return;
+  var cur=prefs().style||'modern';
+  g.innerHTML=STYLES.map(function(s){
+    var on=s[0]===cur?' on':'';
+    return '<button class="style-card'+on+'" onclick="setPref(\'style\',\''+s[0]+'\')">'+
+      '<span class="style-prev" style="background:'+s[3]+'">'+
+      '<i class="pv-t" style="background:'+s[4]+'"></i>'+
+      '<i class="pv-a" style="background:'+s[4]+';opacity:.45"></i>'+
+      '<i class="pv-b" style="background:'+s[5]+'"></i>'+
+      '<span class="pv-dot" style="background:'+s[5]+'"></span></span>'+
+      '<b>'+s[1]+'</b><span>'+s[2]+'</span></button>';
+  }).join('');
+  var note=document.getElementById('theme-note');
+  if(note)note.textContent=(cur==='modern')?'现代活力下可切暖纸面/清爽白/夜间':'当前风格自带配色，明暗仅现代活力生效';
+  var seg=document.getElementById('seg-theme');
+  if(seg)seg.style.opacity=(cur==='modern')?'1':'.4';
+}
+var RIKKA_SVG='<svg viewBox="0 0 140 170" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">'+
+'<path d="M96 30 q34 6 30 52 q-2 30 -18 44 l-8 -6 q12 -40 -6 -82 z" fill="#3a3568"/>'+
+'<circle cx="66" cy="62" r="40" fill="#ffe3d3"/>'+
+'<path d="M26 62 q-4 -46 40 -48 q44 2 40 48 q-2 -26 -16 -34 q4 10 2 16 q-10 -14 -26 -14 q-24 0 -32 20 q-6 -8 -8 12z" fill="#45407c"/>'+
+'<path d="M94 18 l16 -10 q6 12 -2 20 l14 2 q-4 14 -18 12 l-12 -8z" fill="#ffd166"/>'+
+'<circle cx="88" cy="66" r="13" fill="#ffffff" stroke="#d9d4f5" stroke-width="2"/>'+
+'<path d="M40 30 L96 58" stroke="#8f8ac9" stroke-width="3" stroke-linecap="round"/>'+
+'<circle cx="48" cy="68" r="4.5" fill="#2c2a55"/><circle cx="49.5" cy="66.5" r="1.5" fill="#fff"/>'+
+'<ellipse cx="40" cy="82" rx="7" ry="4" fill="#ffb3c8" opacity=".8"/><ellipse cx="92" cy="84" rx="6" ry="3.5" fill="#ffb3c8" opacity=".6"/>'+
+'<path d="M58 86 q6 5 12 0" stroke="#c96a7a" stroke-width="2.5" fill="none" stroke-linecap="round"/>'+
+'<path d="M38 168 q2 -44 28 -48 q26 4 28 48z" fill="#ffffff"/>'+
+'<path d="M48 122 l18 14 l18 -14 l-4 22 l-14 8 l-14 -8z" fill="#3a3568"/>'+
+'<path d="M66 136 l-12 -8 q-8 8 0 14 l12 -2 l12 2 q8 -6 0 -14z" fill="#e1063c"/>'+
+'<path d="M20 34 l2.5 6 6 2.5 -6 2.5 -2.5 6 -2.5 -6 -6 -2.5 6 -2.5z" fill="#ffd166"/>'+
+'<path d="M118 96 l2 5 5 2 -5 2 -2 5 -2 -5 -5 -2 5 -2z" fill="#ff8fc0"/>'+
+'<circle cx="14" cy="86" r="3" fill="#8fd0ff"/><circle cx="126" cy="44" r="3.5" fill="#ffd166"/></svg>';
+function injectRikka(){
+  var hero=document.querySelector('.hero');
+  if(!hero||document.getElementById('rikka-deco'))return;
+  var d=document.createElement('div');d.id='rikka-deco';d.innerHTML=RIKKA_SVG;
+  hero.appendChild(d);
+}
+(function(){
+  var origSync=syncSettingsUI;
+  syncSettingsUI=function(){origSync();renderStyleGrid()};
+  function boot(){injectRikka();renderStyleGrid();applyPrefs()}
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',boot);else boot();
 })();
 
 </script>
