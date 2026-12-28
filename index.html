@@ -1,0 +1,1841 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>高中英语方法库</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+body{font-family:-apple-system,"PingFang SC","Microsoft YaHei",sans-serif;background:#f7f2e7;color:#1d2a3a;font-size:14px;line-height:1.55;padding-bottom:76px}
+.top{background:#fdfaf2;border-bottom:2px solid #1d2a3a;padding:12px 16px 10px;position:sticky;top:0;z-index:20}
+.top h1{font-size:19px;letter-spacing:1px}
+.top .sub{font-size:12px;color:#8a7a5c;margin-top:2px}
+.page{display:none;padding:14px 14px 20px;max-width:720px;margin:0 auto}
+.page.on{display:block}
+.hero{background:#1d2a3a;color:#f7f2e7;border-radius:14px;padding:18px 16px;margin-bottom:14px;position:relative}
+.hero .k{color:#e8b04b;font-size:11px;letter-spacing:3px}
+.hero h2{font-size:24px;line-height:1.35;margin:6px 0}
+.hero p{font-size:13px;color:#cfd6de}
+.hero .seal{position:absolute;right:14px;top:14px;background:#c0392b;color:#fff;border-radius:8px;padding:6px 8px;font-size:12px;line-height:1.3;text-align:center}
+.grid{display:flex;flex-wrap:wrap;margin:0 -5px}
+.cell{width:50%;padding:5px}
+.mod{background:#fdfaf2;border:1px solid #e3d9c4;border-radius:12px;padding:14px 12px;cursor:pointer;min-height:92px}
+.mod .ic{display:inline-block;width:34px;height:34px;line-height:34px;text-align:center;border-radius:9px;color:#fff;font-size:16px;margin-bottom:8px}
+.mod h3{font-size:15px}
+.mod p{font-size:12px;color:#8a7a5c;margin-top:3px}
+.card{background:#fdfaf2;border:1px solid #e3d9c4;border-radius:12px;padding:14px;margin-bottom:12px}
+.card h3{font-size:16px;margin-bottom:6px}
+.card p{font-size:13.5px;color:#3c4a5a;margin:4px 0}
+.card .en{font-size:15px;color:#1d2a3a;font-weight:600}
+.card .zh{font-size:13px;color:#5a6a7a}
+.card .use{font-size:12.5px;color:#a05a2c;margin-top:4px}
+.tag{display:inline-block;background:#efe6d0;color:#8a6d2f;border-radius:20px;padding:2px 10px;font-size:12px;margin-right:6px}
+.chips{margin:4px 0 12px;overflow-x:auto;white-space:nowrap;padding-bottom:4px}
+.chip{display:inline-block;border:1px solid #d8cbaa;background:#fdfaf2;border-radius:20px;padding:6px 14px;margin-right:8px;font-size:13px;cursor:pointer}
+.chip.on{background:#c0392b;color:#fff;border-color:#c0392b}
+input[type=text],input[type=password],textarea,select{width:100%;border:1px solid #d8cbaa;border-radius:10px;padding:11px 12px;font-size:14px;background:#fff;color:#1d2a3a;font-family:inherit}
+textarea{min-height:120px;resize:vertical}
+.btn{display:block;width:100%;background:#c0392b;color:#fff;border:none;border-radius:11px;padding:13px;font-size:15px;font-weight:600;cursor:pointer;margin:10px 0}
+.btn.blue{background:#1d2a3a}
+.btn.ghost{background:#fdfaf2;color:#1d2a3a;border:1px solid #d8cbaa}
+.btn:disabled{opacity:.55}
+.row{display:flex;gap:8px}
+.row>*{flex:1}
+.small{font-size:12px;color:#8a7a5c}
+.star{float:right;font-size:18px;color:#d8cbaa;cursor:pointer;padding:0 2px}
+.star.on{color:#e8b04b}
+.result{background:#fff;border:1px solid #e3d9c4;border-left:4px solid #c0392b;border-radius:10px;padding:14px;margin:12px 0;white-space:pre-wrap;font-size:14px;line-height:1.7;word-break:break-word}
+.err{background:#fdf0ee;border:1px solid #e6b8b0;color:#922b21;border-radius:10px;padding:12px;margin:12px 0;font-size:13.5px}
+.guide{background:#fff8e8;border:1px solid #ecd9a8;border-radius:12px;padding:14px;margin-bottom:12px;font-size:13.5px;line-height:1.8}
+.guide b{color:#a05a2c}
+.nav{position:fixed;left:0;right:0;bottom:0;background:#fdfaf2;border-top:1px solid #e3d9c4;display:flex;z-index:30;padding-bottom:env(safe-area-inset-bottom)}
+.nav a{flex:1;text-align:center;padding:8px 0 7px;color:#8a7a5c;text-decoration:none;font-size:11.5px;min-width:0}
+.nav a .ni{display:block;font-size:19px;line-height:1.25}
+.nav a.on{color:#c0392b;font-weight:700}
+h2.pt{font-size:20px;margin:2px 0 12px}
+label.lb{display:block;font-size:13px;font-weight:600;margin:12px 0 6px}
+.dict-row{display:flex;justify-content:space-between;align-items:flex-start}
+.lv{font-size:11px;border-radius:12px;padding:1px 8px;color:#fff;white-space:nowrap;margin-left:8px}
+.lv1{background:#7a9e7e}.lv2{background:#d99a3d}.lv3{background:#c0392b}
+details{background:#fdfaf2;border:1px solid #e3d9c4;border-radius:12px;padding:12px 14px;margin-bottom:10px}
+summary{font-size:15px;font-weight:700;cursor:pointer}
+details .body{margin-top:8px;font-size:13.5px;color:#3c4a5a;line-height:1.75;white-space:pre-wrap}
+.check{display:flex;align-items:center;gap:10px;padding:9px 2px;border-bottom:1px dashed #e3d9c4;font-size:14px}
+.check input{width:19px;height:19px}
+.spin{display:inline-block;width:14px;height:14px;border:2px solid #e3d9c4;border-top-color:#c0392b;border-radius:50%;animation:sp .8s linear infinite;vertical-align:-2px;margin-right:6px}
+@keyframes sp{to{transform:rotate(360deg)}}
+img.prev{max-width:100%;border-radius:10px;margin:10px 0;border:1px solid #e3d9c4}
+</style>
+</head>
+<body>
+<div class="top"><h1>高中英语方法库</h1><div class="sub">GAOKAO ENGLISH · 110 分冲 120+</div></div>
+
+<div class="page on" id="pg-home">
+  <div class="hero"><div class="k">GAOKAO ENGLISH</div><h2>每天进步一点点</h2><p>句型、词典、短语、专题全在本地秒开；批改、深查、答疑走豆包 AI。</p><div class="seal">英语<br>手帐</div></div>
+  <div class="card"><h3>今日打卡 <span class="small" id="streak"></span></h3><div id="checks"></div></div>
+  <div class="grid" id="mods"></div>
+  <div class="card" style="margin-top:10px"><h3>收藏 <span class="small" id="favcount"></span></h3><div id="favlist"><p class="small">在句型库点星标收藏，这里集中复习。</p></div></div>
+</div>
+
+<div class="page" id="pg-sent">
+  <h2 class="pt">读后续写句型库</h2>
+  <input type="text" id="sent-q" placeholder="搜索英文或中文…" oninput="renderSent()">
+  <div class="chips" id="sent-chips" style="margin-top:10px"></div>
+  <div id="sent-list"></div>
+</div>
+
+<div class="page" id="pg-ai">
+  <h2 class="pt">AI 批改</h2>
+  <div id="ai-guide"></div>
+  <label class="lb">作文类型</label>
+  <select id="essay-type"><option value="cont">读后续写（25分）</option><option value="app">应用文（15分）</option></select>
+  <label class="lb">题目 / 原文要点（可选）</label>
+  <textarea id="essay-topic" style="min-height:64px" placeholder="粘贴原文梗概或题目要求，批改会更准"></textarea>
+  <label class="lb">你的作文</label>
+  <textarea id="essay-text" placeholder="粘贴作文，或用下方拍照识别"></textarea>
+  <div class="row">
+    <button class="btn ghost" onclick="document.getElementById('photo').click()">📷 拍照识别</button>
+    <button class="btn ghost" onclick="saveDraft()">存草稿</button>
+  </div>
+  <input type="file" id="photo" accept="image/*" style="display:none" onchange="onPhoto(this)">
+  <div id="photo-box"></div>
+  <button class="btn" id="grade-btn" onclick="grade()">AI 批改</button>
+  <div id="grade-out"></div>
+  <div class="card"><h3>批改历史</h3><div id="grade-hist"><p class="small">暂无记录</p></div></div>
+</div>
+
+<div class="page" id="pg-topic">
+  <h2 class="pt">专题精讲</h2>
+  <div id="topics"></div>
+  <div class="card"><h3>默写单（今日抽查）</h3><p class="small">先遮住中文默写英文，再点显示核对。</p><div id="dictation"></div>
+  <button class="btn ghost" onclick="renderDictation()">换一批</button></div>
+</div>
+
+<div class="page" id="pg-tools">
+  <h2 class="pt">工具箱</h2>
+  <div class="card"><h3>词典</h3>
+    <input type="text" id="word-q" placeholder="查单词，如 reluctant" oninput="renderWords()">
+    <div id="word-list" style="margin-top:10px"></div>
+    <button class="btn blue" onclick="aiDict()">AI 深查这个词</button>
+    <div id="dict-out"></div>
+  </div>
+  <div class="card"><h3>短语库</h3>
+    <input type="text" id="phrase-q" placeholder="搜索短语…" oninput="renderPhrases()">
+    <div id="phrase-list" style="margin-top:10px"></div>
+  </div>
+  <div class="card"><h3>AI 助手答疑</h3>
+    <textarea id="ask-q" style="min-height:70px" placeholder="问语法、题型、学习方法…"></textarea>
+    <button class="btn blue" onclick="aiAsk()">问 AI</button>
+    <div id="ask-out"></div>
+  </div>
+  <div class="card"><h3>语料 / 段落生成</h3>
+    <input type="text" id="gen-q" placeholder="如：写一段雨夜救援的心理描写">
+    <button class="btn blue" onclick="aiGen()">生成</button>
+    <div id="gen-out"></div>
+  </div>
+  <div class="card"><h3>错题本</h3>
+    <textarea id="wrong-q" style="min-height:64px" placeholder="记录一道错题和错因"></textarea>
+    <button class="btn ghost" onclick="addWrong()">加入错题本</button>
+    <div id="wrong-list"></div>
+  </div>
+  <div class="card" id="settings"><h3>⚙️ 豆包 AI 设置</h3>
+    <div class="guide">1. 打开 <b>volcengine.com</b> 注册并完成个人实名认证<br>2. 进入「火山方舟」→ 模型广场 → 开通豆包模型<br>3. 「API Key 管理」创建密钥；复制模型接入点 ID（ep- 开头）<br>4. 填到下面保存。密钥只存在你手机浏览器本地，不上传任何地方。</div>
+    <label class="lb">API Key</label>
+    <input type="password" id="set-key" placeholder="粘贴方舟 API Key">
+    <label class="lb">接入点 ID（ep- 开头）</label>
+    <input type="text" id="set-ep" placeholder="ep-xxxxxxxx">
+    <button class="btn" onclick="saveSettings()">保存设置</button>
+    <button class="btn ghost" onclick="testAI()">测试连接</button>
+    <div id="set-out"></div>
+  </div>
+</div>
+
+<nav class="nav" id="nav">
+  <a href="#" data-p="home" class="on"><span class="ni">⌂</span>首页</a>
+  <a href="#" data-p="sent"><span class="ni">✎</span>句型库</a>
+  <a href="#" data-p="ai"><span class="ni">✦</span>AI批改</a>
+  <a href="#" data-p="topic"><span class="ni">▤</span>专题</a>
+  <a href="#" data-p="tools"><span class="ni">⚒</span>工具箱</a>
+</nav>
+<script>
+window.DATA_SENTENCES=[
+ {
+  "cat": "叙事",
+  "en": "It was not until the rain eased that we finally set off again.",
+  "zh": "直到雨势减弱，我们才终于重新出发。",
+  "use": "not until强调句，交代时间转折。"
+ },
+ {
+  "cat": "叙事",
+  "en": "Hardly had we reached the gate when the bell rang behind us.",
+  "zh": "我们刚到校门口，身后的铃声就响了。",
+  "use": "Hardly...when倒装，表示一……就……。"
+ },
+ {
+  "cat": "叙事",
+  "en": "With the last bus gone, we had no choice but to walk home.",
+  "zh": "末班车已经开走，我们别无选择只能走回家。",
+  "use": "with独立主格交代背景原因。"
+ },
+ {
+  "cat": "叙事",
+  "en": "What happened next took everyone completely by surprise.",
+  "zh": "接下来发生的事让所有人措手不及。",
+  "use": "what主语从句制造悬念。"
+ },
+ {
+  "cat": "叙事",
+  "en": "The moment I opened the door, a familiar voice reached my ears.",
+  "zh": "我一打开门，一个熟悉的声音便传入耳中。",
+  "use": "the moment引导时间状语从句。"
+ },
+ {
+  "cat": "叙事",
+  "en": "Not only did he keep his promise, but he also arrived earlier than expected.",
+  "zh": "他不仅遵守了承诺，还比预想中到得更早。",
+  "use": "not only置于句首引起部分倒装。"
+ },
+ {
+  "cat": "叙事",
+  "en": "It was in that small village that I first learned the value of patience.",
+  "zh": "正是在那个小村庄，我第一次懂得了耐心的价值。",
+  "use": "强调句突出地点。"
+ },
+ {
+  "cat": "叙事",
+  "en": "Scarcely had the words left her lips before she regretted them.",
+  "zh": "话刚出口，她就后悔了。",
+  "use": "Scarcely...before倒装，写后悔瞬间。"
+ },
+ {
+  "cat": "叙事",
+  "en": "Following the narrow path, we soon found ourselves beside a quiet lake.",
+  "zh": "沿着小路前行，我们很快来到一处静谧的湖边。",
+  "use": "现在分词作状语推进叙事。"
+ },
+ {
+  "cat": "叙事",
+  "en": "Only when the lights came back did we realize how dark it had been.",
+  "zh": "直到灯重新亮起，我们才意识到刚才有多黑。",
+  "use": "Only+状语置于句首引起倒装。"
+ },
+ {
+  "cat": "叙事",
+  "en": "As the sun sank below the hills, the whole valley was bathed in golden light.",
+  "zh": "太阳沉入山后，整个山谷沐浴在金色的光里。",
+  "use": "as引导时间从句写景过渡。"
+ },
+ {
+  "cat": "叙事",
+  "en": "It seemed as if time had stopped at that very moment.",
+  "zh": "那一刻，时间仿佛静止了。",
+  "use": "as if+虚拟语气写氛围。"
+ },
+ {
+  "cat": "叙事",
+  "en": "Having checked the map twice, he led us confidently toward the station.",
+  "zh": "仔细核对了两遍地图后，他自信地带我们朝车站走去。",
+  "use": "having done表示动作先后。"
+ },
+ {
+  "cat": "叙事",
+  "en": "No sooner had I sat down than my phone began to ring.",
+  "zh": "我刚坐下，手机就响了起来。",
+  "use": "No sooner...than倒装。"
+ },
+ {
+  "cat": "叙事",
+  "en": "The news spread quickly, leaving the whole class in silence.",
+  "zh": "消息迅速传开，全班陷入了沉默。",
+  "use": "现在分词作结果状语。"
+ },
+ {
+  "cat": "叙事",
+  "en": "It was then that I understood what my grandfather had meant.",
+  "zh": "就在那时，我明白了祖父话里的意思。",
+  "use": "强调时间，点出领悟时刻。"
+ },
+ {
+  "cat": "叙事",
+  "en": "Wherever we went that afternoon, laughter followed us.",
+  "zh": "那天下午无论我们走到哪里，笑声都一路相随。",
+  "use": "wherever引导让步状语从句。"
+ },
+ {
+  "cat": "叙事",
+  "en": "Before long, the small misunderstanding turned into a warm memory.",
+  "zh": "不久之后，这个小误会变成了一段温暖的回忆。",
+  "use": "before long推进时间、收束事件。"
+ },
+ {
+  "cat": "叙事",
+  "en": "Had it not been for her help, I would have missed the train.",
+  "zh": "要不是她的帮助，我就会错过火车了。",
+  "use": "省略if的虚拟条件句倒装。"
+ },
+ {
+  "cat": "叙事",
+  "en": "By the time we returned, the table had already been set for dinner.",
+  "zh": "我们回来时，餐桌早已摆好等待开饭。",
+  "use": "by the time+过去完成时交代先后。"
+ },
+ {
+  "cat": "心理",
+  "en": "A wave of nervousness swept over me as I stepped onto the stage.",
+  "zh": "走上舞台时，一阵紧张感席卷了我。",
+  "use": "a wave of写情绪涌来。"
+ },
+ {
+  "cat": "心理",
+  "en": "Deep down, I knew I could not run away from the problem forever.",
+  "zh": "内心深处，我知道自己不能永远逃避这个问题。",
+  "use": "deep down引出内心真实想法。"
+ },
+ {
+  "cat": "心理",
+  "en": "My heart was pounding so hard that I could hardly hear her words.",
+  "zh": "我的心跳得太厉害，几乎听不清她的话。",
+  "use": "so...that写紧张程度。"
+ },
+ {
+  "cat": "心理",
+  "en": "For a moment, doubt clouded my mind and I hesitated.",
+  "zh": "有那么一瞬间，疑虑笼罩了我的思绪，我犹豫了。",
+  "use": "写犹豫的心理转折。"
+ },
+ {
+  "cat": "心理",
+  "en": "It suddenly dawned on me that I had misunderstood her all along.",
+  "zh": "我突然意识到，自己一直误解了她。",
+  "use": "dawn on sb.表示突然明白。"
+ },
+ {
+  "cat": "心理",
+  "en": "Relief flooded through me when I heard that everyone was safe.",
+  "zh": "听说大家都平安时，宽慰感涌遍全身。",
+  "use": "relief flooded through写如释重负。"
+ },
+ {
+  "cat": "心理",
+  "en": "I could not help wondering whether I had made the right choice.",
+  "zh": "我不禁想，自己是否做出了正确的选择。",
+  "use": "could not help doing+whether从句。"
+ },
+ {
+  "cat": "心理",
+  "en": "A sense of guilt gnawed at me whenever I thought of that day.",
+  "zh": "每当想起那天，愧疚感便啃噬着我。",
+  "use": "gnaw at形象写内疚。"
+ },
+ {
+  "cat": "心理",
+  "en": "Tears welled up in her eyes, though she tried hard to hold them back.",
+  "zh": "她眼中泪水涌起，尽管她努力忍住。",
+  "use": "though让步写克制情绪。"
+ },
+ {
+  "cat": "心理",
+  "en": "I felt as though a heavy stone had been lifted from my chest.",
+  "zh": "我感觉仿佛一块重石从胸口被移开了。",
+  "use": "as though虚拟比喻释然。"
+ },
+ {
+  "cat": "心理",
+  "en": "Hope flickered in my heart, faint yet impossible to ignore.",
+  "zh": "希望在我心中闪烁，微弱却无法忽视。",
+  "use": "faint yet...写微光希望。"
+ },
+ {
+  "cat": "心理",
+  "en": "The thought of giving up crossed my mind, only to be pushed away at once.",
+  "zh": "放弃的念头闪过脑海，却立刻被我推开。",
+  "use": "only to be...写念头被否决。"
+ },
+ {
+  "cat": "心理",
+  "en": "Anxiety tightened its grip on me as the deadline drew near.",
+  "zh": "随着截止日期临近，焦虑紧紧攫住了我。",
+  "use": "拟人写焦虑加剧。"
+ },
+ {
+  "cat": "心理",
+  "en": "I was torn between telling the truth and protecting his feelings.",
+  "zh": "我在说出真相和保护他的感受之间左右为难。",
+  "use": "be torn between写两难。"
+ },
+ {
+  "cat": "心理",
+  "en": "A quiet determination took root in me that night.",
+  "zh": "那天夜里，一份安静的决心在我心中扎根。",
+  "use": "take root写决心形成。"
+ },
+ {
+  "cat": "心理",
+  "en": "Shame burned my cheeks when I realized my mistake in public.",
+  "zh": "意识到自己当众犯错时，羞愧烧红了我的脸颊。",
+  "use": "写羞愧的身体反应。"
+ },
+ {
+  "cat": "心理",
+  "en": "For the first time, I felt truly seen and understood.",
+  "zh": "第一次，我感到自己真正被看见、被理解。",
+  "use": "felt+过去分词写被理解。"
+ },
+ {
+  "cat": "心理",
+  "en": "Fear whispered that I would fail, but courage answered louder.",
+  "zh": "恐惧低语说我会失败，但勇气回应的声音更响。",
+  "use": "拟人对比写内心斗争。"
+ },
+ {
+  "cat": "心理",
+  "en": "My mind raced with a thousand questions, none of which had an answer.",
+  "zh": "我脑中飞转着无数问题，却没有一个有答案。",
+  "use": "none of which非限制性定语从句。"
+ },
+ {
+  "cat": "心理",
+  "en": "Gradually, anger gave way to sympathy as I listened to her story.",
+  "zh": "听着她的故事，我的愤怒渐渐让位于同情。",
+  "use": "give way to写情绪转变。"
+ },
+ {
+  "cat": "动作",
+  "en": "She grabbed her bag and rushed out of the door without looking back.",
+  "zh": "她抓起书包冲出门去，没有回头。",
+  "use": "连续动词写匆忙。"
+ },
+ {
+  "cat": "动作",
+  "en": "He bent down, picked up the fallen book, and handed it to me with a smile.",
+  "zh": "他弯下腰，捡起掉落的书，笑着递给了我。",
+  "use": "动作链+with结构。"
+ },
+ {
+  "cat": "动作",
+  "en": "Trembling slightly, she unfolded the letter and began to read.",
+  "zh": "她微微颤抖着展开信，开始读起来。",
+  "use": "分词作状语写状态。"
+ },
+ {
+  "cat": "动作",
+  "en": "He raised his hand, hesitated for a second, and then knocked gently.",
+  "zh": "他抬起手，犹豫了一秒，然后轻轻敲门。",
+  "use": "三步动作写迟疑。"
+ },
+ {
+  "cat": "动作",
+  "en": "We pushed through the crowd, calling her name again and again.",
+  "zh": "我们挤过人群，一遍遍喊着她的名字。",
+  "use": "分词伴随动作。"
+ },
+ {
+  "cat": "动作",
+  "en": "She wiped the tears from her face and forced a brave smile.",
+  "zh": "她擦去脸上的泪，挤出一个勇敢的微笑。",
+  "use": "写强忍情绪的动作。"
+ },
+ {
+  "cat": "动作",
+  "en": "With his arms crossed, he stood by the window, lost in thought.",
+  "zh": "他双臂交叉站在窗边，陷入沉思。",
+  "use": "with结构+过去分词短语。"
+ },
+ {
+  "cat": "动作",
+  "en": "The boy leapt to his feet and clapped with delight.",
+  "zh": "男孩一跃而起，开心地鼓起掌来。",
+  "use": "leap to one's feet写激动。"
+ },
+ {
+  "cat": "动作",
+  "en": "She reached out her hand, only to pull it back at the last moment.",
+  "zh": "她伸出手，却在最后一刻又缩了回来。",
+  "use": "only to do写意外转折。"
+ },
+ {
+  "cat": "动作",
+  "en": "He turned the key slowly, holding his breath as the door creaked open.",
+  "zh": "他慢慢转动钥匙，屏住呼吸，门吱呀一声开了。",
+  "use": "holding his breath伴随状语。"
+ },
+ {
+  "cat": "动作",
+  "en": "They hugged each other tightly, as if afraid of being separated again.",
+  "zh": "他们紧紧相拥，仿佛害怕再次分离。",
+  "use": "as if省略句写情感。"
+ },
+ {
+  "cat": "动作",
+  "en": "I ran as fast as my legs could carry me toward the sound.",
+  "zh": "我拼尽全力朝声音传来的方向跑去。",
+  "use": "as fast as...生动写奔跑。"
+ },
+ {
+  "cat": "动作",
+  "en": "She nodded, tucked the note into her pocket, and walked away.",
+  "zh": "她点点头，把纸条塞进口袋，转身离去。",
+  "use": "简洁动作链收尾。"
+ },
+ {
+  "cat": "动作",
+  "en": "He shook his head firmly, refusing to change his mind.",
+  "zh": "他坚定地摇头，拒绝改变主意。",
+  "use": "现在分词补充说明。"
+ },
+ {
+  "cat": "动作",
+  "en": "We lifted the heavy box together, step by step, until it reached the shelf.",
+  "zh": "我们一起一步步抬起沉重的箱子，直到把它放到架子上。",
+  "use": "step by step+until写过程。"
+ },
+ {
+  "cat": "动作",
+  "en": "She covered her mouth with both hands, eyes wide with surprise.",
+  "zh": "她双手捂住嘴，眼睛因惊讶睁得大大的。",
+  "use": "独立主格写神态。"
+ },
+ {
+  "cat": "动作",
+  "en": "He paced back and forth, glancing at the clock every few seconds.",
+  "zh": "他来回踱步，每隔几秒就看一眼时钟。",
+  "use": "pace back and forth写焦急。"
+ },
+ {
+  "cat": "动作",
+  "en": "With a deep breath, I stepped forward and spoke in a clear voice.",
+  "zh": "深吸一口气，我走上前，用清晰的声音说道。",
+  "use": "with a deep breath引出勇敢行动。"
+ },
+ {
+  "cat": "动作",
+  "en": "She slammed the notebook shut and buried her face in her arms.",
+  "zh": "她啪地合上笔记本，把脸埋进臂弯。",
+  "use": "slam shut写情绪爆发。"
+ },
+ {
+  "cat": "动作",
+  "en": "They waved until the train disappeared into the distance.",
+  "zh": "他们一直挥手，直到火车消失在远方。",
+  "use": "until写告别动作延续。"
+ },
+ {
+  "cat": "对话",
+  "en": "\"Are you sure about this?\" she asked, her voice barely above a whisper.",
+  "zh": "\"你确定吗？\"她问道，声音轻得几乎听不见。",
+  "use": "独立主格补充说话状态。"
+ },
+ {
+  "cat": "对话",
+  "en": "\"I am sorry,\" he said, lowering his head. \"I should have told you earlier.\"",
+  "zh": "\"对不起，\"他低着头说，\"我早该告诉你的。\"",
+  "use": "should have done写后悔。"
+ },
+ {
+  "cat": "对话",
+  "en": "\"Why didn't you call me?\" Mother asked, half angry and half worried.",
+  "zh": "\"你为什么不给我打电话？\"妈妈问道，又气又担心。",
+  "use": "half...and half...写复杂语气。"
+ },
+ {
+  "cat": "对话",
+  "en": "\"Let's try once more,\" she said with a determined look.",
+  "zh": "\"我们再试一次吧，\"她坚定地说道。",
+  "use": "with结构补神态。"
+ },
+ {
+  "cat": "对话",
+  "en": "\"You did it!\" he cried, his eyes shining with pride.",
+  "zh": "\"你做到了！\"他喊道，眼中闪着自豪的光。",
+  "use": "独立主格写神情。"
+ },
+ {
+  "cat": "对话",
+  "en": "\"What if we fail?\" I asked, unable to hide my worry.",
+  "zh": "\"要是我们失败了怎么办？\"我问道，掩不住担忧。",
+  "use": "What if...引出担忧。"
+ },
+ {
+  "cat": "对话",
+  "en": "\"Trust me,\" Grandpa said slowly. \"Patience always pays off in the end.\"",
+  "zh": "\"相信我，\"爷爷慢慢说道，\"耐心最终总会有回报。\"",
+  "use": "谚语式台词点题。"
+ },
+ {
+  "cat": "对话",
+  "en": "\"I never meant to hurt you,\" she whispered, tears rolling down her cheeks.",
+  "zh": "\"我从没想过伤害你，\"她低语道，泪水滑落脸颊。",
+  "use": "分词独立结构写哭泣。"
+ },
+ {
+  "cat": "对话",
+  "en": "\"How about starting over?\" he suggested, stretching out his hand.",
+  "zh": "\"重新开始怎么样？\"他提议道，伸出了手。",
+  "use": "How about doing提议句。"
+ },
+ {
+  "cat": "对话",
+  "en": "\"Wait for me!\" the little girl shouted, running as fast as she could.",
+  "zh": "\"等等我！\"小女孩喊道，拼命跑着。",
+  "use": "分词伴随写边跑边喊。"
+ },
+ {
+  "cat": "对话",
+  "en": "\"It doesn't matter anymore,\" he replied with a gentle smile.",
+  "zh": "\"已经没关系了，\"他温和地笑着回答。",
+  "use": "写释怀的对话。"
+ },
+ {
+  "cat": "对话",
+  "en": "\"Could you give me another chance?\" I pleaded, my heart in my throat.",
+  "zh": "\"能再给我一次机会吗？\"我恳求道，心提到了嗓子眼。",
+  "use": "my heart in my throat写紧张。"
+ },
+ {
+  "cat": "对话",
+  "en": "\"Well done,\" the teacher said, nodding approvingly at us.",
+  "zh": "\"做得好，\"老师说道，赞许地朝我们点头。",
+  "use": "nodding approvingly补动作。"
+ },
+ {
+  "cat": "对话",
+  "en": "\"I wish I had known sooner,\" she sighed, gazing out of the window.",
+  "zh": "\"真希望我早点知道，\"她叹道，望向窗外。",
+  "use": "wish+过去完成时虚拟。"
+ },
+ {
+  "cat": "对话",
+  "en": "\"Don't give up yet,\" he encouraged me. \"We are almost there.\"",
+  "zh": "\"先别放弃，\"他鼓励我，\"我们就快到了。\"",
+  "use": "鼓励型台词推进情节。"
+ },
+ {
+  "cat": "对话",
+  "en": "\"Is this really for me?\" she asked in disbelief, clutching the gift tightly.",
+  "zh": "\"这真的是给我的吗？\"她难以置信地问，紧紧攥着礼物。",
+  "use": "in disbelief+分词写惊喜。"
+ },
+ {
+  "cat": "对话",
+  "en": "\"Let me help you,\" I offered, taking the heavy bag from her shoulder.",
+  "zh": "\"让我帮你吧，\"我主动说道，从她肩上接过沉重的包。",
+  "use": "offer+分词写主动帮忙。"
+ },
+ {
+  "cat": "对话",
+  "en": "\"I'm proud of you, whatever the result is,\" Dad said quietly.",
+  "zh": "\"无论结果如何，我都为你骄傲，\"爸爸平静地说道。",
+  "use": "whatever让步从句写支持。"
+ },
+ {
+  "cat": "对话",
+  "en": "\"Shall we go together?\" she asked, tilting her head with a smile.",
+  "zh": "\"我们一起去好吗？\"她歪着头笑着问。",
+  "use": "Shall we...邀约句。"
+ },
+ {
+  "cat": "对话",
+  "en": "\"Thank you for believing in me,\" I said, my voice trembling with gratitude.",
+  "zh": "\"谢谢你相信我，\"我说道，声音因感激而颤抖。",
+  "use": "独立主格写感激。"
+ },
+ {
+  "cat": "开头",
+  "en": "The morning light filtered through the curtains, waking me from a restless dream.",
+  "zh": "晨光透过窗帘，唤醒了睡不安稳的我。",
+  "use": "写景开头唤醒叙事。"
+ },
+ {
+  "cat": "开头",
+  "en": "I still remember the day when everything began to change.",
+  "zh": "我至今仍记得一切开始改变的那一天。",
+  "use": "回忆式开头定调。"
+ },
+ {
+  "cat": "开头",
+  "en": "It was a cold winter evening, and the streets were almost empty.",
+  "zh": "那是一个寒冷的冬夜，街道几乎空无一人。",
+  "use": "环境描写开头。"
+ },
+ {
+  "cat": "开头",
+  "en": "Never in my life had I felt so nervous before an exam.",
+  "zh": "我一生中从未在考试前如此紧张。",
+  "use": "Never倒装强势开头。"
+ },
+ {
+  "cat": "开头",
+  "en": "The old photograph in my drawer always brings back that summer.",
+  "zh": "抽屉里的旧照片总让我想起那个夏天。",
+  "use": "物件触发回忆开头。"
+ },
+ {
+  "cat": "开头",
+  "en": "When I first arrived in this city, I knew no one and trusted nothing.",
+  "zh": "初到这座城市时，我谁也不认识，什么也不敢相信。",
+  "use": "初到陌生地开头。"
+ },
+ {
+  "cat": "开头",
+  "en": "Little did I know that a small decision would change my whole year.",
+  "zh": "我当时并不知道，一个小决定会改变我整整一年。",
+  "use": "Little did I know悬念开头。"
+ },
+ {
+  "cat": "开头",
+  "en": "Rain was beating against the window as I stared at the blank page.",
+  "zh": "我盯着空白的纸页，雨正敲打着窗户。",
+  "use": "as从句写景+状态。"
+ },
+ {
+  "cat": "开头",
+  "en": "My grandmother used to say that kindness is never wasted.",
+  "zh": "祖母常说，善意从不会白费。",
+  "use": "引言式开头点题。"
+ },
+ {
+  "cat": "开头",
+  "en": "The classroom fell silent the moment the teacher walked in with our papers.",
+  "zh": "老师拿着试卷走进来的那一刻，教室安静了下来。",
+  "use": "the moment开头制造紧张。"
+ },
+ {
+  "cat": "开头",
+  "en": "On my desk lay a letter that I had been afraid to open for weeks.",
+  "zh": "我的书桌上放着一封我几周来不敢打开的信。",
+  "use": "倒装句物件开头。"
+ },
+ {
+  "cat": "开头",
+  "en": "It all started with a broken umbrella on a rainy afternoon.",
+  "zh": "一切始于一个雨天下午一把坏掉的伞。",
+  "use": "It all started with...起源式开头。"
+ },
+ {
+  "cat": "开头",
+  "en": "Growing up in a small town, I had always dreamed of the sea.",
+  "zh": "在小镇长大，我一直梦想着大海。",
+  "use": "分词状语交代背景。"
+ },
+ {
+  "cat": "开头",
+  "en": "The train pulled away, leaving me alone on the quiet platform.",
+  "zh": "火车驶离，把我独自留在安静的站台上。",
+  "use": "分词结果状语开头。"
+ },
+ {
+  "cat": "开头",
+  "en": "What I learned that day was worth more than any lesson in a textbook.",
+  "zh": "那天我学到的，比课本里任何一课都珍贵。",
+  "use": "what从句主题式开头。"
+ },
+ {
+  "cat": "开头",
+  "en": "Behind our school stood an old tree that witnessed generations of students.",
+  "zh": "学校后面立着一棵老树，见证了一代代学生。",
+  "use": "地点倒装写景开头。"
+ },
+ {
+  "cat": "开头",
+  "en": "I had rehearsed the speech a hundred times, yet my hands still shook.",
+  "zh": "演讲我排练了一百遍，手却仍在发抖。",
+  "use": "yet转折写紧张开头。"
+ },
+ {
+  "cat": "开头",
+  "en": "The festival was in full swing when I lost sight of my little brother.",
+  "zh": "节庆正热闹时，我跟丢了弟弟。",
+  "use": "in full swing+when转折。"
+ },
+ {
+  "cat": "开头",
+  "en": "Some memories fade with time, but that afternoon remains vivid in my mind.",
+  "zh": "有些记忆随时间淡去，但那个下午在我心中依然鲜活。",
+  "use": "对比式回忆开头。"
+ },
+ {
+  "cat": "开头",
+  "en": "If someone had told me a year ago that I would stand here, I would have laughed.",
+  "zh": "如果一年前有人告诉我我会站在这里，我一定会笑出声。",
+  "use": "虚拟条件句开头。"
+ },
+ {
+  "cat": "结尾",
+  "en": "Looking back, I realize that the hardest moments taught me the most.",
+  "zh": "回望过去，我意识到最艰难的时刻教会我的最多。",
+  "use": "looking back总结升华。"
+ },
+ {
+  "cat": "结尾",
+  "en": "From that day on, I learned to face difficulties with a braver heart.",
+  "zh": "从那天起，我学会了用更勇敢的心面对困难。",
+  "use": "from that day on写改变。"
+ },
+ {
+  "cat": "结尾",
+  "en": "It was not the prize that mattered, but the journey we had shared.",
+  "zh": "重要的不是奖项，而是我们共同走过的旅程。",
+  "use": "强调句点题。"
+ },
+ {
+  "cat": "结尾",
+  "en": "As the sun rose again, I knew a new beginning was waiting for me.",
+  "zh": "太阳再次升起时，我知道一个新的开始正等着我。",
+  "use": "写景结尾寄希望。"
+ },
+ {
+  "cat": "结尾",
+  "en": "That experience will stay with me wherever life takes me.",
+  "zh": "无论生活把我带向何方，这段经历都会伴随我。",
+  "use": "wherever让步升华。"
+ },
+ {
+  "cat": "结尾",
+  "en": "Sometimes, a small act of kindness can light up someone's whole world.",
+  "zh": "有时，一个小小的善举能照亮一个人的整个世界。",
+  "use": "哲理式结尾。"
+ },
+ {
+  "cat": "结尾",
+  "en": "I smiled, knowing that I had finally made peace with my past.",
+  "zh": "我微笑着，知道自己终于与过去和解了。",
+  "use": "knowing分词写释然。"
+ },
+ {
+  "cat": "结尾",
+  "en": "What truly counts is not how fast we run, but that we never stop.",
+  "zh": "真正重要的不是我们跑多快，而是我们从未停下。",
+  "use": "what从句+not...but...点题。"
+ },
+ {
+  "cat": "结尾",
+  "en": "With gratitude in my heart, I turned and walked toward home.",
+  "zh": "怀着感激，我转身朝家的方向走去。",
+  "use": "with结构收束情感。"
+ },
+ {
+  "cat": "结尾",
+  "en": "The memory, like a warm light, will guide me through future darkness.",
+  "zh": "这段回忆如一盏暖光，将指引我穿过未来的黑暗。",
+  "use": "比喻式结尾。"
+ },
+ {
+  "cat": "结尾",
+  "en": "Only then did I understand that love is often hidden in small things.",
+  "zh": "直到那时我才明白，爱常常藏在小事里。",
+  "use": "Only then倒装领悟结尾。"
+ },
+ {
+  "cat": "结尾",
+  "en": "We may not change the past, but we can choose how to face tomorrow.",
+  "zh": "我们无法改变过去，但可以选择如何面对明天。",
+  "use": "may...but...哲理收尾。"
+ },
+ {
+  "cat": "结尾",
+  "en": "Holding her hand tightly, I promised myself never to take family for granted.",
+  "zh": "紧握她的手，我暗自承诺再也不把家人视为理所当然。",
+  "use": "分词+promise oneself结尾。"
+ },
+ {
+  "cat": "结尾",
+  "en": "It is courage, not talent alone, that carries us through hard times.",
+  "zh": "是勇气，而不仅仅是天赋，带我们度过艰难时光。",
+  "use": "强调句升华主题。"
+ },
+ {
+  "cat": "结尾",
+  "en": "As we laughed together under the stars, all the tiredness melted away.",
+  "zh": "我们在星空下一起欢笑，所有的疲惫都消散了。",
+  "use": "温馨画面结尾。"
+ },
+ {
+  "cat": "结尾",
+  "en": "That day taught me a lesson I would carry for the rest of my life.",
+  "zh": "那天给了我一课，我将铭记一生。",
+  "use": "定语从句省略that写感悟。"
+ },
+ {
+  "cat": "结尾",
+  "en": "Though the road ahead is still long, I am no longer afraid to walk it.",
+  "zh": "前路虽仍漫长，我已不再害怕走下去。",
+  "use": "though让步写成长。"
+ },
+ {
+  "cat": "结尾",
+  "en": "In the end, we found not only the way home, but also each other.",
+  "zh": "最后，我们不仅找到了回家的路，也找回了彼此。",
+  "use": "not only...but also双关结尾。"
+ },
+ {
+  "cat": "结尾",
+  "en": "I closed the book gently, my heart full of hope for what lay ahead.",
+  "zh": "我轻轻合上书，心中满怀对未来的希望。",
+  "use": "独立主格温柔收尾。"
+ },
+ {
+  "cat": "结尾",
+  "en": "And so, with a lighter heart, I stepped into the bright morning.",
+  "zh": "就这样，怀着更轻盈的心，我走进了明亮的清晨。",
+  "use": "And so...画面感结尾。"
+ }
+];
+window.DATA_PHRASES=[
+ {
+  "en": "take up",
+  "zh": "占据；开始从事",
+  "ex": "Running takes up much of my spare time."
+ },
+ {
+  "en": "take part in",
+  "zh": "参加",
+  "ex": "Many students took part in the speech contest."
+ },
+ {
+  "en": "take advantage of",
+  "zh": "利用",
+  "ex": "Take advantage of every chance to practise speaking."
+ },
+ {
+  "en": "take into account",
+  "zh": "考虑到",
+  "ex": "We must take the weather into account."
+ },
+ {
+  "en": "take place",
+  "zh": "发生",
+  "ex": "Great changes have taken place in my hometown."
+ },
+ {
+  "en": "take care of",
+  "zh": "照顾；处理",
+  "ex": "Please take care of my cat while I am away."
+ },
+ {
+  "en": "take a break",
+  "zh": "休息一下",
+  "ex": "Let us take a break after two hours of study."
+ },
+ {
+  "en": "take turns",
+  "zh": "轮流",
+  "ex": "We took turns to read the passage aloud."
+ },
+ {
+  "en": "make up for",
+  "zh": "弥补",
+  "ex": "Hard work can make up for a lack of talent."
+ },
+ {
+  "en": "make sense",
+  "zh": "有意义；讲得通",
+  "ex": "Your explanation makes sense to me now."
+ },
+ {
+  "en": "make progress",
+  "zh": "取得进步",
+  "ex": "She has made great progress in maths."
+ },
+ {
+  "en": "make a difference",
+  "zh": "产生影响；有作用",
+  "ex": "A kind word can make a difference."
+ },
+ {
+  "en": "make up one's mind",
+  "zh": "下定决心",
+  "ex": "He made up his mind to study abroad."
+ },
+ {
+  "en": "make use of",
+  "zh": "利用",
+  "ex": "Make full use of your time in class."
+ },
+ {
+  "en": "make fun of",
+  "zh": "取笑",
+  "ex": "Never make fun of others' mistakes."
+ },
+ {
+  "en": "make an effort",
+  "zh": "努力",
+  "ex": "Make an effort and you will improve."
+ },
+ {
+  "en": "pay attention to",
+  "zh": "注意",
+  "ex": "Pay attention to the details in the question."
+ },
+ {
+  "en": "pay off",
+  "zh": "取得成功；有回报",
+  "ex": "All your hard work will pay off."
+ },
+ {
+  "en": "look forward to",
+  "zh": "期待",
+  "ex": "I look forward to hearing from you."
+ },
+ {
+  "en": "look up to",
+  "zh": "尊敬；仰慕",
+  "ex": "I look up to my elder sister."
+ },
+ {
+  "en": "look into",
+  "zh": "调查；研究",
+  "ex": "The school will look into the problem."
+ },
+ {
+  "en": "look after",
+  "zh": "照顾",
+  "ex": "She looks after her younger brother."
+ },
+ {
+  "en": "look through",
+  "zh": "浏览；仔细检查",
+  "ex": "Look through your notes before the exam."
+ },
+ {
+  "en": "look out for",
+  "zh": "留意；提防",
+  "ex": "Look out for cars when crossing the road."
+ },
+ {
+  "en": "come up with",
+  "zh": "想出；提出",
+  "ex": "He came up with a clever solution."
+ },
+ {
+  "en": "come across",
+  "zh": "偶然遇见",
+  "ex": "I came across an old friend in the park."
+ },
+ {
+  "en": "come true",
+  "zh": "实现",
+  "ex": "Her dream finally came true."
+ },
+ {
+  "en": "come to an end",
+  "zh": "结束",
+  "ex": "The meeting came to an end at noon."
+ },
+ {
+  "en": "get along with",
+  "zh": "与……相处",
+  "ex": "I get along well with my classmates."
+ },
+ {
+  "en": "get rid of",
+  "zh": "摆脱；除去",
+  "ex": "Try to get rid of bad habits."
+ },
+ {
+  "en": "get over",
+  "zh": "克服；从……恢复",
+  "ex": "It took him weeks to get over the illness."
+ },
+ {
+  "en": "get used to",
+  "zh": "习惯于",
+  "ex": "You will get used to the new school soon."
+ },
+ {
+  "en": "get in touch with",
+  "zh": "与……联系",
+  "ex": "Please get in touch with me by email."
+ },
+ {
+  "en": "give up",
+  "zh": "放弃",
+  "ex": "Never give up halfway."
+ },
+ {
+  "en": "give away",
+  "zh": "赠送；泄露",
+  "ex": "He gave away his old books."
+ },
+ {
+  "en": "give in",
+  "zh": "屈服；让步",
+  "ex": "Do not give in to difficulties."
+ },
+ {
+  "en": "give out",
+  "zh": "分发；耗尽",
+  "ex": "The teacher gave out the test papers."
+ },
+ {
+  "en": "put off",
+  "zh": "推迟",
+  "ex": "Do not put off today's work until tomorrow."
+ },
+ {
+  "en": "put up with",
+  "zh": "忍受",
+  "ex": "I cannot put up with the noise."
+ },
+ {
+  "en": "put forward",
+  "zh": "提出",
+  "ex": "She put forward a useful suggestion."
+ },
+ {
+  "en": "put into practice",
+  "zh": "付诸实践",
+  "ex": "Put what you learn into practice."
+ },
+ {
+  "en": "set up",
+  "zh": "建立；设立",
+  "ex": "They set up a reading club last term."
+ },
+ {
+  "en": "set out",
+  "zh": "出发；着手",
+  "ex": "We set out early in the morning."
+ },
+ {
+  "en": "set aside",
+  "zh": "留出；把……放在一边",
+  "ex": "Set aside an hour for reading every day."
+ },
+ {
+  "en": "carry out",
+  "zh": "执行；开展",
+  "ex": "We carried out a survey in our school."
+ },
+ {
+  "en": "carry on",
+  "zh": "继续",
+  "ex": "Carry on with your work, please."
+ },
+ {
+  "en": "bring about",
+  "zh": "引起；导致",
+  "ex": "Technology has brought about great changes."
+ },
+ {
+  "en": "bring up",
+  "zh": "抚养；提出",
+  "ex": "She was brought up by her grandparents."
+ },
+ {
+  "en": "bring back",
+  "zh": "带回；使想起",
+  "ex": "The photo brought back happy memories."
+ },
+ {
+  "en": "turn out",
+  "zh": "结果是；证明是",
+  "ex": "It turned out to be a sunny day."
+ },
+ {
+  "en": "turn down",
+  "zh": "拒绝；调低",
+  "ex": "He turned down the invitation politely."
+ },
+ {
+  "en": "turn to",
+  "zh": "求助于；转向",
+  "ex": "Turn to your teacher when you need help."
+ },
+ {
+  "en": "turn into",
+  "zh": "变成",
+  "ex": "Water turns into ice in winter."
+ },
+ {
+  "en": "break down",
+  "zh": "出故障；分解",
+  "ex": "Our car broke down on the way home."
+ },
+ {
+  "en": "break out",
+  "zh": "爆发",
+  "ex": "A fire broke out in the building."
+ },
+ {
+  "en": "break through",
+  "zh": "突破",
+  "ex": "Scientists broke through a major barrier."
+ },
+ {
+  "en": "break the record",
+  "zh": "打破纪录",
+  "ex": "She broke the school record in running."
+ },
+ {
+  "en": "run out of",
+  "zh": "用完",
+  "ex": "We ran out of time in the exam."
+ },
+ {
+  "en": "run into",
+  "zh": "偶然碰见",
+  "ex": "I ran into my teacher at the station."
+ },
+ {
+  "en": "run over",
+  "zh": "碾过；快速复习",
+  "ex": "Run over your notes before class."
+ },
+ {
+  "en": "keep up with",
+  "zh": "跟上",
+  "ex": "Read daily to keep up with the class."
+ },
+ {
+  "en": "keep in mind",
+  "zh": "记住",
+  "ex": "Keep in mind that practice makes perfect."
+ },
+ {
+  "en": "keep an eye on",
+  "zh": "留意；照看",
+  "ex": "Keep an eye on your bag in the crowd."
+ },
+ {
+  "en": "keep calm",
+  "zh": "保持冷静",
+  "ex": "Keep calm and think carefully."
+ },
+ {
+  "en": "go through",
+  "zh": "经历；仔细检查",
+  "ex": "She went through a hard time last year."
+ },
+ {
+  "en": "go ahead",
+  "zh": "继续；开始",
+  "ex": "Go ahead and ask your question."
+ },
+ {
+  "en": "go over",
+  "zh": "复习；检查",
+  "ex": "Go over the answers after the test."
+ },
+ {
+  "en": "go wrong",
+  "zh": "出错",
+  "ex": "Something went wrong with my computer."
+ },
+ {
+  "en": "work out",
+  "zh": "解决；算出；锻炼",
+  "ex": "We worked out the problem together."
+ },
+ {
+  "en": "work on",
+  "zh": "致力于；从事",
+  "ex": "He is working on a science project."
+ },
+ {
+  "en": "figure out",
+  "zh": "弄清楚",
+  "ex": "I cannot figure out this maths problem."
+ },
+ {
+  "en": "point out",
+  "zh": "指出",
+  "ex": "The teacher pointed out my mistake kindly."
+ },
+ {
+  "en": "pick up",
+  "zh": "捡起；学会；接人",
+  "ex": "Children pick up languages quickly."
+ },
+ {
+  "en": "pick out",
+  "zh": "挑选出",
+  "ex": "Pick out the correct answer."
+ },
+ {
+  "en": "call for",
+  "zh": "需要；要求",
+  "ex": "The job calls for patience and care."
+ },
+ {
+  "en": "call off",
+  "zh": "取消",
+  "ex": "The match was called off because of rain."
+ },
+ {
+  "en": "call on",
+  "zh": "拜访；号召",
+  "ex": "We called on our teacher yesterday."
+ },
+ {
+  "en": "stand out",
+  "zh": "突出；显眼",
+  "ex": "Her red coat stands out in the crowd."
+ },
+ {
+  "en": "stand for",
+  "zh": "代表；象征",
+  "ex": "The letters stand for a famous university."
+ },
+ {
+  "en": "stand by",
+  "zh": "支持；袖手旁观",
+  "ex": "True friends stand by you in trouble."
+ },
+ {
+  "en": "deal with",
+  "zh": "处理；应对",
+  "ex": "How do you deal with stress?"
+ },
+ {
+  "en": "depend on",
+  "zh": "依靠；取决于",
+  "ex": "Success depends on hard work."
+ },
+ {
+  "en": "rely on",
+  "zh": "依赖；信赖",
+  "ex": "You can rely on me for help."
+ },
+ {
+  "en": "focus on",
+  "zh": "专注于",
+  "ex": "Focus on one task at a time."
+ },
+ {
+  "en": "insist on",
+  "zh": "坚持",
+  "ex": "He insists on walking to school."
+ },
+ {
+  "en": "concentrate on",
+  "zh": "集中精力于",
+  "ex": "Concentrate on the main idea while reading."
+ },
+ {
+  "en": "base on",
+  "zh": "以……为基础",
+  "ex": "The film is based on a true story."
+ },
+ {
+  "en": "lead to",
+  "zh": "导致",
+  "ex": "Carelessness may lead to failure."
+ },
+ {
+  "en": "contribute to",
+  "zh": "有助于；促成",
+  "ex": "Exercise contributes to good health."
+ },
+ {
+  "en": "devote to",
+  "zh": "致力于",
+  "ex": "She devotes herself to teaching."
+ },
+ {
+  "en": "adapt to",
+  "zh": "适应",
+  "ex": "It is hard to adapt to a new environment."
+ },
+ {
+  "en": "apply for",
+  "zh": "申请",
+  "ex": "He applied for a scholarship."
+ },
+ {
+  "en": "apply to",
+  "zh": "适用于；向……申请",
+  "ex": "This rule applies to everyone."
+ },
+ {
+  "en": "belong to",
+  "zh": "属于",
+  "ex": "This book belongs to the library."
+ },
+ {
+  "en": "refer to",
+  "zh": "提及；参考",
+  "ex": "Refer to the dictionary when necessary."
+ },
+ {
+  "en": "object to",
+  "zh": "反对",
+  "ex": "No one objected to the plan."
+ },
+ {
+  "en": "stick to",
+  "zh": "坚持",
+  "ex": "Stick to your plan and keep going."
+ },
+ {
+  "en": "amount to",
+  "zh": "总计达",
+  "ex": "The cost amounts to 500 yuan."
+ },
+ {
+  "en": "result in",
+  "zh": "导致",
+  "ex": "His carelessness resulted in a mistake."
+ },
+ {
+  "en": "result from",
+  "zh": "源于",
+  "ex": "The accident resulted from bad weather."
+ },
+ {
+  "en": "suffer from",
+  "zh": "遭受；患有",
+  "ex": "Many students suffer from exam anxiety."
+ },
+ {
+  "en": "benefit from",
+  "zh": "受益于",
+  "ex": "We all benefit from regular exercise."
+ },
+ {
+  "en": "differ from",
+  "zh": "与……不同",
+  "ex": "His opinion differs from mine."
+ },
+ {
+  "en": "prevent from",
+  "zh": "阻止",
+  "ex": "Nothing can prevent us from trying."
+ },
+ {
+  "en": "protect from",
+  "zh": "保护免受",
+  "ex": "Sunglasses protect eyes from strong light."
+ },
+ {
+  "en": "learn from",
+  "zh": "向……学习",
+  "ex": "We should learn from our mistakes."
+ },
+ {
+  "en": "graduate from",
+  "zh": "毕业于",
+  "ex": "She graduated from a top university."
+ },
+ {
+  "en": "recover from",
+  "zh": "从……恢复",
+  "ex": "He recovered quickly from the flu."
+ },
+ {
+  "en": "in addition",
+  "zh": "此外",
+  "ex": "In addition, we need more practice."
+ },
+ {
+  "en": "in fact",
+  "zh": "事实上",
+  "ex": "In fact, the task is easier than it looks."
+ },
+ {
+  "en": "in general",
+  "zh": "总的来说",
+  "ex": "In general, students like the new library."
+ },
+ {
+  "en": "in particular",
+  "zh": "尤其",
+  "ex": "I love fruit, oranges in particular."
+ },
+ {
+  "en": "in charge of",
+  "zh": "负责",
+  "ex": "Miss Li is in charge of our class."
+ },
+ {
+  "en": "in favour of",
+  "zh": "赞成",
+  "ex": "Most students are in favour of the idea."
+ },
+ {
+  "en": "in spite of",
+  "zh": "尽管",
+  "ex": "In spite of the rain, we went out."
+ },
+ {
+  "en": "in terms of",
+  "zh": "就……而言",
+  "ex": "In terms of quality, this is the best."
+ },
+ {
+  "en": "in the long run",
+  "zh": "从长远来看",
+  "ex": "Reading helps in the long run."
+ },
+ {
+  "en": "in return",
+  "zh": "作为回报",
+  "ex": "I helped him, and in return he taught me maths."
+ },
+ {
+  "en": "on purpose",
+  "zh": "故意地",
+  "ex": "He did not break it on purpose."
+ },
+ {
+  "en": "on average",
+  "zh": "平均而言",
+  "ex": "On average, I read ten pages a day."
+ },
+ {
+  "en": "on the contrary",
+  "zh": "相反",
+  "ex": "On the contrary, I think it is useful."
+ },
+ {
+  "en": "on behalf of",
+  "zh": "代表",
+  "ex": "I speak on behalf of our class."
+ },
+ {
+  "en": "at present",
+  "zh": "目前",
+  "ex": "At present, we are preparing for exams."
+ },
+ {
+  "en": "at least",
+  "zh": "至少",
+  "ex": "Read at least one passage every day."
+ },
+ {
+  "en": "at most",
+  "zh": "至多",
+  "ex": "The trip will take at most two hours."
+ },
+ {
+  "en": "at the same time",
+  "zh": "同时",
+  "ex": "He studies and works at the same time."
+ },
+ {
+  "en": "by chance",
+  "zh": "偶然",
+  "ex": "I met her by chance at the bookstore."
+ },
+ {
+  "en": "by means of",
+  "zh": "通过；借助于",
+  "ex": "We communicate by means of the Internet."
+ },
+ {
+  "en": "by accident",
+  "zh": "偶然；意外地",
+  "ex": "I found the key by accident."
+ },
+ {
+  "en": "for example",
+  "zh": "例如",
+  "ex": "Many sports, for example running, keep us fit."
+ },
+ {
+  "en": "for instance",
+  "zh": "例如",
+  "ex": "Some subjects, for instance physics, need practice."
+ },
+ {
+  "en": "as a result",
+  "zh": "结果",
+  "ex": "As a result, he missed the bus."
+ },
+ {
+  "en": "as well as",
+  "zh": "以及；和",
+  "ex": "She speaks English as well as French."
+ },
+ {
+  "en": "as soon as possible",
+  "zh": "尽快",
+  "ex": "Please reply as soon as possible."
+ },
+ {
+  "en": "as far as I know",
+  "zh": "据我所知",
+  "ex": "As far as I know, he is honest."
+ },
+ {
+  "en": "in other words",
+  "zh": "换句话说",
+  "ex": "In other words, practice is the key."
+ },
+ {
+  "en": "on the other hand",
+  "zh": "另一方面",
+  "ex": "On the other hand, it costs too much."
+ },
+ {
+  "en": "above all",
+  "zh": "最重要的是",
+  "ex": "Above all, stay healthy and positive."
+ },
+ {
+  "en": "after all",
+  "zh": "毕竟",
+  "ex": "After all, everyone makes mistakes."
+ },
+ {
+  "en": "first of all",
+  "zh": "首先",
+  "ex": "First of all, let me introduce myself."
+ },
+ {
+  "en": "in a word",
+  "zh": "总之",
+  "ex": "In a word, teamwork matters most."
+ },
+ {
+  "en": "to some extent",
+  "zh": "在某种程度上",
+  "ex": "To some extent, I agree with you."
+ },
+ {
+  "en": "no wonder",
+  "zh": "难怪",
+  "ex": "No wonder he is tired; he worked all night."
+ },
+ {
+  "en": "no longer",
+  "zh": "不再",
+  "ex": "He no longer lives in this city."
+ },
+ {
+  "en": "rather than",
+  "zh": "而不是",
+  "ex": "I prefer tea rather than coffee."
+ },
+ {
+  "en": "instead of",
+  "zh": "代替；而不是",
+  "ex": "Walk instead of taking a bus."
+ },
+ {
+  "en": "due to",
+  "zh": "由于",
+  "ex": "The game was delayed due to rain."
+ },
+ {
+  "en": "thanks to",
+  "zh": "多亏",
+  "ex": "Thanks to your help, I passed the test."
+ },
+ {
+  "en": "according to",
+  "zh": "根据",
+  "ex": "According to the report, air quality improved."
+ },
+ {
+  "en": "in case",
+  "zh": "以防；万一",
+  "ex": "Take an umbrella in case it rains."
+ },
+ {
+  "en": "even if",
+  "zh": "即使",
+  "ex": "Even if it rains, we will go."
+ },
+ {
+  "en": "as long as",
+  "zh": "只要",
+  "ex": "As long as you try, you will progress."
+ },
+ {
+  "en": "so that",
+  "zh": "以便；因此",
+  "ex": "Speak slowly so that everyone can follow."
+ },
+ {
+  "en": "such as",
+  "zh": "例如",
+  "ex": "Subjects such as biology interest me."
+ },
+ {
+  "en": "a variety of",
+  "zh": "各种各样的",
+  "ex": "The shop sells a variety of books."
+ },
+ {
+  "en": "a series of",
+  "zh": "一系列",
+  "ex": "A series of activities will be held."
+ },
+ {
+  "en": "a number of",
+  "zh": "许多",
+  "ex": "A number of students joined the club."
+ },
+ {
+  "en": "plenty of",
+  "zh": "大量的",
+  "ex": "We have plenty of time to prepare."
+ },
+ {
+  "en": "in time",
+  "zh": "及时",
+  "ex": "We arrived in time for the concert."
+ },
+ {
+  "en": "on time",
+  "zh": "准时",
+  "ex": "Please hand in your homework on time."
+ }
+];
+window.DATA_WORDS=[{"w":"ability","zh":"n. 能力","col":"ability to learn","lv":"基础"},{"w":"able","zh":"adj. 能够的","col":"be able to","lv":"基础"},{"w":"abroad","zh":"adv. 到国外","col":"study abroad","lv":"基础"},{"w":"absent","zh":"adj. 缺席的","col":"be absent from","lv":"基础"},{"w":"accept","zh":"v. 接受","col":"accept advice","lv":"基础"},{"w":"accident","zh":"n. 事故","col":"by accident","lv":"基础"},{"w":"achieve","zh":"v. 实现","col":"achieve a goal","lv":"基础"},{"w":"active","zh":"adj. 积极的","col":"take an active part in","lv":"基础"},{"w":"activity","zh":"n. 活动","col":"outdoor activity","lv":"基础"},{"w":"advice","zh":"n. 建议","col":"follow advice","lv":"基础"},{"w":"advise","zh":"v. 建议","col":"advise sb to do sth","lv":"基础"},{"w":"afford","zh":"v. 负担得起","col":"can afford to buy","lv":"基础"},{"w":"afraid","zh":"adj. 害怕的","col":"be afraid of","lv":"基础"},{"w":"agree","zh":"v. 同意","col":"agree with sb","lv":"基础"},{"w":"agreement","zh":"n. 协议","col":"reach an agreement","lv":"基础"},{"w":"allow","zh":"v. 允许","col":"allow sb to do","lv":"基础"},{"w":"alone","zh":"adj./adv. 独自","col":"live alone","lv":"基础"},{"w":"although","zh":"conj. 虽然","col":"although it rained","lv":"基础"},{"w":"ancient","zh":"adj. 古代的","col":"ancient history","lv":"基础"},{"w":"announce","zh":"v. 宣布","col":"announce the result","lv":"基础"},{"w":"anxious","zh":"adj. 焦虑的","col":"be anxious about","lv":"基础"},{"w":"appear","zh":"v. 出现","col":"appear in public","lv":"基础"},{"w":"apply","zh":"v. 申请；应用","col":"apply for a job","lv":"基础"},{"w":"appointment","zh":"n. 预约","col":"make an appointment","lv":"基础"},{"w":"appreciate","zh":"v. 欣赏；感激","col":"appreciate your help","lv":"基础"},{"w":"approach","zh":"v./n. 接近；方法","col":"approach to learning","lv":"基础"},{"w":"argue","zh":"v. 争论","col":"argue with sb","lv":"基础"},{"w":"arrange","zh":"v. 安排","col":"arrange a meeting","lv":"基础"},{"w":"arrive","zh":"v. 到达","col":"arrive at school","lv":"基础"},{"w":"article","zh":"n. 文章","col":"write an article","lv":"基础"},{"w":"artist","zh":"n. 艺术家","col":"famous artist","lv":"基础"},{"w":"ashamed","zh":"adj. 羞愧的","col":"be ashamed of","lv":"基础"},{"w":"aspect","zh":"n. 方面","col":"in every aspect","lv":"基础"},{"w":"assist","zh":"v. 帮助","col":"assist sb with sth","lv":"基础"},{"w":"athlete","zh":"n. 运动员","col":"professional athlete","lv":"基础"},{"w":"atmosphere","zh":"n. 气氛","col":"friendly atmosphere","lv":"基础"},{"w":"attach","zh":"v. 附上；重视","col":"attach importance to","lv":"基础"},{"w":"attempt","zh":"v./n. 尝试","col":"make an attempt","lv":"基础"},{"w":"attention","zh":"n. 注意","col":"pay attention to","lv":"基础"},{"w":"attitude","zh":"n. 态度","col":"positive attitude","lv":"基础"},{"w":"attract","zh":"v. 吸引","col":"attract attention","lv":"基础"},{"w":"audience","zh":"n. 观众","col":"large audience","lv":"基础"},{"w":"available","zh":"adj. 可获得的","col":"be available online","lv":"基础"},{"w":"average","zh":"adj./n. 平均的","col":"on average","lv":"基础"},{"w":"avoid","zh":"v. 避免","col":"avoid making mistakes","lv":"基础"},{"w":"award","zh":"n./v. 奖项；授予","col":"win an award","lv":"基础"},{"w":"aware","zh":"adj. 意识到的","col":"be aware of","lv":"基础"},{"w":"balance","zh":"n./v. 平衡","col":"keep a balance","lv":"基础"},{"w":"basic","zh":"adj. 基本的","col":"basic knowledge","lv":"基础"},{"w":"behave","zh":"v. 表现","col":"behave well","lv":"基础"},{"w":"behavior","zh":"n. 行为","col":"good behavior","lv":"基础"},{"w":"believe","zh":"v. 相信","col":"believe in yourself","lv":"基础"},{"w":"belong","zh":"v. 属于","col":"belong to","lv":"基础"},{"w":"benefit","zh":"v./n. 使受益；好处","col":"benefit from","lv":"基础"},{"w":"besides","zh":"prep./adv. 除……之外还","col":"besides English","lv":"基础"},{"w":"blame","zh":"v. 责怪","col":"blame sb for sth","lv":"基础"},{"w":"blank","zh":"adj./n. 空白的","col":"fill in the blanks","lv":"基础"},{"w":"blind","zh":"adj. 失明的","col":"blind people","lv":"基础"},{"w":"brave","zh":"adj. 勇敢的","col":"brave enough to try","lv":"基础"},{"w":"breath","zh":"n. 呼吸","col":"take a deep breath","lv":"基础"},{"w":"breathe","zh":"v. 呼吸","col":"breathe fresh air","lv":"基础"},{"w":"bridge","zh":"n. 桥","col":"build a bridge","lv":"基础"},{"w":"bright","zh":"adj. 明亮的；聪明的","col":"bright future","lv":"基础"},{"w":"broadcast","zh":"v./n. 广播","col":"live broadcast","lv":"基础"},{"w":"budget","zh":"n. 预算","col":"limited budget","lv":"基础"},{"w":"build","zh":"v. 建造；培养","col":"build confidence","lv":"基础"},{"w":"busy","zh":"adj. 忙碌的","col":"be busy with","lv":"基础"},{"w":"calculate","zh":"v. 计算","col":"calculate the cost","lv":"基础"},{"w":"calm","zh":"adj./v. 平静的；使平静","col":"keep calm","lv":"基础"},{"w":"campaign","zh":"n. 活动；运动","col":"advertising campaign","lv":"基础"},{"w":"cancel","zh":"v. 取消","col":"cancel the plan","lv":"基础"},{"w":"capable","zh":"adj. 有能力的","col":"be capable of","lv":"基础"},{"w":"capital","zh":"n. 首都；资本","col":"capital city","lv":"基础"},{"w":"care","zh":"n./v. 关心","col":"take care of","lv":"基础"},{"w":"career","zh":"n. 职业","col":"career choice","lv":"基础"},{"w":"carry","zh":"v. 携带；进行","col":"carry out a plan","lv":"基础"},{"w":"catch","zh":"v. 抓住；赶上","col":"catch up with","lv":"基础"},{"w":"cause","zh":"v./n. 导致；原因","col":"cause damage","lv":"基础"},{"w":"celebrate","zh":"v. 庆祝","col":"celebrate success","lv":"基础"},{"w":"challenge","zh":"n./v. 挑战","col":"face a challenge","lv":"基础"},{"w":"chance","zh":"n. 机会","col":"have a chance to","lv":"基础"},{"w":"change","zh":"v./n. 改变","col":"make a change","lv":"基础"},{"w":"character","zh":"n. 性格；人物","col":"main character","lv":"基础"},{"w":"charge","zh":"v./n. 收费；负责","col":"in charge of","lv":"基础"},{"w":"cheap","zh":"adj. 便宜的","col":"cheap goods","lv":"基础"},{"w":"check","zh":"v./n. 检查","col":"check the answer","lv":"基础"},{"w":"cheer","zh":"v. 欢呼；使振奋","col":"cheer sb up","lv":"基础"},{"w":"choice","zh":"n. 选择","col":"make a choice","lv":"基础"},{"w":"choose","zh":"v. 选择","col":"choose to stay","lv":"基础"},{"w":"civil","zh":"adj. 公民的","col":"civil rights","lv":"基础"},{"w":"claim","zh":"v. 声称","col":"claim that","lv":"基础"},{"w":"classical","zh":"adj. 古典的","col":"classical music","lv":"基础"},{"w":"clear","zh":"adj./v. 清楚的","col":"make it clear","lv":"基础"},{"w":"climate","zh":"n. 气候","col":"climate change","lv":"基础"},{"w":"collect","zh":"v. 收集","col":"collect information","lv":"基础"},{"w":"college","zh":"n. 大学","col":"go to college","lv":"基础"},{"w":"comfortable","zh":"adj. 舒服的","col":"feel comfortable","lv":"基础"},{"w":"command","zh":"n./v. 命令","col":"give a command","lv":"基础"},{"w":"common","zh":"adj. 常见的","col":"have sth in common","lv":"基础"},{"w":"communicate","zh":"v. 交流","col":"communicate with sb","lv":"基础"},{"w":"community","zh":"n. 社区","col":"local community","lv":"基础"},{"w":"company","zh":"n. 公司；陪伴","col":"keep sb company","lv":"基础"},{"w":"compare","zh":"v. 比较","col":"compare A with B","lv":"基础"},{"w":"compete","zh":"v. 竞争","col":"compete with sb","lv":"基础"},{"w":"competition","zh":"n. 竞赛","col":"speech competition","lv":"基础"},{"w":"complain","zh":"v. 抱怨","col":"complain about","lv":"基础"},{"w":"complete","zh":"adj./v. 完整的；完成","col":"complete the task","lv":"基础"},{"w":"concern","zh":"v./n. 关心","col":"be concerned about","lv":"基础"},{"w":"concert","zh":"n. 音乐会","col":"attend a concert","lv":"基础"},{"w":"condition","zh":"n. 条件；状况","col":"living conditions","lv":"基础"},{"w":"confident","zh":"adj. 自信的","col":"be confident in","lv":"基础"},{"w":"connect","zh":"v. 连接","col":"connect with nature","lv":"基础"},{"w":"consider","zh":"v. 考虑","col":"consider doing sth","lv":"基础"},{"w":"consist","zh":"v. 组成","col":"consist of","lv":"基础"},{"w":"contact","zh":"n./v. 联系","col":"keep in contact with","lv":"基础"},{"w":"contain","zh":"v. 包含","col":"contain vitamins","lv":"基础"},{"w":"continue","zh":"v. 继续","col":"continue to learn","lv":"基础"},{"w":"convenient","zh":"adj. 方便的","col":"be convenient for sb","lv":"基础"},{"w":"conversation","zh":"n. 对话","col":"have a conversation","lv":"基础"},{"w":"correct","zh":"adj./v. 正确的；改正","col":"correct mistakes","lv":"基础"},{"w":"cost","zh":"v./n. 花费","col":"cost of living","lv":"基础"},{"w":"courage","zh":"n. 勇气","col":"have the courage to","lv":"基础"},{"w":"course","zh":"n. 课程；过程","col":"in the course of","lv":"基础"},{"w":"cover","zh":"v. 覆盖；报道","col":"cover the cost","lv":"基础"},{"w":"create","zh":"v. 创造","col":"create opportunities","lv":"基础"},{"w":"culture","zh":"n. 文化","col":"traditional culture","lv":"基础"},{"w":"curious","zh":"adj. 好奇的","col":"be curious about","lv":"基础"},{"w":"current","zh":"adj. 现在的","col":"current situation","lv":"基础"},{"w":"customer","zh":"n. 顾客","col":"regular customer","lv":"基础"},{"w":"damage","zh":"v./n. 损害","col":"cause damage to","lv":"基础"},{"w":"danger","zh":"n. 危险","col":"in danger","lv":"基础"},{"w":"deal","zh":"v./n. 处理；交易","col":"deal with problems","lv":"基础"},{"w":"debate","zh":"n./v. 辩论","col":"have a debate","lv":"基础"},{"w":"decide","zh":"v. 决定","col":"decide to do sth","lv":"基础"},{"w":"decision","zh":"n. 决定","col":"make a decision","lv":"基础"},{"w":"decrease","zh":"v./n. 减少","col":"decrease by 10%","lv":"基础"},{"w":"deep","zh":"adj. 深的","col":"deep understanding","lv":"基础"},{"w":"degree","zh":"n. 程度；学位","col":"to some degree","lv":"基础"},{"w":"delay","zh":"v./n. 延迟","col":"without delay","lv":"基础"},{"w":"deliver","zh":"v. 递送；发表","col":"deliver a speech","lv":"基础"},{"w":"demand","zh":"v./n. 要求","col":"meet the demand","lv":"基础"},{"w":"depend","zh":"v. 依靠","col":"depend on","lv":"基础"},{"w":"describe","zh":"v. 描述","col":"describe in detail","lv":"基础"},{"w":"design","zh":"v./n. 设计","col":"design a poster","lv":"基础"},{"w":"desire","zh":"n./v. 渴望","col":"desire for success","lv":"基础"},{"w":"destroy","zh":"v. 破坏","col":"destroy the environment","lv":"基础"},{"w":"detail","zh":"n. 细节","col":"in detail","lv":"基础"},{"w":"develop","zh":"v. 发展；养成","col":"develop good habits","lv":"基础"},{"w":"development","zh":"n. 发展","col":"rapid development","lv":"基础"},{"w":"dictionary","zh":"n. 词典","col":"look up in a dictionary","lv":"基础"},{"w":"die","zh":"v. 死；消失","col":"die out","lv":"基础"},{"w":"diet","zh":"n. 饮食","col":"balanced diet","lv":"基础"},{"w":"difference","zh":"n. 差异","col":"make a difference","lv":"基础"},{"w":"difficult","zh":"adj. 困难的","col":"difficult task","lv":"基础"},{"w":"difficulty","zh":"n. 困难","col":"have difficulty in","lv":"基础"},{"w":"direction","zh":"n. 方向","col":"in the direction of","lv":"基础"},{"w":"discover","zh":"v. 发现","col":"discover the truth","lv":"基础"},{"w":"discuss","zh":"v. 讨论","col":"discuss with classmates","lv":"基础"},{"w":"disease","zh":"n. 疾病","col":"heart disease","lv":"基础"},{"w":"distance","zh":"n. 距离","col":"in the distance","lv":"基础"},{"w":"divide","zh":"v. 分开","col":"divide into groups","lv":"基础"},{"w":"doubt","zh":"n./v. 怀疑","col":"without doubt","lv":"基础"},{"w":"dream","zh":"n./v. 梦想","col":"realize a dream","lv":"基础"},{"w":"effort","zh":"n. 努力","col":"make an effort","lv":"基础"},{"w":"either","zh":"adv./pron. 也；任一","col":"either side","lv":"基础"},{"w":"encourage","zh":"v. 鼓励","col":"encourage sb to do","lv":"基础"},{"w":"energy","zh":"n. 能量；精力","col":"save energy","lv":"基础"},{"w":"enjoy","zh":"v. 享受","col":"enjoy doing sth","lv":"基础"},{"w":"enough","zh":"adj./adv. 足够的","col":"good enough","lv":"基础"},{"w":"environment","zh":"n. 环境","col":"protect the environment","lv":"基础"},{"w":"equipment","zh":"n. 设备","col":"sports equipment","lv":"基础"},{"w":"especially","zh":"adv. 尤其","col":"especially important","lv":"基础"},{"w":"event","zh":"n. 事件","col":"major event","lv":"基础"},{"w":"evidence","zh":"n. 证据","col":"strong evidence","lv":"基础"},{"w":"exactly","zh":"adv. 确切地","col":"exactly the same","lv":"基础"},{"w":"examination","zh":"n. 考试","col":"take an examination","lv":"基础"},{"w":"example","zh":"n. 例子","col":"for example","lv":"基础"},{"w":"exchange","zh":"v./n. 交换","col":"exchange ideas","lv":"基础"},{"w":"exciting","zh":"adj. 令人兴奋的","col":"exciting news","lv":"基础"},{"w":"exercise","zh":"n./v. 锻炼；练习","col":"do exercise","lv":"基础"},{"w":"expect","zh":"v. 期待","col":"expect to succeed","lv":"基础"},{"w":"experience","zh":"n./v. 经历；经验","col":"gain experience","lv":"基础"},{"w":"explain","zh":"v. 解释","col":"explain to sb","lv":"基础"},{"w":"express","zh":"v. 表达","col":"express feelings","lv":"基础"},{"w":"factor","zh":"n. 因素","col":"key factor","lv":"进阶"},{"w":"fail","zh":"v. 失败","col":"fail to do sth","lv":"进阶"},{"w":"failure","zh":"n. 失败","col":"end in failure","lv":"进阶"},{"w":"familiar","zh":"adj. 熟悉的","col":"be familiar with","lv":"进阶"},{"w":"famous","zh":"adj. 著名的","col":"be famous for","lv":"进阶"},{"w":"fascinate","zh":"v. 使着迷","col":"fascinate readers","lv":"进阶"},{"w":"fashion","zh":"n. 时尚","col":"in fashion","lv":"进阶"},{"w":"fault","zh":"n. 错误；过错","col":"find fault with","lv":"进阶"},{"w":"favor","zh":"n. 恩惠；支持","col":"in favor of","lv":"进阶"},{"w":"feature","zh":"n./v. 特点","col":"main feature","lv":"进阶"},{"w":"feed","zh":"v. 喂养；以……为食","col":"feed on","lv":"进阶"},{"w":"fellow","zh":"n./adj. 同伴；同类的","col":"fellow students","lv":"进阶"},{"w":"festival","zh":"n. 节日","col":"Spring Festival","lv":"进阶"},{"w":"figure","zh":"n./v. 数字；人物；弄清","col":"figure out","lv":"进阶"},{"w":"final","zh":"adj. 最后的","col":"final decision","lv":"进阶"},{"w":"financial","zh":"adj. 金融的","col":"financial support","lv":"进阶"},{"w":"firm","zh":"adj./n. 坚定的；公司","col":"firm belief","lv":"进阶"},{"w":"fitness","zh":"n. 健康","col":"physical fitness","lv":"进阶"},{"w":"fix","zh":"v. 修理；固定","col":"fix attention on","lv":"进阶"},{"w":"fluent","zh":"adj. 流利的","col":"fluent English","lv":"进阶"},{"w":"focus","zh":"v./n. 聚焦","col":"focus on","lv":"进阶"},{"w":"folk","zh":"adj. 民间的","col":"folk music","lv":"进阶"},{"w":"follow","zh":"v. 跟随；遵循","col":"follow instructions","lv":"进阶"},{"w":"force","zh":"v./n. 强迫；力量","col":"force sb to do","lv":"进阶"},{"w":"forecast","zh":"n./v. 预报","col":"weather forecast","lv":"进阶"},{"w":"foreign","zh":"adj. 外国的","col":"foreign language","lv":"进阶"},{"w":"forget","zh":"v. 忘记","col":"forget to do sth","lv":"进阶"},{"w":"forgive","zh":"v. 原谅","col":"forgive sb for sth","lv":"进阶"},{"w":"formal","zh":"adj. 正式的","col":"formal occasion","lv":"进阶"},{"w":"former","zh":"adj. 以前的","col":"former teacher","lv":"进阶"},{"w":"fortunate","zh":"adj. 幸运的","col":"be fortunate to","lv":"进阶"},{"w":"forward","zh":"adv. 向前","col":"look forward to","lv":"进阶"},{"w":"foundation","zh":"n. 基础；基金会","col":"lay a foundation","lv":"进阶"},{"w":"freedom","zh":"n. 自由","col":"freedom of speech","lv":"进阶"},{"w":"frequent","zh":"adj. 频繁的","col":"frequent visits","lv":"进阶"},{"w":"freshman","zh":"n. 新生","col":"college freshman","lv":"进阶"},{"w":"frighten","zh":"v. 使害怕","col":"frighten away","lv":"进阶"},{"w":"function","zh":"n./v. 功能；起作用","col":"function as","lv":"进阶"},{"w":"fundamental","zh":"adj. 基本的","col":"fundamental principle","lv":"进阶"},{"w":"gain","zh":"v./n. 获得","col":"gain confidence","lv":"进阶"},{"w":"gallery","zh":"n. 画廊","col":"art gallery","lv":"进阶"},{"w":"gather","zh":"v. 聚集；收集","col":"gather information","lv":"进阶"},{"w":"general","zh":"adj. 总体的","col":"in general","lv":"进阶"},{"w":"generate","zh":"v. 产生","col":"generate electricity","lv":"进阶"},{"w":"generous","zh":"adj. 慷慨的","col":"be generous with","lv":"进阶"},{"w":"gentle","zh":"adj. 温和的","col":"gentle voice","lv":"进阶"},{"w":"genuine","zh":"adj. 真正的","col":"genuine concern","lv":"进阶"},{"w":"gesture","zh":"n. 手势","col":"make a gesture","lv":"进阶"},{"w":"global","zh":"adj. 全球的","col":"global warming","lv":"进阶"},{"w":"goal","zh":"n. 目标","col":"set a goal","lv":"进阶"},{"w":"govern","zh":"v. 统治；管理","col":"govern a country","lv":"进阶"},{"w":"government","zh":"n. 政府","col":"local government","lv":"进阶"},{"w":"graduate","zh":"v./n. 毕业；毕业生","col":"graduate from","lv":"进阶"},{"w":"grateful","zh":"adj. 感激的","col":"be grateful to sb","lv":"进阶"},{"w":"greet","zh":"v. 问候","col":"greet guests","lv":"进阶"},{"w":"grow","zh":"v. 成长；种植","col":"grow up","lv":"进阶"},{"w":"guard","zh":"n./v. 警卫；守护","col":"guard against","lv":"进阶"},{"w":"guide","zh":"n./v. 向导；指导","col":"tour guide","lv":"进阶"},{"w":"habit","zh":"n. 习惯","col":"form a habit","lv":"进阶"},{"w":"handle","zh":"v. 处理","col":"handle pressure","lv":"进阶"},{"w":"harm","zh":"v./n. 伤害","col":"do harm to","lv":"进阶"},{"w":"harvest","zh":"n./v. 收获","col":"harvest crops","lv":"进阶"},{"w":"health","zh":"n. 健康","col":"mental health","lv":"进阶"},{"w":"healthy","zh":"adj. 健康的","col":"healthy lifestyle","lv":"进阶"},{"w":"hesitate","zh":"v. 犹豫","col":"hesitate to do","lv":"进阶"},{"w":"highlight","zh":"v./n. 强调；亮点","col":"highlight the importance","lv":"进阶"},{"w":"hire","zh":"v. 雇用","col":"hire staff","lv":"进阶"},{"w":"historic","zh":"adj. 有历史意义的","col":"historic event","lv":"进阶"},{"w":"history","zh":"n. 历史","col":"make history","lv":"进阶"},{"w":"honest","zh":"adj. 诚实的","col":"be honest with","lv":"进阶"},{"w":"honor","zh":"n./v. 荣誉","col":"in honor of","lv":"进阶"},{"w":"hope","zh":"v./n. 希望","col":"hope for the best","lv":"进阶"},{"w":"horizon","zh":"n. 地平线；眼界","col":"broaden horizons","lv":"进阶"},{"w":"host","zh":"n./v. 主人；主持","col":"host a party","lv":"进阶"},{"w":"however","zh":"adv. 然而","col":"however hard","lv":"进阶"},{"w":"huge","zh":"adj. 巨大的","col":"huge difference","lv":"进阶"},{"w":"human","zh":"adj./n. 人类的","col":"human rights","lv":"进阶"},{"w":"humorous","zh":"adj. 幽默的","col":"humorous story","lv":"进阶"},{"w":"hunt","zh":"v. 打猎；寻找","col":"hunt for a job","lv":"进阶"},{"w":"hurry","zh":"v./n. 匆忙","col":"in a hurry","lv":"进阶"},{"w":"hurt","zh":"v. 伤害","col":"hurt feelings","lv":"进阶"},{"w":"identity","zh":"n. 身份","col":"identity card","lv":"进阶"},{"w":"ignore","zh":"v. 忽视","col":"ignore advice","lv":"进阶"},{"w":"illegal","zh":"adj. 非法的","col":"illegal activity","lv":"进阶"},{"w":"image","zh":"n. 形象；图像","col":"public image","lv":"进阶"},{"w":"imagine","zh":"v. 想象","col":"imagine doing sth","lv":"进阶"},{"w":"immediate","zh":"adj. 立即的","col":"immediate action","lv":"进阶"},{"w":"immigrant","zh":"n. 移民","col":"immigrant workers","lv":"进阶"},{"w":"impact","zh":"n./v. 影响","col":"have an impact on","lv":"进阶"},{"w":"imply","zh":"v. 暗示","col":"imply that","lv":"进阶"},{"w":"import","zh":"v./n. 进口","col":"import goods","lv":"进阶"},{"w":"important","zh":"adj. 重要的","col":"play an important role","lv":"进阶"},{"w":"impress","zh":"v. 给……留下印象","col":"impress sb with","lv":"进阶"},{"w":"improve","zh":"v. 提高","col":"improve skills","lv":"进阶"},{"w":"incident","zh":"n. 事件","col":"traffic incident","lv":"进阶"},{"w":"include","zh":"v. 包括","col":"include sb in","lv":"进阶"},{"w":"income","zh":"n. 收入","col":"annual income","lv":"进阶"},{"w":"increase","zh":"v./n. 增加","col":"increase by","lv":"进阶"},{"w":"independent","zh":"adj. 独立的","col":"independent thinking","lv":"进阶"},{"w":"indicate","zh":"v. 表明","col":"indicate that","lv":"进阶"},{"w":"individual","zh":"adj./n. 个人的；个人","col":"individual needs","lv":"进阶"},{"w":"industry","zh":"n. 工业；产业","col":"tourist industry","lv":"进阶"},{"w":"influence","zh":"v./n. 影响","col":"influence decisions","lv":"进阶"},{"w":"inform","zh":"v. 通知","col":"inform sb of sth","lv":"进阶"},{"w":"ingredient","zh":"n. 成分","col":"main ingredient","lv":"进阶"},{"w":"initial","zh":"adj. 最初的","col":"initial plan","lv":"进阶"},{"w":"initiative","zh":"n. 主动性","col":"take the initiative","lv":"进阶"},{"w":"injure","zh":"v. 使受伤","col":"injure oneself","lv":"进阶"},{"w":"injury","zh":"n. 伤害","col":"serious injury","lv":"进阶"},{"w":"inner","zh":"adj. 内心的","col":"inner peace","lv":"进阶"},{"w":"innocent","zh":"adj. 无辜的","col":"innocent people","lv":"进阶"},{"w":"inspire","zh":"v. 激励","col":"inspire sb to do","lv":"进阶"},{"w":"insist","zh":"v. 坚持","col":"insist on doing","lv":"进阶"},{"w":"instead","zh":"adv. 代替","col":"instead of","lv":"进阶"},{"w":"instruction","zh":"n. 指示；说明","col":"give instructions","lv":"进阶"},{"w":"instrument","zh":"n. 仪器；乐器","col":"musical instrument","lv":"进阶"},{"w":"insurance","zh":"n. 保险","col":"health insurance","lv":"进阶"},{"w":"intelligence","zh":"n. 智力","col":"artificial intelligence","lv":"进阶"},{"w":"intend","zh":"v. 打算","col":"intend to do","lv":"进阶"},{"w":"intention","zh":"n. 意图","col":"with the intention of","lv":"进阶"},{"w":"interact","zh":"v. 互动","col":"interact with others","lv":"进阶"},{"w":"interest","zh":"n./v. 兴趣","col":"show interest in","lv":"进阶"},{"w":"internal","zh":"adj. 内部的","col":"internal affairs","lv":"进阶"},{"w":"international","zh":"adj. 国际的","col":"international trade","lv":"进阶"},{"w":"interpret","zh":"v. 解释；口译","col":"interpret the text","lv":"进阶"},{"w":"interrupt","zh":"v. 打断","col":"interrupt a speech","lv":"进阶"},{"w":"interview","zh":"n./v. 面试；采访","col":"job interview","lv":"进阶"},{"w":"introduce","zh":"v. 介绍","col":"introduce sb to sb","lv":"进阶"},{"w":"invent","zh":"v. 发明","col":"invent a machine","lv":"进阶"},{"w":"invention","zh":"n. 发明","col":"great invention","lv":"进阶"},{"w":"invest","zh":"v. 投资","col":"invest in education","lv":"进阶"},{"w":"investigate","zh":"v. 调查","col":"investigate the cause","lv":"进阶"},{"w":"invite","zh":"v. 邀请","col":"invite sb to dinner","lv":"进阶"},{"w":"involve","zh":"v. 涉及","col":"involve doing sth","lv":"进阶"},{"w":"issue","zh":"n./v. 问题；发行","col":"social issue","lv":"进阶"},{"w":"item","zh":"n. 项目；物品","col":"menu item","lv":"进阶"},{"w":"journey","zh":"n. 旅程","col":"long journey","lv":"进阶"},{"w":"judge","zh":"n./v. 法官；判断","col":"judge by appearance","lv":"进阶"},{"w":"junior","zh":"adj./n. 年少的；初中生","col":"junior high school","lv":"进阶"},{"w":"keen","zh":"adj. 热切的","col":"be keen on","lv":"进阶"},{"w":"keep","zh":"v. 保持","col":"keep in mind","lv":"进阶"},{"w":"key","zh":"adj./n. 关键的；钥匙","col":"key point","lv":"进阶"},{"w":"kind","zh":"adj./n. 友善的；种类","col":"all kinds of","lv":"进阶"},{"w":"knowledge","zh":"n. 知识","col":"acquire knowledge","lv":"进阶"},{"w":"label","zh":"n./v. 标签","col":"food label","lv":"进阶"},{"w":"labor","zh":"n. 劳动","col":"manual labor","lv":"进阶"},{"w":"lack","zh":"v./n. 缺乏","col":"lack confidence","lv":"进阶"},{"w":"landscape","zh":"n. 风景","col":"natural landscape","lv":"进阶"},{"w":"language","zh":"n. 语言","col":"native language","lv":"进阶"},{"w":"latter","zh":"adj. 后者的","col":"the latter half","lv":"进阶"},{"w":"laugh","zh":"v./n. 笑","col":"laugh at","lv":"进阶"},{"w":"launch","zh":"v. 发射；发起","col":"launch a campaign","lv":"进阶"},{"w":"lawyer","zh":"n. 律师","col":"hire a lawyer","lv":"进阶"},{"w":"lead","zh":"v. 领导；导致","col":"lead to success","lv":"进阶"},{"w":"leader","zh":"n. 领导者","col":"team leader","lv":"进阶"},{"w":"league","zh":"n. 联盟；联赛","col":"football league","lv":"进阶"},{"w":"lean","zh":"v. 倾斜；倚靠","col":"lean against the wall","lv":"进阶"},{"w":"learn","zh":"v. 学习","col":"learn from mistakes","lv":"进阶"},{"w":"lecture","zh":"n./v. 讲座","col":"give a lecture","lv":"进阶"},{"w":"legal","zh":"adj. 法律的","col":"legal advice","lv":"进阶"},{"w":"leisure","zh":"n. 休闲","col":"leisure time","lv":"进阶"},{"w":"lend","zh":"v. 借出","col":"lend sb a hand","lv":"进阶"},{"w":"length","zh":"n. 长度","col":"length of time","lv":"进阶"},{"w":"lesson","zh":"n. 课；教训","col":"learn a lesson","lv":"进阶"},{"w":"level","zh":"n. 水平","col":"high level","lv":"进阶"},{"w":"liberal","zh":"adj. 开明的；文科的","col":"liberal arts","lv":"进阶"},{"w":"library","zh":"n. 图书馆","col":"school library","lv":"进阶"},{"w":"license","zh":"n. 执照","col":"driving license","lv":"进阶"},{"w":"limit","zh":"n./v. 限制","col":"set a limit","lv":"进阶"},{"w":"link","zh":"v./n. 联系","col":"link A to B","lv":"进阶"},{"w":"liquid","zh":"n./adj. 液体","col":"liquid medicine","lv":"进阶"},{"w":"literature","zh":"n. 文学","col":"Chinese literature","lv":"进阶"},{"w":"lively","zh":"adj. 活泼的","col":"lively discussion","lv":"进阶"},{"w":"load","zh":"n./v. 负荷；装载","col":"heavy load","lv":"进阶"},{"w":"loan","zh":"n. 贷款","col":"student loan","lv":"进阶"},{"w":"local","zh":"adj. 当地的","col":"local people","lv":"进阶"},{"w":"locate","zh":"v. 位于；定位","col":"be located in","lv":"进阶"},{"w":"lonely","zh":"adj. 孤独的","col":"feel lonely","lv":"进阶"},{"w":"loose","zh":"adj. 松的","col":"loose clothing","lv":"进阶"},{"w":"loss","zh":"n. 损失","col":"suffer a loss","lv":"进阶"},{"w":"loyal","zh":"adj. 忠诚的","col":"loyal friend","lv":"进阶"},{"w":"luggage","zh":"n. 行李","col":"carry luggage","lv":"进阶"},{"w":"luxury","zh":"n. 奢侈","col":"luxury hotel","lv":"进阶"},{"w":"absorb","zh":"v. 吸收；使全神贯注","col":"be absorbed in","lv":"冲刺"},{"w":"abundant","zh":"adj. 丰富的","col":"abundant resources","lv":"冲刺"},{"w":"access","zh":"n./v. 机会；进入","col":"have access to","lv":"冲刺"},{"w":"accomplish","zh":"v. 完成","col":"accomplish a task","lv":"冲刺"},{"w":"accumulate","zh":"v. 积累","col":"accumulate experience","lv":"冲刺"},{"w":"accurate","zh":"adj. 准确的","col":"accurate information","lv":"冲刺"},{"w":"acknowledge","zh":"v. 承认","col":"acknowledge a mistake","lv":"冲刺"},{"w":"acquire","zh":"v. 获得","col":"acquire skills","lv":"冲刺"},{"w":"adapt","zh":"v. 适应；改编","col":"adapt to change","lv":"冲刺"},{"w":"adequate","zh":"adj. 足够的","col":"adequate sleep","lv":"冲刺"},{"w":"admire","zh":"v. 钦佩","col":"admire sb for sth","lv":"冲刺"},{"w":"advance","zh":"n./v. 进步；前进","col":"in advance","lv":"冲刺"},{"w":"advantage","zh":"n. 优势","col":"take advantage of","lv":"冲刺"},{"w":"adventure","zh":"n. 冒险","col":"go on an adventure","lv":"冲刺"},{"w":"advocate","zh":"v./n. 提倡","col":"advocate healthy living","lv":"冲刺"},{"w":"affection","zh":"n. 喜爱；感情","col":"show affection for","lv":"冲刺"},{"w":"ambition","zh":"n. 雄心","col":"achieve an ambition","lv":"冲刺"},{"w":"analysis","zh":"n. 分析","col":"careful analysis","lv":"冲刺"},{"w":"analyze","zh":"v. 分析","col":"analyze the problem","lv":"冲刺"},{"w":"ancestor","zh":"n. 祖先","col":"common ancestor","lv":"冲刺"},{"w":"apology","zh":"n. 道歉","col":"make an apology","lv":"冲刺"},{"w":"apparent","zh":"adj. 明显的","col":"apparent difference","lv":"冲刺"},{"w":"appeal","zh":"v./n. 呼吁；吸引","col":"appeal to the public","lv":"冲刺"},{"w":"applaud","zh":"v. 鼓掌；称赞","col":"applaud loudly","lv":"冲刺"},{"w":"application","zh":"n. 申请；应用","col":"job application","lv":"冲刺"},{"w":"appoint","zh":"v. 任命","col":"appoint sb as leader","lv":"冲刺"},{"w":"approval","zh":"n. 批准；赞成","col":"win approval","lv":"冲刺"},{"w":"approve","zh":"v. 批准；赞成","col":"approve of the plan","lv":"冲刺"},{"w":"arise","zh":"v. 出现；产生","col":"problems arise","lv":"冲刺"},{"w":"artificial","zh":"adj. 人造的","col":"artificial flowers","lv":"冲刺"},{"w":"astonish","zh":"v. 使惊讶","col":"astonish everyone","lv":"冲刺"},{"w":"athletic","zh":"adj. 运动的","col":"athletic ability","lv":"冲刺"},{"w":"authentic","zh":"adj. 真正的","col":"authentic experience","lv":"冲刺"},{"w":"authority","zh":"n. 权威；当局","col":"local authorities","lv":"冲刺"},{"w":"automatic","zh":"adj. 自动的","col":"automatic door","lv":"冲刺"},{"w":"awkward","zh":"adj. 尴尬的","col":"awkward silence","lv":"冲刺"},{"w":"barrier","zh":"n. 障碍","col":"language barrier","lv":"冲刺"},{"w":"behalf","zh":"n. 代表","col":"on behalf of","lv":"冲刺"},{"w":"belief","zh":"n. 信念","col":"strong belief","lv":"冲刺"},{"w":"bend","zh":"v. 弯曲","col":"bend down","lv":"冲刺"},{"w":"bewildered","zh":"adj. 困惑的","col":"bewildered look","lv":"冲刺"},{"w":"bitter","zh":"adj. 苦的；痛苦的","col":"bitter experience","lv":"冲刺"},{"w":"blossom","zh":"n./v. 花；开花","col":"cherry blossom","lv":"冲刺"},{"w":"bond","zh":"n./v. 纽带；结合","col":"bond between friends","lv":"冲刺"},{"w":"boost","zh":"v./n. 促进；提升","col":"boost confidence","lv":"冲刺"},{"w":"border","zh":"n. 边界","col":"cross the border","lv":"冲刺"},{"w":"bound","zh":"adj. 一定的；被束缚的","col":"be bound to succeed","lv":"冲刺"},{"w":"brilliant","zh":"adj. 杰出的；明亮的","col":"brilliant idea","lv":"冲刺"},{"w":"burden","zh":"n. 负担","col":"heavy burden","lv":"冲刺"},{"w":"candidate","zh":"n. 候选人","col":"ideal candidate","lv":"冲刺"},{"w":"capacity","zh":"n. 能力；容量","col":"capacity for learning","lv":"冲刺"},{"w":"capture","zh":"v. 捕捉；吸引","col":"capture attention","lv":"冲刺"},{"w":"ceremony","zh":"n. 仪式","col":"opening ceremony","lv":"冲刺"},{"w":"characteristic","zh":"n./adj. 特征","col":"distinctive characteristic","lv":"冲刺"},{"w":"cherish","zh":"v. 珍惜","col":"cherish memories","lv":"冲刺"},{"w":"clarify","zh":"v. 澄清","col":"clarify the meaning","lv":"冲刺"},{"w":"collapse","zh":"v./n. 倒塌；崩溃","col":"collapse in tears","lv":"冲刺"},{"w":"combine","zh":"v. 结合","col":"combine A with B","lv":"冲刺"},{"w":"comfort","zh":"n./v. 安慰；舒适","col":"comfort sb","lv":"冲刺"},{"w":"comment","zh":"n./v. 评论","col":"make a comment","lv":"冲刺"},{"w":"commitment","zh":"n. 承诺；投入","col":"make a commitment","lv":"冲刺"},{"w":"committee","zh":"n. 委员会","col":"organizing committee","lv":"冲刺"},{"w":"companion","zh":"n. 同伴","col":"travel companion","lv":"冲刺"},{"w":"compensate","zh":"v. 补偿","col":"compensate for loss","lv":"冲刺"},{"w":"competent","zh":"adj. 有能力的","col":"competent teacher","lv":"冲刺"},{"w":"complex","zh":"adj. 复杂的","col":"complex problem","lv":"冲刺"},{"w":"compose","zh":"v. 组成；创作","col":"be composed of","lv":"冲刺"},{"w":"comprehend","zh":"v. 理解","col":"comprehend the text","lv":"冲刺"},{"w":"comprehensive","zh":"adj. 全面的","col":"comprehensive understanding","lv":"冲刺"},{"w":"compromise","zh":"n./v. 妥协","col":"reach a compromise","lv":"冲刺"},{"w":"concentrate","zh":"v. 专注","col":"concentrate on study","lv":"冲刺"},{"w":"concept","zh":"n. 概念","col":"basic concept","lv":"冲刺"},{"w":"conclude","zh":"v. 得出结论","col":"conclude that","lv":"冲刺"},{"w":"conclusion","zh":"n. 结论","col":"draw a conclusion","lv":"冲刺"},{"w":"concrete","zh":"adj./n. 具体的；混凝土","col":"concrete example","lv":"冲刺"},{"w":"conduct","zh":"v./n. 进行；行为","col":"conduct research","lv":"冲刺"},{"w":"conference","zh":"n. 会议","col":"attend a conference","lv":"冲刺"},{"w":"confess","zh":"v. 承认；坦白","col":"confess the truth","lv":"冲刺"},{"w":"confidence","zh":"n. 信心","col":"have confidence in","lv":"冲刺"},{"w":"confirm","zh":"v. 确认","col":"confirm the booking","lv":"冲刺"},{"w":"conflict","zh":"n./v. 冲突","col":"conflict with sb","lv":"冲刺"},{"w":"congratulate","zh":"v. 祝贺","col":"congratulate sb on sth","lv":"冲刺"},{"w":"conscious","zh":"adj. 有意识的","col":"be conscious of","lv":"冲刺"},{"w":"consequence","zh":"n. 后果","col":"serious consequence","lv":"冲刺"},{"w":"conserve","zh":"v. 保护；节约","col":"conserve energy","lv":"冲刺"},{"w":"considerable","zh":"adj. 相当大的","col":"considerable progress","lv":"冲刺"},{"w":"constant","zh":"adj. 持续的","col":"constant effort","lv":"冲刺"},{"w":"consult","zh":"v. 咨询","col":"consult a doctor","lv":"冲刺"},{"w":"consume","zh":"v. 消费；消耗","col":"consume resources","lv":"冲刺"},{"w":"contemporary","zh":"adj. 当代的","col":"contemporary art","lv":"冲刺"},{"w":"content","zh":"adj./n. 满意的；内容","col":"be content with","lv":"冲刺"},{"w":"contest","zh":"n. 竞赛","col":"writing contest","lv":"冲刺"},{"w":"context","zh":"n. 背景；语境","col":"in context","lv":"冲刺"},{"w":"continent","zh":"n. 大陆","col":"African continent","lv":"冲刺"},{"w":"contract","zh":"n. 合同","col":"sign a contract","lv":"冲刺"},{"w":"contradict","zh":"v. 与……矛盾","col":"contradict oneself","lv":"冲刺"},{"w":"contrary","zh":"adj./n. 相反的","col":"on the contrary","lv":"冲刺"},{"w":"contrast","zh":"n./v. 对比","col":"in contrast to","lv":"冲刺"},{"w":"contribute","zh":"v. 贡献；促成","col":"contribute to success","lv":"冲刺"},{"w":"contribution","zh":"n. 贡献","col":"make a contribution","lv":"冲刺"},{"w":"convenience","zh":"n. 方便","col":"for convenience","lv":"冲刺"},{"w":"convention","zh":"n. 习俗；大会","col":"social convention","lv":"冲刺"},{"w":"convince","zh":"v. 使信服","col":"convince sb of sth","lv":"冲刺"},{"w":"cooperate","zh":"v. 合作","col":"cooperate with sb","lv":"冲刺"},{"w":"cooperation","zh":"n. 合作","col":"close cooperation","lv":"冲刺"},{"w":"core","zh":"n./adj. 核心","col":"core value","lv":"冲刺"},{"w":"correspond","zh":"v. 相符；通信","col":"correspond with sb","lv":"冲刺"},{"w":"crash","zh":"v./n. 碰撞；崩溃","col":"car crash","lv":"冲刺"},{"w":"creative","zh":"adj. 有创造力的","col":"creative thinking","lv":"冲刺"},{"w":"credit","zh":"n./v. 信用；学分","col":"credit card","lv":"冲刺"},{"w":"crisis","zh":"n. 危机","col":"face a crisis","lv":"冲刺"},{"w":"criterion","zh":"n. 标准","col":"main criterion","lv":"冲刺"},{"w":"criticize","zh":"v. 批评","col":"criticize sb for sth","lv":"冲刺"},{"w":"crucial","zh":"adj. 至关重要的","col":"crucial role","lv":"冲刺"},{"w":"cultivate","zh":"v. 培养","col":"cultivate habits","lv":"冲刺"},{"w":"curiosity","zh":"n. 好奇心","col":"arouse curiosity","lv":"冲刺"},{"w":"curriculum","zh":"n. 课程","col":"school curriculum","lv":"冲刺"},{"w":"cycle","zh":"n./v. 循环；骑车","col":"life cycle","lv":"冲刺"},{"w":"deadline","zh":"n. 截止日期","col":"meet the deadline","lv":"冲刺"},{"w":"decent","zh":"adj. 体面的；尚好的","col":"decent salary","lv":"冲刺"},{"w":"declare","zh":"v. 宣布","col":"declare independence","lv":"冲刺"},{"w":"decline","zh":"v./n. 下降；拒绝","col":"decline an invitation","lv":"冲刺"},{"w":"decorate","zh":"v. 装饰","col":"decorate the room","lv":"冲刺"},{"w":"dedicate","zh":"v. 致力于","col":"be dedicated to","lv":"冲刺"},{"w":"defeat","zh":"v./n. 击败","col":"defeat the enemy","lv":"冲刺"},{"w":"defend","zh":"v. 防御；辩护","col":"defend oneself","lv":"冲刺"},{"w":"definite","zh":"adj. 明确的","col":"definite answer","lv":"冲刺"},{"w":"definitely","zh":"adv. 肯定地","col":"definitely true","lv":"冲刺"},{"w":"delicate","zh":"adj. 精致的；微妙的","col":"delicate balance","lv":"冲刺"},{"w":"delight","zh":"n./v. 高兴","col":"to one's delight","lv":"冲刺"},{"w":"delighted","zh":"adj. 高兴的","col":"be delighted to hear","lv":"冲刺"},{"w":"demonstrate","zh":"v. 展示；证明","col":"demonstrate ability","lv":"冲刺"},{"w":"dense","zh":"adj. 密集的","col":"dense forest","lv":"冲刺"},{"w":"departure","zh":"n. 离开","col":"departure time","lv":"冲刺"},{"w":"deposit","zh":"n./v. 存款；押金","col":"make a deposit","lv":"冲刺"},{"w":"depression","zh":"n. 抑郁；萧条","col":"suffer from depression","lv":"冲刺"},{"w":"derive","zh":"v. 源于","col":"derive from","lv":"冲刺"},{"w":"descendant","zh":"n. 后代","col":"direct descendant","lv":"冲刺"},{"w":"deserve","zh":"v. 值得","col":"deserve praise","lv":"冲刺"},{"w":"desperate","zh":"adj. 绝望的；渴望的","col":"desperate for help","lv":"冲刺"},{"w":"destination","zh":"n. 目的地","col":"tourist destination","lv":"冲刺"},{"w":"detect","zh":"v. 发现；察觉","col":"detect a change","lv":"冲刺"},{"w":"determination","zh":"n. 决心","col":"strong determination","lv":"冲刺"},{"w":"determine","zh":"v. 决定；确定","col":"determine to succeed","lv":"冲刺"},{"w":"device","zh":"n. 设备","col":"electronic device","lv":"冲刺"},{"w":"devote","zh":"v. 奉献；致力于","col":"devote oneself to","lv":"冲刺"},{"w":"dimension","zh":"n. 维度；方面","col":"new dimension","lv":"冲刺"},{"w":"diminish","zh":"v. 减少","col":"diminish in size","lv":"冲刺"},{"w":"disaster","zh":"n. 灾难","col":"natural disaster","lv":"冲刺"},{"w":"discipline","zh":"n. 纪律；学科","col":"self-discipline","lv":"冲刺"},{"w":"discount","zh":"n. 折扣","col":"offer a discount","lv":"冲刺"},{"w":"discourage","zh":"v. 使泄气","col":"discourage sb from doing","lv":"冲刺"},{"w":"discovery","zh":"n. 发现","col":"scientific discovery","lv":"冲刺"},{"w":"discrimination","zh":"n. 歧视","col":"racial discrimination","lv":"冲刺"},{"w":"dismiss","zh":"v. 解雇；不予考虑","col":"dismiss the idea","lv":"冲刺"},{"w":"display","zh":"v./n. 展示","col":"display works","lv":"冲刺"},{"w":"distinction","zh":"n. 区别","col":"make a distinction","lv":"冲刺"},{"w":"distinguish","zh":"v. 区分","col":"distinguish A from B","lv":"冲刺"},{"w":"distribute","zh":"v. 分发；分布","col":"distribute food","lv":"冲刺"},{"w":"district","zh":"n. 地区","col":"business district","lv":"冲刺"},{"w":"diverse","zh":"adj. 多样的","col":"diverse cultures","lv":"冲刺"},{"w":"diversity","zh":"n. 多样性","col":"cultural diversity","lv":"冲刺"},{"w":"document","zh":"n. 文件","col":"official document","lv":"冲刺"},{"w":"domestic","zh":"adj. 国内的；家庭的","col":"domestic market","lv":"冲刺"},{"w":"dominant","zh":"adj. 主导的","col":"dominant role","lv":"冲刺"},{"w":"donate","zh":"v. 捐赠","col":"donate money to charity","lv":"冲刺"},{"w":"donation","zh":"n. 捐赠","col":"make a donation","lv":"冲刺"},{"w":"dramatic","zh":"adj. 戏剧性的；巨大的","col":"dramatic change","lv":"冲刺"},{"w":"dreadful","zh":"adj. 可怕的","col":"dreadful weather","lv":"冲刺"},{"w":"dynamic","zh":"adj. 有活力的；动态的","col":"dynamic city","lv":"冲刺"},{"w":"eager","zh":"adj. 渴望的","col":"be eager to learn","lv":"冲刺"},{"w":"earnest","zh":"adj. 认真的；真诚的","col":"earnest effort","lv":"冲刺"},{"w":"ease","zh":"n./v. 容易；缓解","col":"with ease","lv":"冲刺"},{"w":"economic","zh":"adj. 经济的","col":"economic growth","lv":"冲刺"},{"w":"economy","zh":"n. 经济","col":"market economy","lv":"冲刺"},{"w":"edition","zh":"n. 版本","col":"latest edition","lv":"冲刺"},{"w":"efficient","zh":"adj. 高效的","col":"efficient method","lv":"冲刺"},{"w":"elaborate","zh":"adj./v. 精心制作的；详细说明","col":"elaborate plan","lv":"冲刺"},{"w":"elegant","zh":"adj. 优雅的","col":"elegant dress","lv":"冲刺"},{"w":"element","zh":"n. 元素；要素","col":"key element","lv":"冲刺"},{"w":"eliminate","zh":"v. 消除","col":"eliminate poverty","lv":"冲刺"},{"w":"embarrass","zh":"v. 使尴尬","col":"embarrass oneself","lv":"冲刺"},{"w":"embrace","zh":"v. 拥抱；欣然接受","col":"embrace change","lv":"冲刺"}];
+var LS={get:function(k,d){try{var v=localStorage.getItem('ew_'+k);return v?JSON.parse(v):d}catch(e){return d}},set:function(k,v){try{localStorage.setItem('ew_'+k,JSON.stringify(v))}catch(e){}}};
+function esc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
+function $(id){return document.getElementById(id)}
+
+/* ---------- 导航 ---------- */
+var pages=['home','sent','ai','topic','tools'];
+function go(p){pages.forEach(function(x){$('pg-'+x).className='page'+(x===p?' on':'')});
+  var as=$('nav').getElementsByTagName('a');for(var i=0;i<as.length;i++){as[i].className=as[i].getAttribute('data-p')===p?'on':''}
+  window.scrollTo(0,0)}
+(function(){var as=$('nav').getElementsByTagName('a');for(var i=0;i<as.length;i++){(function(a){a.onclick=function(e){e.preventDefault();go(a.getAttribute('data-p'))}})(as[i])}})();
+
+/* ---------- 首页 ---------- */
+var MODS=[['✎','#c0392b','句型库','读后续写好句分类背','sent'],['✦','#1d2a3a','AI 批改','按高考档次打分改错','ai'],['▤','#a05a2c','专题精讲','续写/应用文/填空/阅读','topic'],['⚒','#5a7a5e','工具箱','词典·短语·AI助手','tools']];
+$('mods').innerHTML=MODS.map(function(m){return '<div class="cell"><div class="mod" onclick="go(\''+m[4]+'\')"><span class="ic" style="background:'+m[1]+'">'+m[0]+'</span><h3>'+m[2]+'</h3><p>'+m[3]+'</p></div></div>'}).join('');
+var TASKS=['背 10 个句型库好句','默写 20 个单词','精读 1 篇阅读并标生词','写 1 段读后续写并 AI 批改','复习错题本'];
+function today(){var d=new Date();return d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate()}
+function renderChecks(){var st=LS.get('check_'+today(),[]);
+  $('checks').innerHTML=TASKS.map(function(t,i){return '<label class="check"><input type="checkbox" '+(st[i]?'checked':'')+' onchange="toggleCheck('+i+',this.checked)">'+esc(t)+'</label>'}).join('');
+  var days=LS.get('check_days',[]);$('streak').textContent='已打卡 '+days.length+' 天'}
+function toggleCheck(i,v){var st=LS.get('check_'+today(),[]);st[i]=v;LS.set('check_'+today(),st);
+  var days=LS.get('check_days',[]);if(st.some(Boolean)&&days.indexOf(today())<0){days.push(today());LS.set('check_days',days)}renderChecks()}
+function renderFav(){var fav=LS.get('fav',[]);
+  $('favcount').textContent=fav.length?('共 '+fav.length+' 句'):'';
+  $('favlist').innerHTML=fav.length?fav.map(function(f){return '<p class="en">'+esc(f.en)+'</p><p class="zh">'+esc(f.zh)+'</p>'}).join('<hr style="border:none;border-top:1px dashed #e3d9c4;margin:8px 0">'):'<p class="small">在句型库点星标收藏，这里集中复习。</p>'}
+
+/* ---------- 句型库 ---------- */
+var CATS=['全部','叙事','心理','动作','对话','开头','结尾'],curCat='全部';
+$('sent-chips').innerHTML=CATS.map(function(c){return '<span class="chip'+(c===curCat?' on':'')+'" onclick="setCat(\''+c+'\')">'+c+'</span>'}).join('');
+function setCat(c){curCat=c;var cs=$('sent-chips').children;for(var i=0;i<cs.length;i++)cs[i].className='chip'+(CATS[i]===c?' on':'');renderSent()}
+function isFav(en){return LS.get('fav',[]).some(function(f){return f.en===en})}
+function toggleFav(en,zh,el){var fav=LS.get('fav',[]);var i=-1;fav.forEach(function(f,j){if(f.en===en)i=j});
+  if(i>=0)fav.splice(i,1);else fav.push({en:en,zh:zh});LS.set('fav',fav);el.className='star'+(i<0?' on':'');renderFav()}
+function renderSent(){var q=($('sent-q').value||'').toLowerCase();
+  var list=(window.DATA_SENTENCES||[]).filter(function(s){return (curCat==='全部'||s.cat===curCat)&&(!q||s.en.toLowerCase().indexOf(q)>=0||s.zh.indexOf(q)>=0)});
+  $('sent-list').innerHTML='<p class="small" style="margin-bottom:8px">共 '+list.length+' 句</p>'+list.slice(0,60).map(function(s){
+    return '<div class="card"><span class="star'+(isFav(s.en)?' on':'')+'" onclick="toggleFav(this.getAttribute(\'data-en\'),this.getAttribute(\'data-zh\'),this)" data-en="'+esc(s.en)+'" data-zh="'+esc(s.zh)+'">★</span><span class="tag">'+esc(s.cat)+'</span><p class="en" style="margin-top:6px">'+esc(s.en)+'</p><p class="zh">'+esc(s.zh)+'</p><p class="use">用法：'+esc(s.use)+'</p></div>'}).join('')+(list.length>60?'<p class="small">只显示前 60 句，用搜索缩小范围。</p>':'')}
+
+/* ---------- 专题 ---------- */
+var TOPICS=[
+['读后续写方法（25分）','评分五档：21-25 与原文融洽、情节完整、语言丰富准确；16-20 较融洽、语言较准确；11-15 部分融洽、错误较多。少于120词扣分，只写一段不超过10分。\n\n动笔三步：①圈人物、冲突、情感、伏笔；②两段分工——第一段承接困境并推进，第二段转折解决并回扣主题；③结尾用具体细节收束，不喊口号。\n\n提分要点：人称时态与原文一致（多为一般过去时）；动作链+感官细节写情感，少直白说 sad/happy；对话适量；每段至多两个高级结构，准确优先于炫技；回扣原文关键物件或原句。'],
+['应用文模板（15分）','六档：13-15 覆盖全部要点、结构紧凑、衔接自然；10-12 覆盖主要内容、基本准确；9 分及格线。约80词。\n\n书信骨架：称呼→表明目的（I am writing to…）→主体分点（Firstly / Besides / What is more）→结尾期待回复（Looking forward to your reply.）→落款。\n\n通知骨架：标题 Notice→时间地点事项→活动内容→报名方式→落款日期。\n\n避坑：要点逐条打勾不漏；格式（称呼、落款）别丢分；高级词只用有把握的。'],
+['语法填空技巧','先通读抓大意，再逐空判断考点类型：\n· 有提示词：动词看时态语态非谓语，形容词副词看比较级和词性转换，名词看单复数。\n· 无提示词：冠词、介词、连词、代词、关系词。\n\n口诀：句中缺谓语填时态，不缺谓语找非谓语；名词前缺限定想冠词；两句之间缺连接想连词/关系词；固定搭配优先。\n\n做完把答案代回通读一遍，查主谓一致和时态呼应。'],
+['阅读理解技巧','顺序：先看题干划关键词→回原文定位→比对选项。\n\n细节题：答案多为原文同义替换，警惕偷换主体/范围/因果。\n主旨题：看首尾段和每段首句，选覆盖面最全的。\n推断题：只推一步，原文没暗示的不选。\n词义题：看上下文同义/反义/举例线索。\n\n节奏：每篇控制在7-8分钟，难题先标记跳过，最后回头。'],
+['写作语言升级','准确优先，再谈高级。每段挑1-2处升级即可：\n· 精确动词：walk→stumble/rush，say→whisper/exclaim\n· 非谓语：Hearing the news, she burst into tears.\n· with 结构：with her heart pounding\n· 倒装：Never had he felt so helpless.\n· 强调句：It was his kindness that changed everything.\n· 无灵主语：A wave of relief swept over her.\n\n避坑：生僻词没把握不用；一个句子别堆三个从句。']];
+$('topics').innerHTML=TOPICS.map(function(t){return '<details><summary>'+esc(t[0])+'</summary><div class="body">'+esc(t[1])+'</div></details>'}).join('');
+function renderDictation(){var w=(window.DATA_WORDS||[]).slice();var pick=[];
+  for(var i=0;i<8&&w.length;i++)pick.push(w.splice(Math.floor(Math.random()*w.length),1)[0]);
+  $('dictation').innerHTML=pick.map(function(x,i){return '<div class="check" style="justify-content:space-between"><span>'+esc(x.zh)+'</span><span><button class="chip" onclick="this.nextSibling.style.display=\'inline\';this.style.display=\'none\'">显示</button><b style="display:none">'+esc(x.w)+'</b></span></div>'}).join('')}
+
+/* ---------- 词典 / 短语 ---------- */
+function lvCls(lv){return lv==='冲刺'?'lv3':(lv==='进阶'?'lv2':'lv1')}
+function renderWords(){var q=($('word-q').value||'').toLowerCase().trim();
+  var list=(window.DATA_WORDS||[]).filter(function(x){return !q||x.w.toLowerCase().indexOf(q)>=0||x.zh.indexOf(q)>=0});
+  $('word-list').innerHTML='<p class="small">本地词典 '+(window.DATA_WORDS||[]).length+' 词'+(q?('，匹配 '+list.length):'')+'</p>'+list.slice(0,30).map(function(x){
+    return '<div class="dict-row" style="padding:7px 0;border-bottom:1px dashed #e3d9c4"><div><b>'+esc(x.w)+'</b> <span class="zh">'+esc(x.zh)+'</span><div class="small">'+esc(x.col)+'</div></div><span class="lv '+lvCls(x.lv)+'">'+esc(x.lv)+'</span></div>'}).join('')}
+function renderPhrases(){var q=($('phrase-q').value||'').toLowerCase().trim();
+  var list=(window.DATA_PHRASES||[]).filter(function(x){return !q||x.en.toLowerCase().indexOf(q)>=0||x.zh.indexOf(q)>=0});
+  $('phrase-list').innerHTML='<p class="small">共 '+list.length+' 个</p>'+list.slice(0,30).map(function(x){
+    return '<div style="padding:7px 0;border-bottom:1px dashed #e3d9c4"><b>'+esc(x.en)+'</b> <span class="zh">'+esc(x.zh)+'</span><div class="small">'+esc(x.ex)+'</div></div>'}).join('')}
+
+/* ---------- 错题本 / 草稿 / 历史 ---------- */
+function renderWrong(){var w=LS.get('wrong',[]);
+  $('wrong-list').innerHTML=w.length?w.map(function(x,i){return '<div style="padding:8px 0;border-bottom:1px dashed #e3d9c4;white-space:pre-wrap">'+esc(x)+' <a href="#" onclick="delWrong('+i+');return false" style="color:#c0392b">删除</a></div>'}).join(''):'<p class="small">暂无错题</p>'}
+function addWrong(){var v=$('wrong-q').value.trim();if(!v)return;var w=LS.get('wrong',[]);w.unshift(v);LS.set('wrong',w);$('wrong-q').value='';renderWrong()}
+function delWrong(i){var w=LS.get('wrong',[]);w.splice(i,1);LS.set('wrong',w);renderWrong()}
+function saveDraft(){LS.set('draft',{t:$('essay-text').value,topic:$('essay-topic').value,type:$('essay-type').value});alert('草稿已保存到本机')}
+function renderHist(){var h=LS.get('grades',[]);
+  $('grade-hist').innerHTML=h.length?h.slice(0,10).map(function(x){return '<details><summary>'+esc(x.date)+' · '+esc(x.type)+'</summary><div class="body">'+esc(x.out)+'</div></details>'}).join(''):'<p class="small">暂无记录</p>'}
+
+/* ---------- 豆包 AI（火山方舟） ---------- */
+var API='https://ark.cn-beijing.volces.com/api/v3/chat/completions';
+function settings(){return LS.get('settings',{key:'',ep:''})}
+function saveSettings(){LS.set('settings',{key:$('set-key').value.trim(),ep:$('set-ep').value.trim()});
+  $('set-out').innerHTML='<div class="result">已保存到本机浏览器。点「测试连接」验证。</div>';renderGuide()}
+function renderGuide(){var s=settings();
+  $('ai-guide').innerHTML=(s.key&&s.ep)?'':'<div class="guide"><b>还没配置豆包 AI。</b>去火山引擎完成实名 → 方舟开通豆包模型 → 创建 API Key 和接入点 ID → 到「工具箱」底部设置里填好，AI 批改就能用了。本地句型/词典/专题不受影响。</div>'}
+function aiCall(messages,outId,btn){
+  var s=settings();
+  if(!s.key||!s.ep){$(outId).innerHTML='<div class="err">还没填 API Key / 接入点 ID。去「工具箱」底部「豆包 AI 设置」填写。</div>';return Promise.reject('no-key')}
+  var attempt=0;
+  function once(){
+    attempt++;
+    $(outId).innerHTML='<div class="result"><span class="spin"></span>豆包思考中…（第 '+attempt+' 次尝试，请稍等）</div>';
+    if(btn)btn.disabled=true;
+    var ctrl=('AbortController' in window)?new AbortController():null;
+    var timer=ctrl?setTimeout(function(){ctrl.abort()},90000):null;
+    return fetch(API,{method:'POST',signal:ctrl?ctrl.signal:undefined,
+      headers:{'Content-Type':'application/json','Authorization':'Bearer '+s.key},
+      body:JSON.stringify({model:s.ep,messages:messages,temperature:0.4})})
+    .then(function(r){if(timer)clearTimeout(timer);return r.text().then(function(t){var j;try{j=JSON.parse(t)}catch(e){j=null}
+      if(!r.ok){var m=(j&&j.error&&(j.error.message||j.error.code))||('HTTP '+r.status);throw new Error(m)}
+      var c=j&&j.choices&&j.choices[0]&&j.choices[0].message&&j.choices[0].message.content;
+      if(!c)throw new Error('接口返回为空');return c})})
+    .catch(function(e){if(timer)clearTimeout(timer);
+      var msg=String(e&&e.message||e);
+      if(attempt<3&&/abort|network|fetch|timeout|Failed/i.test(msg))return once();
+      throw e})
+    .then(function(c){if(btn)btn.disabled=false;return c},function(e){if(btn)btn.disabled=false;throw e});
+  }
+  return once().catch(function(e){
+    var msg=String(e&&e.message||e),hint='';
+    if(/401|unauthor|invalid.*key|authentication/i.test(msg))hint='多半是 API Key 填错或已失效，检查后重填。';
+    else if(/404|not found|model|endpoint/i.test(msg))hint='多半是接入点 ID 填错，或该模型还没开通。';
+    else if(/abort|network|fetch|Failed/i.test(msg))hint='网络中断或浏览器拦截了跨域请求。换个网络重试；若一直失败，截图发给六花排查。';
+    else if(/429|quota|limit/i.test(msg))hint='额度或频率超限，去火山控制台看免费额度/余额。';
+    $(outId).innerHTML='<div class="err">AI 调用失败：'+esc(msg)+'<br>'+esc(hint)+'</div>';
+    throw e});
+}
+function showOut(id,text){$(id).innerHTML='<div class="result">'+esc(text)+'</div>'}
+
+function grade(){var text=$('essay-text').value.trim(),topic=$('essay-topic').value.trim(),type=$('essay-type').value;
+  if(!text){$('grade-out').innerHTML='<div class="err">先粘贴作文，或拍照识别后再批改。</div>';return}
+  var rule=type==='cont'
+    ?'按高考英语读后续写25分五档评分（21-25/16-20/11-15/6-10/1-5），考虑与原文融洽度、情节完整性、语言准确与丰富度、衔接连贯；少于120词或只写一段要指出扣分。'
+    :'按高考英语应用文15分六档评分（13-15/10-12/7-9/4-6/1-3/0），考虑要点覆盖、格式、语言准确、衔接。';
+  var prompt='你是中国高考英语阅卷老师。'+rule+'\n请输出：1)分数与档次及理由；2)逐句改错（原句→改后→错因）；3)三个最该补的短板；4)升格范文（保留学生思路，语言升一档）。中文讲解，英文例句。'+(topic?'\n题目/原文要点：\n'+topic:'')+'\n学生作文：\n'+text;
+  aiCall([{role:'user',content:prompt}],'grade-out',$('grade-btn')).then(function(c){
+    showOut('grade-out',c);
+    var h=LS.get('grades',[]);h.unshift({date:new Date().toLocaleString(),type:type==='cont'?'读后续写':'应用文',out:c});LS.set('grades',h.slice(0,30));renderHist();
+  }).catch(function(){})}
+
+var photoData='';
+function onPhoto(input){var f=input.files&&input.files[0];if(!f)return;
+  var reader=new FileReader();
+  reader.onload=function(){photoData=reader.result;
+    $('photo-box').innerHTML='<img class="prev" src="'+photoData+'"><button class="btn blue" onclick="ocrPhoto()">识别图片文字</button><div id="ocr-out"></div>'};
+  reader.readAsDataURL(f)}
+function ocrPhoto(){if(!photoData)return;
+  var msgs=[{role:'user',content:[{type:'text',text:'把图片里的英文作文逐字转成文本，保留原有错误和分段，不要纠正、不要解释，只输出文本本身。'},{type:'image_url',image_url:{url:photoData}}]}];
+  aiCall(msgs,'ocr-out',null).then(function(c){
+    $('essay-text').value=c;
+    $('ocr-out').innerHTML='<div class="result">识别完成，已填入上方作文框。请先检查修改、确认无误，再点「AI 批改」。</div>';
+    window.scrollTo(0,0);
+  }).catch(function(){
+    $('ocr-out').innerHTML='<div class="err">识别失败：你开通的豆包模型可能不支持看图。请改开通支持视觉/多模态的豆包模型，或把作文粘贴到文本框再批改。</div>'})}
+
+function aiDict(){var q=$('word-q').value.trim();if(!q){$('dict-out').innerHTML='<div class="err">先在词典框输入单词。</div>';return}
+  aiCall([{role:'user',content:'高考英语词典深查单词 "'+q+'"：音标、词性释义、核心搭配、派生词、易混词辨析、一个高考风格例句、作文可用替换表达。中文讲解，简洁分条。'}],'dict-out',null)
+  .then(function(c){showOut('dict-out',c)}).catch(function(){})}
+function aiAsk(){var q=$('ask-q').value.trim();if(!q)return;
+  aiCall([{role:'user',content:'你是高考英语老师，学生英语约110分。用中文简洁答疑，配英文例句：'+q}],'ask-out',null)
+  .then(function(c){showOut('ask-out',c)}).catch(function(){})}
+function aiGen(){var q=$('gen-q').value.trim();if(!q)return;
+  aiCall([{role:'user',content:'按高考读后续写高分标准生成语料（英文段落+中文对照+可套用结构标注）：'+q}],'gen-out',null)
+  .then(function(c){showOut('gen-out',c)}).catch(function(){})}
+function testAI(){aiCall([{role:'user',content:'只回复两个字：正常'}],'set-out',null)
+  .then(function(c){showOut('set-out','连接成功，豆包回复：'+c)}).catch(function(){})}
+
+/* ---------- 初始化 ---------- */
+(function(){var s=settings();$('set-key').value=s.key||'';$('set-ep').value=s.ep||'';
+  var d=LS.get('draft',null);if(d){$('essay-text').value=d.t||'';$('essay-topic').value=d.topic||'';$('essay-type').value=d.type||'cont'}
+  renderChecks();renderFav();renderSent();renderWords();renderPhrases();renderWrong();renderHist();renderDictation();renderGuide()})();
+
+</script>
+</body>
+</html>
