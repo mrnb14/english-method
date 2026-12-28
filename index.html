@@ -131,10 +131,72 @@ img.prev{max-width:100%;border-radius:10px;margin:10px 0;border:1px solid #e3d9c
 .gr-score-chip{background:#c0392b;color:#fff;border-radius:14px;padding:2px 11px;font-weight:700;font-size:13px;white-space:nowrap}
 .gr-toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%) translateY(16px);background:#1d2a3a;color:#f7f2e7;border-radius:22px;padding:10px 20px;font-size:13.5px;opacity:0;pointer-events:none;transition:all .25s ease;z-index:60;max-width:88vw;text-align:center}
 .gr-toast.on{opacity:1;transform:translateX(-50%) translateY(0)}
+
+/* 设置页 */
+.top{position:sticky}
+.gear{position:absolute;right:14px;top:12px;width:40px;height:40px;border-radius:50%;border:1px solid #d8cbaa;background:#fdfaf2;color:#1d2a3a;font-size:20px;cursor:pointer;line-height:1}
+.set-row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0;border-bottom:1px dashed #e3d9c4}
+.set-row:last-child{border-bottom:none}
+.set-row .lab{font-size:14.5px;font-weight:600}
+.set-row .desc{font-size:12px;color:#8a7a5c;margin-top:2px;font-weight:400}
+.seg{display:flex;border:1px solid #d8cbaa;border-radius:10px;overflow:hidden;flex:0 0 auto}
+.seg button{border:none;background:#fff;color:#5a6a7a;padding:8px 13px;font-size:13px;cursor:pointer;font-family:inherit}
+.seg button.on{background:#c0392b;color:#fff;font-weight:700}
+.switch{position:relative;flex:0 0 52px;width:52px;height:30px;border-radius:16px;border:1px solid #d8cbaa;background:#efe6d0;cursor:pointer;padding:0}
+.switch i{position:absolute;left:3px;top:3px;width:22px;height:22px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.25);transition:left .2s}
+.switch.on{background:#c0392b;border-color:#c0392b}
+.switch.on i{left:25px}
+input[type=range]{width:150px;accent-color:#c0392b}
+.set-val{font-weight:700;color:#c0392b;min-width:44px;text-align:right}
+.back-btn{background:none;border:none;color:#c0392b;font-size:15px;font-weight:700;cursor:pointer;padding:2px 0 10px;font-family:inherit}
+.danger{background:#fdf0ee!important;color:#922b21!important;border:1px solid #e6b8b0!important}
+body.fs-s{zoom:.92}body.fs-l{zoom:1.1}
+body.no-anim *:not(.spin){transition:none!important;animation:none!important}
+/* 清爽白主题 */
+body.th-white{background:#f4f6f8;color:#16222e}
+body.th-white .top,body.th-white .card,body.th-white .mod,body.th-white .nav,body.th-white details,body.th-white .gr-hero{background:#fff;border-color:#dde4ea}
+body.th-white .hero{background:#16222e}
+body.th-white .chip,body.th-white .btn.ghost,body.th-white .gr-mini{background:#fff;border-color:#cfd9e2;color:#16222e}
+body.th-white input[type=text],body.th-white input[type=password],body.th-white textarea,body.th-white select{border-color:#cfd9e2}
+body.th-white .tag{background:#eef2f6;color:#4a6076}
+body.th-white .small,body.th-white .mod p,body.th-white .top .sub{color:#71808e}
+body.th-white .check,body.th-white .set-row{border-color:#e2e9ef}
+/* 夜间深色主题 */
+body.th-dark{background:#141a21;color:#e6e2d6}
+body.th-dark .top{background:#1b232d;border-bottom-color:#c0392b}
+body.th-dark .top .sub,body.th-dark .small,body.th-dark .mod p,body.th-dark .set-row .desc{color:#9aa7b4}
+body.th-dark .card,body.th-dark .mod,body.th-dark details,body.th-dark .gr-hero{background:#1e2731;border-color:#33404e;color:#e6e2d6}
+body.th-dark .card p,body.th-dark .card .en,body.th-dark details .body,body.th-dark .gr-band-reason{color:#d5dde5}
+body.th-dark .card .zh{color:#aebac6}
+body.th-dark .hero{background:#0e141b}
+body.th-dark .nav{background:#1b232d;border-top-color:#33404e}
+body.th-dark .nav a{color:#9aa7b4}
+body.th-dark .nav a.on{color:#e0654f}
+body.th-dark input[type=text],body.th-dark input[type=password],body.th-dark textarea,body.th-dark select{background:#141a21;border-color:#3c4c5c;color:#e6e2d6}
+body.th-dark .chip,body.th-dark .btn.ghost,body.th-dark .gr-mini,body.th-dark .gear{background:#1e2731;border-color:#3c4c5c;color:#e6e2d6}
+body.th-dark .chip.on{background:#c0392b;color:#fff;border-color:#c0392b}
+body.th-dark .tag{background:#2a3644;color:#d9b36a}
+body.th-dark .result,body.th-dark .passage,body.th-dark .opt,body.th-dark .gr-sent,body.th-dark .stat .in{background:#1e2731;border-color:#33404e;color:#e6e2d6}
+body.th-dark .opt.right{background:#22392a}body.th-dark .opt.wrong{background:#3d2622}
+body.th-dark .guide{background:#2a2417;border-color:#5a4a26;color:#e8dfc8}
+body.th-dark .err{background:#3d2622;border-color:#6e3a32;color:#f0c4bb}
+body.th-dark .check,body.th-dark .set-row,body.th-dark .gr-vrow,body.th-dark .gr-cmp,body.th-dark .gr-hist-row{border-color:#33404e}
+body.th-dark .bar-wrap,body.th-dark .gr-gen-bar{background:#2a3644}
+body.th-dark .seg{border-color:#3c4c5c}body.th-dark .seg button{background:#141a21;color:#9aa7b4}
+body.th-dark .seg button.on{background:#c0392b;color:#fff}
+body.th-dark .switch{background:#2a3644;border-color:#3c4c5c}
+body.th-dark .gr-fixed,body.th-dark .gr-cmp-model{background:#22392a;color:#cfe6d2}
+body.th-dark .gr-orig{color:#f0a294}
+body.th-dark .gr-del{background:#3d2622;color:#f0a294}
+body.th-dark .gr-ins{background:#2c4a33;color:#a8ddb0}
+body.th-dark .gr-hl{background:#2a2417;border-color:#5a4a26}
+body.th-dark .gr-good{background:#22392a;color:#a8ddb0;border-color:#3a5c42}
+body.th-dark .flash{background:#0e141b}
+body.th-dark .danger{background:#3d2622!important;color:#f0c4bb!important;border-color:#6e3a32!important}
 </style>
 </head>
 <body>
-<div class="top"><h1>高中英语方法库</h1><div class="sub">GAOKAO ENGLISH · 110 分冲 120+</div></div>
+<div class="top"><h1>高中英语方法库</h1><button class="gear" onclick="goSettings()" aria-label="设置">⚙</button><div class="sub">GAOKAO ENGLISH · 110 分冲 120+</div></div>
 
 <div class="page on" id="pg-home">
   <div class="hero"><div class="k">GAOKAO ENGLISH</div><h2>每天进步一点点</h2><p id="hero-sub">句型、词典、范文、语法全在本地秒开；批改、深查、出题走豆包 AI。</p><div class="seal">英语<br>手帐</div></div>
@@ -142,7 +204,7 @@ img.prev{max-width:100%;border-radius:10px;margin:10px 0;border:1px solid #e3d9c
   <div id="global-out" style="margin-top:10px"></div>
   <div class="card"><h3>⚔️ 每日一练</h3><p class="small">随机组题：语法例题 + 长难句 + 单词，约5分钟。</p>
     <button class="btn" onclick="startDaily()">开始今日一练</button><div id="daily-out"></div></div>
-  <div class="card"><h3>今日打卡 <span class="small" id="streak"></span></h3><div id="checks"></div></div>
+  <div id="check-tip"></div><div class="card"><h3>今日打卡 <span class="small" id="streak"></span></h3><div id="checks"></div></div>
   <div class="grid" id="mods"></div>
   <div class="card" style="margin-top:10px"><h3>收藏 <span class="small" id="favcount"></span></h3><div id="favlist"><p class="small">在句型库点星标收藏，这里集中复习。</p></div></div>
 </div>
@@ -200,7 +262,7 @@ img.prev{max-width:100%;border-radius:10px;margin:10px 0;border:1px solid #e3d9c
   <div class="card"><h3>🧠 单词背诵计划（艾宾浩斯）</h3>
     <p class="small" id="plan-info"></p>
     <div id="plan-box"></div>
-    <div class="row"><button class="btn ghost" onclick="planNew()">学新词（20个）</button>
+    <div class="row"><button class="btn ghost" id="plan-new-btn" onclick="planNew()">学新词（20个）</button>
     <button class="btn blue" onclick="planReview()">复习到期词</button></div>
   </div>
   <div class="card"><h3>✍️ 默写训练</h3>
@@ -232,15 +294,83 @@ img.prev{max-width:100%;border-radius:10px;margin:10px 0;border:1px solid #e3d9c
     <div id="wrong-ai-out"></div>
     <div id="wrong-list"></div>
   </div>
-  <div class="card" id="settings"><h3>⚙️ 豆包 AI 设置</h3>
-    <div class="guide">1. 打开 <b>volcengine.com</b> 注册并完成个人实名认证<br>2. 进入「火山方舟」→ 模型广场 → 开通豆包模型<br>3. 「API Key 管理」创建密钥；复制模型接入点 ID（ep- 开头）<br>4. 填到下面保存。密钥只存在你手机浏览器本地，不上传任何地方。</div>
+  <div class="card" onclick="goSettings()" style="cursor:pointer"><h3>⚙️ 设置</h3>
+    <p class="small">豆包 AI 密钥、外观主题、学习目标、数据备份都在设置页。点这里进入。</p></div>
+
+<div class="page" id="pg-settings">
+  <button class="back-btn" onclick="backFromSettings()">← 返回</button>
+  <h2 class="pt">设置</h2>
+
+  <div class="card"><h3>🤖 豆包 AI</h3>
+    <div class="guide">1. 打开 <b>volcengine.com</b> 注册并完成个人实名认证<br>2. 进入「火山方舟」→ 模型广场 → 开通豆包模型（拍照识别选支持视觉的）<br>3. 「API Key 管理」创建密钥；复制模型接入点 ID（ep- 开头）<br>4. 填到下面保存。密钥只存在你手机浏览器本地，不上传任何地方。</div>
     <label class="lb">API Key</label>
     <input type="password" id="set-key" placeholder="粘贴方舟 API Key">
     <label class="lb">接入点 ID（ep- 开头）</label>
     <input type="text" id="set-ep" placeholder="ep-xxxxxxxx">
-    <button class="btn" onclick="saveSettings()">保存设置</button>
+    <button class="btn" onclick="saveSettings()">保存密钥</button>
     <button class="btn ghost" onclick="testAI()">测试连接</button>
     <div id="set-out"></div>
+    <div class="set-row"><div><div class="lab">温度</div><div class="desc">越低越稳、越高越发散，批改建议 0.2–0.5</div></div>
+      <input type="range" id="pref-temp" min="0" max="1" step="0.1" oninput="setPref('temp',parseFloat(this.value))"><span class="set-val" id="pref-temp-v"></span></div>
+    <div class="set-row"><div><div class="lab">最大输出长度</div><div class="desc">批改长报告建议 4096 以上</div></div>
+      <input type="range" id="pref-max" min="1024" max="8192" step="1024" oninput="setPref('maxTokens',parseInt(this.value))"><span class="set-val" id="pref-max-v"></span></div>
+    <div class="set-row"><div><div class="lab">关闭深度思考</div><div class="desc">批改不用慢想，建议开启（关思考）</div></div>
+      <button class="switch" id="pref-nothink" onclick="togglePref('noThink')"><i></i></button></div>
+    <div class="set-row"><div><div class="lab">流式输出</div><div class="desc">文字边生成边出现，关掉则等全部完成</div></div>
+      <button class="switch" id="pref-stream" onclick="togglePref('stream')"><i></i></button></div>
+  </div>
+
+  <div class="card"><h3>🎨 外观</h3>
+    <div class="set-row"><div><div class="lab">主题</div><div class="desc">全站生效，含批改报告</div></div>
+      <div class="seg" id="seg-theme">
+        <button data-v="paper" onclick="setPref('theme','paper')">暖纸面</button><button data-v="white" onclick="setPref('theme','white')">清爽白</button><button data-v="dark" onclick="setPref('theme','dark')">夜间</button>
+      </div></div>
+    <div class="set-row"><div><div class="lab">字号</div><div class="desc">全站缩放</div></div>
+      <div class="seg" id="seg-fs">
+        <button data-v="s" onclick="setPref('fontsize','s')">小</button><button data-v="m" onclick="setPref('fontsize','m')">中</button><button data-v="l" onclick="setPref('fontsize','l')">大</button>
+      </div></div>
+    <div class="set-row"><div><div class="lab">动画效果</div><div class="desc">分数环、进度条等过渡动画</div></div>
+      <button class="switch" id="pref-anim" onclick="togglePref('anim')"><i></i></button></div>
+  </div>
+
+  <div class="card"><h3>📚 学习</h3>
+    <div class="set-row"><div><div class="lab">每日背词目标</div><div class="desc">背诵计划每次学新词的个数</div></div>
+      <input type="range" id="pref-wordgoal" min="5" max="50" step="5" oninput="setPref('wordGoal',parseInt(this.value))"><span class="set-val" id="pref-wordgoal-v"></span></div>
+    <div class="set-row"><div><div class="lab">每日一练题量</div><div class="desc">语法+长难句+单词混合组题</div></div>
+      <input type="range" id="pref-dailycount" min="4" max="15" step="1" oninput="setPref('dailyCount',parseInt(this.value))"><span class="set-val" id="pref-dailycount-v"></span></div>
+    <div class="set-row"><div><div class="lab">默写默认模式</div><div class="desc">打开工具箱时默认选中的模式</div></div>
+      <div class="seg" id="seg-dict">
+        <button data-v="中译英" onclick="setPref('dictMode','中译英')">中译英</button><button data-v="听写" onclick="setPref('dictMode','听写')">听写</button><button data-v="挖空" onclick="setPref('dictMode','挖空')">挖空</button>
+      </div></div>
+    <div class="set-row"><div><div class="lab">打卡提醒文案</div><div class="desc">首页顶部显示今日提醒</div></div>
+      <button class="switch" id="pref-checktip" onclick="togglePref('checkTip')"><i></i></button></div>
+  </div>
+
+  <div class="card"><h3>💾 数据</h3>
+    <p class="small" id="data-size"></p>
+    <button class="btn blue" onclick="exportData()">导出全部学习数据（JSON）</button>
+    <button class="btn ghost" onclick="document.getElementById('import-file').click()">导入恢复</button>
+    <input type="file" id="import-file" accept=".json,application/json" style="display:none" onchange="importData(this)">
+    <button class="btn ghost danger" onclick="clearData(false)">清空学习记录（保留 AI 密钥）</button>
+    <button class="btn ghost danger" onclick="clearData(true)">清空全部（含 AI 密钥）</button>
+    <div id="data-out"></div>
+  </div>
+
+  <div class="card"><h3>ℹ️ 关于</h3>
+    <p class="small" id="about-info"></p>
+    <button class="btn ghost" onclick="checkUpdate()">检查更新（刷新到最新版）</button>
+    <details style="margin-top:10px"><summary>使用说明</summary><div class="body">· 首页：全局搜索、每日一练、今日打卡、收藏复习。
+· 句型库：300 句读后续写句型，点星标收藏。
+· AI 批改：粘贴或拍照识别作文（识别后先确认文本再批改），报告含分数环、逐句改错、词汇升级、升格范文，可导出长图。
+· 专题：方法、范文库、语法体系、长难句、精讲仿真、听力、素材库。
+· 工具箱：词典、艾宾浩斯背词、默写、短语库、学习数据、AI 助手、错题本。
+· 所有记录只存在本机浏览器；换手机前先在设置里导出数据。</div></details>
+    <details><summary>豆包开通步骤</summary><div class="body">1. 打开 volcengine.com，用手机号注册并完成个人实名认证。
+2. 进入「火山方舟」控制台 → 模型广场 → 开通豆包模型（拍照识别要选支持视觉/多模态的型号）。
+3. 在「在线推理 / 推理接入点」创建接入点，复制 ep- 开头的接入点 ID。
+4. 在「API Key 管理」创建密钥并保存（只显示一次）。
+5. 回到本页上方填入密钥和接入点 ID，保存后点「测试连接」。
+提醒：API 按量计费，免费额度用完会扣余额，建议在控制台设置用量上限。</div></details>
   </div>
 </div>
 
@@ -7122,7 +7252,7 @@ function renderChecks(){var st=LS.get('check_'+today(),[]);
   $('checks').innerHTML=TASKS.map(function(t,i){return '<label class="check"><input type="checkbox" '+(st[i]?'checked':'')+' onchange="toggleCheck('+i+',this.checked)">'+esc(t)+'</label>'}).join('');
   var days=LS.get('check_days',[]);$('streak').textContent='已打卡 '+days.length+' 天'}
 function toggleCheck(i,v){var st=LS.get('check_'+today(),[]);st[i]=v;LS.set('check_'+today(),st);
-  var days=LS.get('check_days',[]);if(st.some(Boolean)&&days.indexOf(today())<0){days.push(today());LS.set('check_days',days)}renderChecks()}
+  var days=LS.get('check_days',[]);if(st.some(Boolean)&&days.indexOf(today())<0){days.push(today());LS.set('check_days',days)}renderChecks();if(window.renderCheckTip)renderCheckTip()}
 function renderFav(){var fav=LS.get('fav',[]),wf=LS.get('wordfav',[]);
   $('favcount').textContent=(fav.length||wf.length)?('句型 '+fav.length+' · 单词 '+wf.length):'';
   var h=fav.map(function(f){return '<p class="en">'+esc(f.en)+'</p><p class="zh">'+esc(f.zh)+'</p>'}).join('<hr style="border:none;border-top:1px dashed #e3d9c4;margin:8px 0">');
@@ -7144,12 +7274,12 @@ var debGlobal=debounce(globalSearch,300);
 
 /* ---------- 每日一练 ---------- */
 var dailyQs=[],dailyDone=0,dailyRight=0;
-function startDaily(){dailyQs=[];dailyDone=0;dailyRight=0;
-  var g=shuffle(window.DATA_GRAMMAR||[]).slice(0,3);
+function startDaily(){dailyQs=[];dailyDone=0;dailyRight=0;var dc=prefs().dailyCount,gN=Math.max(1,Math.round(dc*0.4)),wN=Math.max(1,dc-gN-1);
+  var g=shuffle(window.DATA_GRAMMAR||[]).slice(0,gN);
   g.forEach(function(lec){var ex=shuffle(lec.examples||[])[0];if(ex)dailyQs.push({kind:'语法·'+lec.title,q:ex.q,options:ex.options,answer:ex.answer,explain:ex.explain})});
   var ls=shuffle(window.DATA_LONG_SENT||[])[0];
   if(ls)dailyQs.push({kind:'长难句',q:'这句的主干/考点是什么？\n'+ls.en,options:shuffle([ls.point,'考查倒装语序','考查虚拟语气','考查主谓一致']),answer:null,explain:'译文：'+ls.zh+'\n拆解：'+ls.parse+'\n考点：'+ls.point,point:ls.point});
-  shuffle(WORDS).slice(0,3).forEach(function(w){var opts=shuffle([w.zh].concat(shuffle(WORDS).slice(0,3).map(function(x){return x.zh})));
+  shuffle(WORDS).slice(0,wN).forEach(function(w){var opts=shuffle([w.zh].concat(shuffle(WORDS).slice(0,3).map(function(x){return x.zh})));
     dailyQs.push({kind:'单词',q:w.w+' 的意思是？',options:opts,answer:opts.indexOf(w.zh),explain:w.w+' '+w.zh+'；搭配 '+w.col})});
   renderDaily()}
 function renderDaily(){var box=$('daily-out');
@@ -7256,7 +7386,7 @@ function dueWords(){var p=planData(),t=today(),due=[];
 function renderPlanInfo(){var p=planData();
   $('plan-info').textContent='已学 '+Object.keys(p.learned).length+' / '+WORDS.length+' 词 · 今日到期复习 '+dueWords().length+' 个。复习间隔 1→2→4→7→15→30 天。'}
 var planQueue=[],planIdx=0,planMode='';
-function planNew(){var p=planData();planQueue=WORDS.slice(p.cursor,p.cursor+20).map(function(x){return x.w});
+function planNew(){var p=planData();planQueue=WORDS.slice(p.cursor,p.cursor+prefs().wordGoal).map(function(x){return x.w});
   if(!planQueue.length){$('plan-box').innerHTML='<div class="result">词典已全部学完！去复习到期词吧。</div>';return}
   planIdx=0;planMode='new';renderFlash()}
 function planReview(){planQueue=dueWords().slice(0,40);
@@ -7324,11 +7454,11 @@ function settings(){return LS.get('settings',{key:'',ep:''})}
 function saveSettings(){LS.set('settings',{key:$('set-key').value.trim(),ep:$('set-ep').value.trim()});
   $('set-out').innerHTML='<div class="result">已保存到本机浏览器。点「测试连接」验证。</div>';renderGuide()}
 function renderGuide(){var s=settings();
-  $('ai-guide').innerHTML=(s.key&&s.ep)?'':'<div class="guide"><b>还没配置豆包 AI。</b>去火山引擎完成实名 → 方舟开通豆包模型 → 创建 API Key 和接入点 ID → 到「工具箱」底部设置里填好，AI 批改就能用了。本地内容不受影响。</div>'}
+  $('ai-guide').innerHTML=(s.key&&s.ep)?'':'<div class="guide"><b>还没配置豆包 AI。</b>去火山引擎完成实名 → 方舟开通豆包模型 → 创建 API Key 和接入点 ID → 到右上角「设置」里填好，AI 批改就能用了。本地内容不受影响。</div>'}
 var aiBusy=false, aiCurrent=null;
 function cancelAI(){if(aiCurrent){aiCurrent.cancelled=true;if(aiCurrent.ctrl)aiCurrent.ctrl.abort()}}
 function aiErrHint(status,msg){
-  if(status===401||status===403||/unauthor|invalid.*key|authentication|api key/i.test(msg))return '多半是 API Key 填错或已失效，去「工具箱」底部设置检查后重填。';
+  if(status===401||status===403||/unauthor|invalid.*key|authentication|api key/i.test(msg))return '多半是 API Key 填错或已失效，去右上角「设置」检查后重填。';
   if(status===404||/not found|endpoint|model.*not/i.test(msg))return '多半是接入点 ID 填错，或该模型还没开通。';
   if(status===429||/quota|rate limit|余额|额度/i.test(msg))return '额度或频率超限，去火山控制台看免费额度/余额。';
   if(status===400)return '请求被接口拒绝（参数或模型不支持此功能）。拍照识别需开通支持视觉的豆包模型；批改请确认接入点对应文本模型。';
@@ -7337,7 +7467,7 @@ function aiErrHint(status,msg){
   return ''}
 function aiCall(messages,outId,btn,opts){opts=opts||{};
   var s=settings();
-  if(!s.key||!s.ep){$(outId).innerHTML='<div class="err">还没填 API Key / 接入点 ID。去「工具箱」底部「豆包 AI 设置」填写。</div>';return Promise.reject(new Error('no-key'))}
+  if(!s.key||!s.ep){$(outId).innerHTML='<div class="err">还没填 API Key / 接入点 ID。去右上角「设置」填写。</div>';return Promise.reject(new Error('no-key'))}
   if(aiBusy){$(outId).innerHTML='<div class="err">已有 AI 请求正在进行，等它完成或先取消，再发下一个。</div>';return Promise.reject(new Error('busy'))}
   aiBusy=true;
   var state={ctrl:null,cancelled:false,t0:Date.now(),timer:null,idle:null,attempt:0};
@@ -7362,7 +7492,7 @@ function aiCall(messages,outId,btn,opts){opts=opts||{};
     var o=$('ocr-btn');if(o)o.disabled=false;
   }
   /* 变体顺序：流式+关思考 → 流式 → 普通。400 参数错误自动降级，不拖时间 */
-  var variants=[{stream:true,thinking:true},{stream:true,thinking:false},{stream:false,thinking:false}];
+  var pf=prefs();var variants=pf.stream?(pf.noThink?[{stream:true,thinking:true},{stream:true,thinking:false},{stream:false,thinking:false}]:[{stream:true,thinking:false},{stream:false,thinking:false}]):[{stream:false,thinking:pf.noThink},{stream:false,thinking:false}];
   var netRetries=0;
   function armIdle(ms){
     if(state.idle)clearTimeout(state.idle);
@@ -7371,7 +7501,7 @@ function aiCall(messages,outId,btn,opts){opts=opts||{};
   function once(vi){
     state.attempt++;
     var v=variants[vi];
-    var body={model:s.ep,messages:messages,temperature:0.4,max_tokens:opts.maxTokens||4096,stream:v.stream};
+    var body={model:s.ep,messages:messages,temperature:pf.temp,max_tokens:Math.min(opts.maxTokens||pf.maxTokens,pf.maxTokens),stream:v.stream};
     if(v.thinking)body.thinking={type:'disabled'};
     state.ctrl=('AbortController' in window)?new AbortController():null;
     state.timedOut=false;
