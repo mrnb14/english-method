@@ -296,6 +296,7 @@ body.th-dark .danger{background:#3d2622!important;color:#f0c4bb!important;border
   </div>
   <div class="card" onclick="goSettings()" style="cursor:pointer"><h3>⚙️ 设置</h3>
     <p class="small">豆包 AI 密钥、外观主题、学习目标、数据备份都在设置页。点这里进入。</p></div>
+</div>
 
 <div class="page" id="pg-settings">
   <button class="back-btn" onclick="backFromSettings()">← 返回</button>
@@ -7237,10 +7238,15 @@ var WORDS=window.DATA_WORDS2||window.DATA_WORDS||[];
 var PHRASES=window.DATA_PHRASES2||window.DATA_PHRASES||[];
 
 /* ---------- 导航 ---------- */
-var pages=['home','sent','ai','topic','tools'];
-function go(p){pages.forEach(function(x){$('pg-'+x).className='page'+(x===p?' on':'')});
-  var as=$('nav').getElementsByTagName('a');for(var i=0;i<as.length;i++){as[i].className=as[i].getAttribute('data-p')===p?'on':''}
-  window.scrollTo(0,0);if(p==='tools')renderStats()}
+var pages=['home','sent','ai','topic','tools','settings'];
+function go(p){try{
+  if(pages.indexOf(p)<0)p='home';
+  pages.forEach(function(x){var el=$('pg-'+x);if(el)el.className='page'+(x===p?' on':'')});
+  var nav=$('nav');if(nav){nav.style.display='flex';
+    var as=nav.getElementsByTagName('a');for(var i=0;i<as.length;i++){as[i].className=as[i].getAttribute('data-p')===p?'on':''}}
+  window.scrollTo(0,0);if(p==='tools')renderStats();
+}catch(e){var n=$('nav');if(n)n.style.display='flex'}}
+window.addEventListener('error',function(){var n=document.getElementById('nav');if(n)n.style.display='flex'},true);
 (function(){var as=$('nav').getElementsByTagName('a');for(var i=0;i<as.length;i++){(function(a){a.onclick=function(e){e.preventDefault();go(a.getAttribute('data-p'))}})(as[i])}})();
 
 /* ---------- 首页 ---------- */
@@ -8050,6 +8056,82 @@ function viewHist(i){
   $('grade-out').scrollIntoView({behavior:'smooth',block:'start'});
 }
 renderHist();
+
+/* ---------- 设置页 ---------- */
+var APP_VERSION='v2026.12.28';
+var PREF_DEF={theme:'paper',fontsize:'m',anim:true,temp:0.4,maxTokens:4096,noThink:true,stream:true,wordGoal:20,dailyCount:7,dictMode:'中译英',checkTip:true};
+function prefs(){var p=LS.get('prefs',{}),o={};for(var k in PREF_DEF)o[k]=(k in p)?p[k]:PREF_DEF[k];return o}
+function setPref(k,v){var p=prefs();p[k]=v;LS.set('prefs',p);applyPrefs();syncSettingsUI()}
+function togglePref(k){setPref(k,!prefs()[k])}
+function applyPrefs(){var p=prefs(),b=document.body;
+  b.className=((p.theme==='white')?'th-white':(p.theme==='dark')?'th-dark':'')+
+    (p.fontsize==='s'?' fs-s':p.fontsize==='l'?' fs-l':'')+(p.anim?'':' no-anim');
+  var btn=$('plan-new-btn');if(btn)btn.textContent='学新词（'+p.wordGoal+'个）';
+  renderCheckTip()}
+function renderCheckTip(){var el=$('check-tip');if(!el)return;
+  if(!prefs().checkTip){el.innerHTML='';return}
+  var st=LS.get('check_'+today(),[]),done=st.filter(Boolean).length;
+  el.innerHTML='<div class="guide" style="margin-bottom:12px">📌 今日打卡 '+done+' / '+TASKS.length+(done>=TASKS.length?'，全部完成，邪王真眼闪耀！':'，还差 '+(TASKS.length-done)+' 项，先做每日一练热身。')+'</div>'}
+function segSync(id,val){var seg=$(id);if(!seg)return;var bs=seg.getElementsByTagName('button');
+  for(var i=0;i<bs.length;i++)bs[i].className=(bs[i].getAttribute('data-v')===String(val))?'on':''}
+function swSync(id,val){var el=$(id);if(el)el.className='switch'+(val?' on':'')}
+function dataSize(){var total=0,n=0;
+  for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i);
+    if(k&&k.indexOf('ew_')===0){total+=(localStorage.getItem(k)||'').length+k.length;n++}}
+  return {bytes:total*2,keys:n}}
+function fmtSize(b){return b<1024?b+' B':b<1048576?(b/1024).toFixed(1)+' KB':(b/1048576).toFixed(2)+' MB'}
+function syncSettingsUI(){var p=prefs();
+  segSync('seg-theme',p.theme);segSync('seg-fs',p.fontsize);segSync('seg-dict',p.dictMode);
+  swSync('pref-anim',p.anim);swSync('pref-nothink',p.noThink);swSync('pref-stream',p.stream);swSync('pref-checktip',p.checkTip);
+  var t=$('pref-temp');if(t){t.value=p.temp;$('pref-temp-v').textContent=p.temp.toFixed(1)}
+  var m=$('pref-max');if(m){m.value=p.maxTokens;$('pref-max-v').textContent=p.maxTokens}
+  var w=$('pref-wordgoal');if(w){w.value=p.wordGoal;$('pref-wordgoal-v').textContent=p.wordGoal+' 个'}
+  var d=$('pref-dailycount');if(d){d.value=p.dailyCount;$('pref-dailycount-v').textContent=p.dailyCount+' 题'}
+  var s=settings();if($('set-key'))$('set-key').value=s.key||'';
+  if($('set-ep'))$('set-ep').value=s.ep||'';
+  var ds=dataSize();if($('data-size'))$('data-size').textContent='本地学习数据约 '+fmtSize(ds.bytes)+'（'+ds.keys+' 项记录），只存在本机浏览器。';
+  if($('about-info'))$('about-info').textContent='高中英语方法库 '+APP_VERSION+' · 句型 '+SENT.length+' 句 · 词典 '+WORDS.length+' 词 · 短语 '+PHRASES.length+' 个 · 范文 '+((window.DATA_APP_ESSAYS||[]).length+(window.DATA_CONT_ESSAYS||[]).length)+' 篇 · 语法 '+(window.DATA_GRAMMAR||[]).length+' 讲 · 长难句 '+(window.DATA_LONG_SENT||[]).length+' 句 · 素材 '+(window.DATA_MATERIALS||[]).length+' 条。内容原创，本地秒开；AI 走豆包（火山方舟）。'}
+var prevPage='home';
+function goSettings(){var cur=document.querySelector('.page.on');
+  if(cur&&cur.id!=='pg-settings')prevPage=cur.id.replace('pg-','');
+  go('settings');syncSettingsUI()}
+function backFromSettings(){go(prevPage||'home')}
+/* 数据导出 / 导入 / 清空 */
+function exportData(){var data={app:'english-method',version:APP_VERSION,exportedAt:new Date().toISOString(),items:{}};
+  for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i);
+    if(k&&k.indexOf('ew_')===0&&k!=='ew_settings')data.items[k]=localStorage.getItem(k)}
+  var blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'});
+  var a=document.createElement('a');a.href=URL.createObjectURL(blob);
+  a.download='英语方法库数据-'+today()+'.json';document.body.appendChild(a);a.click();
+  setTimeout(function(){URL.revokeObjectURL(a.href);a.remove()},500);
+  $('data-out').innerHTML='<div class="result">已导出（不含 AI 密钥）。换手机时在新机设置里导入恢复。</div>'}
+function importData(input){var f=input.files&&input.files[0];if(!f)return;
+  var r=new FileReader();
+  r.onload=function(){try{var data=JSON.parse(r.result);
+      if(!data||data.app!=='english-method'||!data.items)throw new Error('不是本应用的导出文件');
+      var n=0;for(var k in data.items){if(k.indexOf('ew_')===0&&k!=='ew_settings'){localStorage.setItem(k,data.items[k]);n++}}
+      $('data-out').innerHTML='<div class="result">导入成功，恢复 '+n+' 项记录，正在刷新…</div>';
+      setTimeout(function(){location.reload()},800);
+    }catch(e){$('data-out').innerHTML='<div class="err">导入失败：'+esc(e.message)+'</div>'}
+    input.value=''};
+  r.readAsText(f)}
+function clearData(withKey){
+  var msg=withKey?'确定清空全部数据（含豆包 AI 密钥）？此操作不可恢复，建议先导出备份。'
+                 :'确定清空全部学习记录？豆包 AI 密钥会保留。此操作不可恢复，建议先导出备份。';
+  if(!confirm(msg))return;
+  if(!confirm('再确认一次：真的要清空吗？'))return;
+  var keys=[];for(var i=0;i<localStorage.length;i++){var k=localStorage.key(i);
+    if(k&&k.indexOf('ew_')===0&&(withKey||k!=='ew_settings'))keys.push(k)}
+  keys.forEach(function(k){localStorage.removeItem(k)});
+  $('data-out').innerHTML='<div class="result">已清空 '+keys.length+' 项，正在刷新…</div>';
+  setTimeout(function(){location.reload()},800)}
+function checkUpdate(){$('about-info').textContent='正在刷新到最新版…';
+  location.href=location.pathname+'?v='+Date.now()}
+/* 初始化：应用偏好 */
+pages.push('settings');
+applyPrefs();
+if(prefs().dictMode!==curDictMode)setDictMode(prefs().dictMode);
+syncSettingsUI();
 
 </script>
 </body>
